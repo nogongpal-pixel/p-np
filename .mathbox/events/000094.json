@@ -1,0 +1,47 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "MONO_ESSENTIAL",
+    "kind": "proof",
+    "requires": [
+      "E000080",
+      "E000069"
+    ],
+    "summary": "Use odd parity of the initial run of ones. The chain of prefixes incurs no directed loss. Combine the P upper bound with the monotone exclusion to see that the family cannot be increasing.",
+    "artifacts": [
+      {
+        "path": "PNP/PureAlternating.lean",
+        "sha256": "1d1e06eb548183bae518fca86c5a0d2a8bea4d7150511ad91e9faa382233c08c"
+      },
+      {
+        "path": "research/proofs/marked-steps.md",
+        "sha256": "8be28aedc3f92a65f42b9d82ff8dd1e2cc2754bfb12d52f2ea317f0258dfbd83"
+      },
+      {
+        "path": "verification/phase4.json",
+        "sha256": "a263735da9b94dc021c563df85fe5fbdb4dc9f8dc6ded34b52abe3fed6195a14"
+      },
+      {
+        "path": "verification/phase4-report.json",
+        "sha256": "7dd52a4c0ce7dfc298187e414fe005ec38fbde03a690879b5dc43f367852a687"
+      },
+      {
+        "path": "PNP/PureVerifier.lean",
+        "sha256": "ca039f3b420e203678b9b32df66e0427fd966e5e06b9ada010874ae1e0bfdd93"
+      }
+    ],
+    "snapshot": {
+      "COSTED_BANDS": 1,
+      "FAMILY_BOUND": 1,
+      "INTERVAL": 1,
+      "MACHINE_SIM": 1,
+      "MONO_ESSENTIAL": 1
+    }
+  },
+  "event_id": "E000094",
+  "created_at": "2026-12-30T21:02:25.526839+00:00",
+  "previous": "a782f13061f0ba80127f8f4d55443ac70a74aeaf07e824bce5b9539fc2602454",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "d9f23bfa7a010a1ba3664642a927ce142c0cdc99e2faf693facc692592df646a"
+}

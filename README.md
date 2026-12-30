@@ -24,6 +24,9 @@ P ≠ NP가 따라옵니다. 단조 회로나 NOT 게이트가 제한된 회로�
   왜 일반 회로 하한만큼 강한 조건인지 설명합니다.
 - [6변수 반례와 주소 함수](research/proofs/witnesses.md)는 두 계산법이
   언제 달라지는지 작은 예로 보여 줍니다.
+- [단조성과 표본 하한](research/proofs/marked-steps.md)에서는 선형시간 기계로
+  단조성 가정의 필요성을 보였고, 각 하강 단계에서 작은 목록으로 표본을
+  덮을 수 없음을 증명했습니다.
 - [문헌 기록](research/sources.md)과 [자체 검토](research/reviews/2026-12-30-first-circuit-audit.md)에
   외부 가정과 자체 증명의 범위를 표시했습니다.
 - [커널 검증 절차](verification/README.md)는 공리 허용 목록을 비운 상태에서
@@ -38,10 +41,13 @@ Python 3.11 이상과 Git을 사용합니다. Lean은 `lean-toolchain`에 고정
 ```sh
 python tools/skills.py restore
 python -B tools/verify.py --full
-python -B tools/kernel_check.py --targets verification/phase3.json --fresh
+python -B tools/kernel_check.py --complete --fresh
 python -B .agents/skills/research-state/scripts/research_state.py --root . handoff --goal P_NE_NP --check
 ```
 
-Windows에서 통합 검증은 `.\tools\verify.ps1 -Full`로도 실행할 수 있습니다.
-순수 커널 검증은 세 번째 명령으로 따로 실행합니다. 원장 검사는 증거 파일의 변경과 의존 관계를 확인합니다.
+Windows에서는 스킬을 설치한 뒤 `.\tools\verify.ps1 -Full -Kernel -Fresh` 한 번으로
+일반 검사와 두 빌드의 순수 커널 검증을 함께 실행할 수 있습니다.
+[Lean4Lean을 별도 빌드](verification/README.md)했다면
+`-Lean4Lean .work/lean4lean-4.36/.lake/build/bin/lean4lean.exe`도 추가할 수 있습니다.
+원장 검사는 증거 파일의 변경과 의존 관계를 확인합니다.
 수학적 결론을 평가할 때는 해당 증명, 가정, 검증 범위도 함께 읽어 주세요.

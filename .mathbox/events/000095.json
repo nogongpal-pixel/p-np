@@ -1,0 +1,40 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "LOCAL_MASS",
+    "kind": "proof",
+    "requires": [],
+    "summary": "Compile the two cone lists as positive monotone tests and apply Within separately. The constant-one test bounds shrinking in the prefix.",
+    "artifacts": [
+      {
+        "path": "PNP/PureCones.lean",
+        "sha256": "d025887984d230165d275ac924c9c875b64f5e7d1eb13f5444a68a469c843797"
+      },
+      {
+        "path": "PNP/PureMass.lean",
+        "sha256": "739a780d47133f11bd526fc809ae7c29252dc187c69c2866627f1f0b516dfca5"
+      },
+      {
+        "path": "research/proofs/marked-steps.md",
+        "sha256": "8be28aedc3f92a65f42b9d82ff8dd1e2cc2754bfb12d52f2ea317f0258dfbd83"
+      },
+      {
+        "path": "verification/phase4.json",
+        "sha256": "a263735da9b94dc021c563df85fe5fbdb4dc9f8dc6ded34b52abe3fed6195a14"
+      },
+      {
+        "path": "verification/phase4-report.json",
+        "sha256": "7dd52a4c0ce7dfc298187e414fe005ec38fbde03a690879b5dc43f367852a687"
+      }
+    ],
+    "snapshot": {
+      "LOCAL_MASS": 1
+    }
+  },
+  "event_id": "E000095",
+  "created_at": "2026-12-30T21:02:25.545704+00:00",
+  "previous": "d9f23bfa7a010a1ba3664642a927ce142c0cdc99e2faf693facc692592df646a",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "5b0aa66720844a318470169e49bf070706b86797f1ba1ddb9ffd8b1094678d82"
+}

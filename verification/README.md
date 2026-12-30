@@ -4,6 +4,24 @@
 정리의 가정은 그대로 남습니다. 정리가 언급하는 모든 대상이 존재한다는 주장이나
 P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
 
+## 4차 검증
+
+[검사 대상 271개](phase4.json) · [실제 결과](phase4-report.json) ·
+[검증한 소스 버전](https://github.com/nogongpal-pixel/p-np/tree/9a3903470cd68b68e5250c9ab26e07a560d25139)
+
+이 단계부터 분리 빌드의 `PNP.Pure` 아래 공개 정리를 전부 수집합니다.
+[단조성을 뺀 명제의 반례와 표본 하한](../research/proofs/marked-steps.md)을 포함합니다.
+두 빌드 모두 내보낸 선언 1,172개가 원본과 생성자 변환본에서 공리 없이 통과했습니다.
+이전 단계는 각각 지정한 정리만 대상으로 했으므로 개수를 직접 비교할 때 주의해야 합니다.
+
+| 빌드 | 모듈별 재검사 | 공리 의존성 검사 |
+|---|---:|---|
+| 기본 소스 전체 | 23개 모듈 | 공개 정리 271개와 그 의존 관계 |
+| 분리한 소스 | 21개 모듈 | 같은 의존 관계 및 이 빌드의 프로젝트 선언 전체 824개 |
+
+두 빌드 각각 빈 환경에서 임포트도 재검사했습니다.
+[비교 기록](../research/records/2026-12-30-marked-steps.md)에 지역 이름의 차이를 적었습니다.
+
 ## 3차 검증
 
 [검사 대상 52개](phase3.json) · [실제 결과](phase3-report.json) ·
@@ -50,13 +68,35 @@ P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
 
 Lean 4.36.0, Git 및 Python 3.11 이상에서 저장소 루트에서 실행합니다.
 `lean-toolchain`과 같은 버전이 설치되어 있어야 합니다. 첫 명령은
-지정한 정리의 증명 항을 확인합니다. 두 번째 명령은 **추가로**
-`PNP`의 임포트까지 빈 환경에서 다시 확인합니다.
+두 빌드에서 수집한 공개 정리의 증명 항을 확인합니다. 두 번째 명령은 **추가로**
+양쪽의 임포트까지 빈 환경에서 다시 확인합니다.
 
 ```sh
-python -B tools/kernel_check.py --targets verification/phase3.json
-python -B tools/kernel_check.py --targets verification/phase3.json --fresh
+python -B tools/kernel_check.py --complete
+python -B tools/kernel_check.py --complete --fresh
 ```
+
+특정 목록만 빠르게 확인하려면 `--complete` 대신
+`--targets verification/phase3.json`과 같이 지정합니다. 두 옵션을 함께 쓰면
+명시한 목록과 분리 빌드에서 수집한 전체 목록이 일치해야 합니다.
+출력 파일의 위치는 실행 시 출력되는 `.work/kernel-…`입니다.
+
+### 분리 빌드와 일반 빌드의 대조
+
+[소스 추출 코드](../tools/pure_sources.py)는 모든 `PNP/Pure*.lean` 파일을 그대로 복사합니다.
+초기 파일에서는 공유 회로 자료형과 크기, 부정 게이트 수, 희소성 정의 및
+`Sparse.soundOn`, `Sparse.monotone`만 가져옵니다. 분리 빌드는
+`Std` 없이 `Init`을 가져옵니다. 보통 자료형이 자동으로 만드는 일부 `injEq`
+보조정리가 `propext`를 사용하므로 이 빌드에서만 `-DgenInjectivity=false`를 적용합니다.
+[별도의 Lean 검사 코드](../tools/PureAudit.lean)는 프로젝트 모듈에서 새로 생성된
+모든 선언에 대해 공리 의존성을 조회합니다. 이 감사 코드는 증명 파일에 임포트되지 않습니다.
+
+두 빌드에서 같은 정리를 원본 그대로 내보내고 각각 따로 검증합니다.
+내보낸 레코드를 대조할 때 지역 바인더 이름의 자동 번호 차이만 허용합니다.
+한쪽 파일에서 달라진 이름을 전역 선언, 우주 매개변수, 사영의 자료형이나
+재귀 규칙이 사용하면 실패합니다. 변수 참조 번호는 그대로 일치해야 합니다.
+
+### 각 빌드의 검사
 
 [검사 스크립트](../tools/kernel_check.py)는 `.work/kernel-…` 아래 빈
 폴더에 `lean -t 0`으로 의존 순서대로 컴파일합니다. 현재 프로젝트의
@@ -94,7 +134,7 @@ Windows에 동봉된 `lean4lean`은 이 환경에서 객체 파일 헤더를 읽
 git clone https://github.com/digama0/lean4lean.git .work/lean4lean-4.36
 git -C .work/lean4lean-4.36 checkout --detach d0d21c1f65677ea6b6cbf302e3c5f4b5d55c1436
 lake -d .work/lean4lean-4.36 build lean4lean
-python -B tools/kernel_check.py --targets verification/phase3.json --fresh --lean4lean .work/lean4lean-4.36/.lake/build/bin/lean4lean.exe
+python -B tools/kernel_check.py --complete --fresh --lean4lean .work/lean4lean-4.36/.lake/build/bin/lean4lean.exe
 ```
 
 Unix에서는 마지막 실행 파일의 `.exe` 확장자를 생략합니다.
