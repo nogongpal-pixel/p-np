@@ -4,7 +4,7 @@
 [P 대 NP 문제](https://www.claymath.org/millennium/p-vs-np/)를 연구합니다.
 여기서는 **P ≠ NP** 방향의 하한을 시도합니다.
 
-**[현재 결론과 다음 단계](MEMORY.md)** · [연구 기록](research/INDEX.md) ·
+**[현재 결론과 다음 단계](MEMORY.md)** · [연구 기록](research/INDEX.md) · [커널 검증](verification/README.md) ·
 [스킬 설치와 검증](harness/README.md) · [작업 규칙](AGENTS.md)
 
 ## 읽는 법
@@ -15,6 +15,17 @@ NP 언어 하나에 대해 모든 다항식 크기의 일반 회로를 배제하
 P ≠ NP가 따라옵니다. 단조 회로나 NOT 게이트가 제한된 회로에
 대한 하한은 적용 범위를 따로 확인해야 합니다.
 
+## 확인한 내용
+
+- [조건부 하한과 역방향](research/proofs/intervals.md)에서 긴 비교 경로의 존재가
+  왜 일반 회로 하한만큼 강한 조건인지 설명합니다.
+- [6변수 반례와 주소 함수](research/proofs/witnesses.md)는 두 계산법이
+  언제 달라지는지 작은 예로 보여 줍니다.
+- [문헌 기록](research/sources.md)과 [자체 검토](research/reviews/2026-12-30-first-circuit-audit.md)에
+  외부 가정과 자체 증명의 범위를 표시했습니다.
+- [커널 검증 절차](verification/README.md)는 공리 허용 목록을 비운 상태에서
+  확인한 정리와 명시적인 가정을 나열합니다. **P 대 NP 문제는 미해결입니다.**
+
 ## 재현
 
 Python 3.11 이상과 Git을 사용합니다. Lean은 `lean-toolchain`에 고정했습니다.
@@ -23,10 +34,11 @@ Python 3.11 이상과 Git을 사용합니다. Lean은 `lean-toolchain`에 고정
 
 ```sh
 python tools/skills.py restore
-python tools/skills.py check
-python -B .agents/skills/research-state/scripts/research_state.py --root . check --summary
+python -B tools/verify.py --full
+python -B tools/kernel_check.py --fresh
 python -B .agents/skills/research-state/scripts/research_state.py --root . handoff --goal P_NE_NP --check
 ```
 
-원장 검사는 증거 파일의 변경과 의존 관계를 확인합니다.
+Windows에서 통합 검증은 `.\tools\verify.ps1 -Full`로도 실행할 수 있습니다.
+순수 커널 검증은 세 번째 명령으로 따로 실행합니다. 원장 검사는 증거 파일의 변경과 의존 관계를 확인합니다.
 수학적 결론을 평가할 때는 해당 증명, 가정, 검증 범위도 함께 읽어 주세요.

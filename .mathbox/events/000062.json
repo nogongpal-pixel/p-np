@@ -1,0 +1,22 @@
+{
+  "type": "route-reconcile",
+  "actor": "codex",
+  "payload": {
+    "route": "PACK",
+    "results": [
+      "E000061"
+    ],
+    "base_event": "E000004",
+    "base_revision": "git:197db7f5f3ee8ee0886b78ff69107b3c86eb72d6",
+    "current_revision": "git:3920c4149efea4e2412091b3a6eee06a126614e4",
+    "decision": "continue",
+    "reason": "Both sparse rank components and a fixed polynomial support budget have explicit obstructions. General diffuse laws are not excluded.",
+    "next_question": "Determine when an implicitly described high-support anchor family admits a small certificate test without listing its members.",
+    "conflicts": []
+  },
+  "event_id": "E000062",
+  "created_at": "2026-12-30T19:58:46.132381+00:00",
+  "previous": "603bc58c9522b0c87986c92ac86d8b0670d89d7f5b245e3bf4a6a1b3d67ac68d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "551914fd157227cc63f68654c2b2a4a1bc59b5c97095be65306127ae7c97ab4a"
+}

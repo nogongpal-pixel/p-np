@@ -1,0 +1,22 @@
+{
+  "type": "route-reconcile",
+  "actor": "codex",
+  "payload": {
+    "route": "PIVOT",
+    "results": [
+      "E000057"
+    ],
+    "base_event": "E000004",
+    "base_revision": "git:197db7f5f3ee8ee0886b78ff69107b3c86eb72d6",
+    "current_revision": "git:3920c4149efea4e2412091b3a6eee06a126614e4",
+    "decision": "succeeded",
+    "reason": "The disjoint monotone composition bounds have explicit costs. The essential-arity shortcut is false. The tunable rate uses an external lower bound.",
+    "next_question": "Check if reuse beyond disjoint blocks can reach the general threshold under BANDS and PACK.",
+    "conflicts": []
+  },
+  "event_id": "E000058",
+  "created_at": "2026-12-30T19:58:46.094851+00:00",
+  "previous": "8ab4735fdc742f633fbd6eea4872c5001fe9c871fd531dcaea9733465c0f13cb",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e7c1f92eecf2e3ca0732d59dcded4e16927f0660118e12c640cb2245f9efa2d6"
+}

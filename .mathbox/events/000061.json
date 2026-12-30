@@ -1,0 +1,42 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "PACK_01",
+    "outcome": "failed",
+    "reason": "Both sparse rank components and a fixed polynomial support budget have explicit obstructions. General diffuse laws are not excluded.",
+    "next_question": "Determine when an implicitly described high-support anchor family admits a small certificate test without listing its members.",
+    "result_revision": "git:3920c4149efea4e2412091b3a6eee06a126614e4",
+    "artifacts": [
+      {
+        "path": "research/records/2026-12-30-shared-coordinates.md",
+        "sha256": "99faa38a66d03b39ccdadbb2cc47499983c513fefee7872bfada0e3df86e4026"
+      },
+      {
+        "path": "research/reviews/2026-12-30-first-circuit-audit.md",
+        "sha256": "bd0f5a2b5474dea2bc70419f82f3e0a427fb7dd1705b511ea8a8c525dd40cd22"
+      },
+      {
+        "path": "verification/phase1-report.json",
+        "sha256": "7525d503b3c6ac6f52c9856206e4f1bc3fcdf5d79dcac54bc625ab4bd1f12b6c"
+      },
+      {
+        "path": "research/proofs/sparse-fibers.md",
+        "sha256": "09ceb98e9d5ffe94cbd60cb398007d2b4bc7732c872058888764cef71aaf3d79"
+      },
+      {
+        "path": "research/proofs/concentration.md",
+        "sha256": "cda4464f34acf40ff911009e5d1eeaca20e6f486bc8ac9c3771ec26c2f8fd68a"
+      }
+    ],
+    "evidence": [
+      "E000026",
+      "E000039"
+    ]
+  },
+  "event_id": "E000061",
+  "created_at": "2026-12-30T19:58:46.132103+00:00",
+  "previous": "2ee48c544c2447fe521ceac9d8755d8370321a1b4b20da0fbe3b8d3c28833cf1",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "603bc58c9522b0c87986c92ac86d8b0670d89d7f5b245e3bf4a6a1b3d67ac68d"
+}

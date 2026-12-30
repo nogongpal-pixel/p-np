@@ -1,0 +1,60 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "BANDS_01",
+    "outcome": "inconclusive",
+    "reason": "The linear path condition is equivalent to a general circuit lower bound. No NP witness for it has been proved.",
+    "next_question": "Formalize the sufficient direction from a shared general circuit through the size of short-band monotone separators.",
+    "result_revision": "git:3920c4149efea4e2412091b3a6eee06a126614e4",
+    "artifacts": [
+      {
+        "path": "research/records/2026-12-30-hard-intervals.md",
+        "sha256": "5ccf8bb1dbf0de0b045a1e80b3becd96f39b0ec43ed0f63d986e8e4a8815db2d"
+      },
+      {
+        "path": "research/reviews/2026-12-30-first-circuit-audit.md",
+        "sha256": "bd0f5a2b5474dea2bc70419f82f3e0a427fb7dd1705b511ea8a8c525dd40cd22"
+      },
+      {
+        "path": "verification/phase1-report.json",
+        "sha256": "7525d503b3c6ac6f52c9856206e4f1bc3fcdf5d79dcac54bc625ab4bd1f12b6c"
+      },
+      {
+        "path": "research/proofs/sparse.md",
+        "sha256": "947509dc0d33f612212e227f2f40d963c19abed998dfdb10e90b5965f8e5dc62"
+      },
+      {
+        "path": "PNP/Sparse.lean",
+        "sha256": "f8a7873839a96d72ae3a3ade4e69c8488c6ffcf8911ec6ae903fa2c83e2746fe"
+      },
+      {
+        "path": "PNP/PureSparse.lean",
+        "sha256": "46707b490ef348bccb27da9ac445795c07f8295aefbefa2937e482b63eb4ad17"
+      },
+      {
+        "path": "research/proofs/intervals.md",
+        "sha256": "965127dee6ebeb140b11bc8703dcd557ecd2f458183ccc76d0ef516299aa6264"
+      },
+      {
+        "path": "PNP/Bands.lean",
+        "sha256": "390b87b8b36a901205224a2593bd6fc04f66660e831f72026fbe2ed5e835b530"
+      },
+      {
+        "path": "PNP/PureBands.lean",
+        "sha256": "2df191ff2ecbef8f63dfdac2cd7c2a34930bdc895edf56853f9198272748bfb6"
+      }
+    ],
+    "evidence": [
+      "E000025",
+      "E000036",
+      "E000037",
+      "E000038"
+    ]
+  },
+  "event_id": "E000059",
+  "created_at": "2026-12-30T19:58:46.119131+00:00",
+  "previous": "e7c1f92eecf2e3ca0732d59dcded4e16927f0660118e12c640cb2245f9efa2d6",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "91a9b78ef0aa74f7d8929b9ea4a4d5a80e49051ab3625be4af8231214d190ce8"
+}
