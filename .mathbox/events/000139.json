@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000135",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Verified the n-gate overhead with shared complements and the composed polynomial at the actual encoded length.",
+    "artifact": {
+      "path": "research/records/2026-12-30-monotone-lift.md",
+      "sha256": "067bb76d522feb70d2c86bd6a215eb36758cd8e29bac89047272e595cfe58045"
+    }
+  },
+  "event_id": "E000139",
+  "created_at": "2026-12-30T22:19:33.504570+00:00",
+  "previous": "9aec26202bba81e39526513ac8f471af7e7953ffd914775c11454b587bffd84b",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "6e787bc7f18ea1d71a822c4ff043ac419a98bd90fdedf1db6d884a797012d75c"
+}

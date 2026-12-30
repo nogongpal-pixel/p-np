@@ -1,0 +1,31 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "REVERSE_REF_01",
+    "outcome": "succeeded",
+    "reason": "The correct result_revision of E000119 and current_revision of E000120 are both git:65072055adb56c06af9acf834bcbb8153cf3075b. The three Git blobs at this commit match the recorded SHA-256 hashes. The exported proofs also passed replay from the phase-five archive. No mathematical or evidence change.",
+    "next_question": "Continue the one-tape lift and the discrepancy construction.",
+    "result_revision": "git:65072055adb56c06af9acf834bcbb8153cf3075b",
+    "artifacts": [
+      {
+        "path": "research/proofs/constructive-converse.md",
+        "sha256": "8adf5254a1a6703ed05e95922048e180006a07e3a019026904d12364e8db8a06"
+      },
+      {
+        "path": "research/records/2026-12-30-constructive-converse.md",
+        "sha256": "876f292effe15b9a66ec63e434739faf1701882b3c795a8b2e46a0713fe21d66"
+      },
+      {
+        "path": "verification/phase5-report.json",
+        "sha256": "fa41474f60f4dca2d505bb6aa5c4714d78f3b8a06f3e8d3d40b246457ff3bf1d"
+      }
+    ],
+    "evidence": []
+  },
+  "event_id": "E000127",
+  "created_at": "2026-12-30T22:17:50.657324+00:00",
+  "previous": "eb35503e6559aa51ae673c48be211a1f30235dad803d5458a0d384e1bed58d6a",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "d996e4efd63617b6892f13cebcecb9eaee4d8b7768ef8b204206225dc9ad7716"
+}

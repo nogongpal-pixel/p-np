@@ -1,0 +1,87 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "LIFT_MACHINE",
+    "kind": "proof",
+    "requires": [
+      "E000080"
+    ],
+    "summary": "Record the origin, the unread interval, the written bits and the positions of both heads. Count each completed or incomplete pair and at most three physical steps per simulated step.",
+    "artifacts": [
+      {
+        "path": "PNP/PureJourney.lean",
+        "sha256": "02acc78d8824ac350f49301f956d15766aabf46f68c62b1219e97110889d4fa8"
+      },
+      {
+        "path": "PNP/PureLiftTable.lean",
+        "sha256": "686446b135c4d103b8615525e9e04f3f94ccdafee57c3fca002fe00bbcc8aa32"
+      },
+      {
+        "path": "PNP/PureLiftRule.lean",
+        "sha256": "c98ba711d31bf98fea0ed5ff12a7234bdf846bd5c2a4101c0299e24033819e93"
+      },
+      {
+        "path": "PNP/PureLiftStride.lean",
+        "sha256": "8e61a914ffa3d4e250e35250cdd4a62e2b956fcc6e7aee5ec68ee36154beb1e9"
+      },
+      {
+        "path": "PNP/PureLiftZone.lean",
+        "sha256": "85d03053937d4c5f1b76ad017dbf6799eb74aff12cebab1aaf484776868dbf23"
+      },
+      {
+        "path": "PNP/PureLiftFront.lean",
+        "sha256": "5efa4714cf5555233823cd63ecfd7d8b9036f740dbfdde25f3d8f30059655328"
+      },
+      {
+        "path": "PNP/PureLiftRear.lean",
+        "sha256": "82555072e8dbd933042c4436e51b664c7e73616e4031f1ab471a5e51f0ce62b8"
+      },
+      {
+        "path": "PNP/PureLiftTail.lean",
+        "sha256": "f3ff68c01775fb0f25000d8393097ea8f948de5f6e09901c2332c775a4ff28c5"
+      },
+      {
+        "path": "PNP/PureLiftIndex.lean",
+        "sha256": "e1089a7ad955aaf3b6d4e6d6dc35cde66fee03cae888a6f5ed98b02a7ebcd41f"
+      },
+      {
+        "path": "PNP/PureLiftWork.lean",
+        "sha256": "1394e345385282dd48bc8f6306a4d8b4a06e1b188c92e966723fabab1713298d"
+      },
+      {
+        "path": "PNP/PureLiftLaunch.lean",
+        "sha256": "a9299c14b498f4928beb6a6a4150091159a04f28d9fd14aa51299c9a9e257706"
+      },
+      {
+        "path": "PNP/PureLiftRound.lean",
+        "sha256": "214d9dc58daf3916a966e83ffea9eddf2dfc5c45becf39fdb05abd149ebb119b"
+      },
+      {
+        "path": "PNP/PureLiftComputation.lean",
+        "sha256": "2e39d0751217ac399be658f814b92019825a1208ef9741716064e2a1b5f20bc7"
+      },
+      {
+        "path": "research/proofs/monotone-lift.md",
+        "sha256": "9b61e9f5913877abd6fdc92f25581bc14671c036794bc6ec072ba951c188311b"
+      },
+      {
+        "path": "verification/phase6.json",
+        "sha256": "a292e4920e8c9d4046e8bd6263b8f17e388409168385f712c98aa0a249b3b290"
+      },
+      {
+        "path": "verification/phase6-report.json",
+        "sha256": "167988966f4ae6969334bc112028d9f5eaed2040fd08696000de061f288a11e8"
+      }
+    ],
+    "snapshot": {
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1
+    }
+  },
+  "event_id": "E000133",
+  "created_at": "2026-12-30T22:18:51.193428+00:00",
+  "previous": "d777894828f6caa3fa9174bc4f811c88189fc84f88b1049e12726cf6b65f0914",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e1ba2b1d349357b5a0b3ef67c5cf4c0f0c55e9473486839cd6dced8e142462b5"
+}

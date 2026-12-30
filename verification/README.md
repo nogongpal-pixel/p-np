@@ -4,6 +4,17 @@
 정리의 가정은 그대로 남습니다. 정리가 언급하는 모든 대상이 존재한다는 주장이나
 P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
 
+## 6차 검증
+
+[검사 대상 563개](phase6.json) · [실제 결과](phase6-report.json) ·
+[검증한 소스 버전](https://github.com/nogongpal-pixel/p-np/tree/340bd8b18857b234b0244a66c628cb9d316e283f)
+
+임의의 NP 언어를 단조 NP 언어로 옮기는 [한 테이프 검증기](../research/proofs/monotone-lift.md)를
+포함합니다. 두 빌드의 각 표현에서 선언 1,827개, 공리 0개를 확인했습니다.
+격리 빌드에 추가된 선언 1,460개, 두 빌드의 임포트 전체와 기본 52개,
+격리 50개 모듈도 재검사했습니다. [자체 검토](../research/records/2026-12-30-monotone-lift.md)에
+전역 이름의 차이를 바로잡은 과정과 가정의 범위를 기록했습니다.
+
 ## 5차 검증
 
 [검사 대상 389개](phase5.json) · [실제 결과](phase5-report.json) ·
@@ -93,6 +104,34 @@ python -B tools/kernel_check.py --complete --fresh
 `--targets verification/phase3.json`과 같이 지정합니다. 두 옵션을 함께 쓰면
 명시한 목록과 분리 빌드에서 수집한 전체 목록이 일치해야 합니다.
 출력 파일의 위치는 실행 시 출력되는 `.work/kernel-…`입니다.
+
+### 증명 파일만 옮겨서 확인하기
+
+[묶음 도구](../tools/proof_pack.py)는 `--complete`로 검증을 마친 디렉터리에서
+프로젝트의 `.work` 아래에 ZIP 하나를 만듭니다. 다음 예시의 `kernel-…`를
+실제 출력 폴더명으로 바꿔 사용합니다.
+
+```sh
+python -B tools/proof_pack.py build .work/kernel-…
+```
+
+해시를 대조한 뒤 새 폴더에 압축을 풀고 그 폴더에서 실행합니다. 스킬이나
+원본 Git 저장소가 필요하지 않습니다. Python 3.11 이상과 지정한 버전의
+Lean 도구, `nanoda_bin`이 설치된 환경을 사용합니다. 두 번째 명령에서는
+`Init` 분리 소스를 재컴파일해 선언과 증명 항을 대조하고 임포트도 다시 검사합니다.
+
+```sh
+python -B tools/proof_pack.py check
+python -B tools/proof_pack.py check --compile --fresh
+```
+
+직접 재검사하려면 압축을 푼 곳에서 다음과 같이 실행할 수 있습니다.
+
+```sh
+leanchecker --from-export graphs/isolated/constructors.jsonl
+leanchecker-paranoid --from-export graphs/isolated/constructors.jsonl
+nanoda_bin graphs/isolated/constructors.nanoda.json
+```
 
 ### 분리 빌드와 일반 빌드의 대조
 

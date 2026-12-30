@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000133",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked the clock, the two moving boundaries, incomplete remainders, left moves at the origin and simulation on every third cell.",
+    "artifact": {
+      "path": "research/records/2026-12-30-monotone-lift.md",
+      "sha256": "067bb76d522feb70d2c86bd6a215eb36758cd8e29bac89047272e595cfe58045"
+    }
+  },
+  "event_id": "E000137",
+  "created_at": "2026-12-30T22:19:33.432154+00:00",
+  "previous": "332f70b5a0c33344c0b180a7810e97aef6ef43108ad08dea797ab40302126bd4",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "334975e61c5c3cdbfff86f4dd8efc9a88e5f6c45f92243180b91b09f4c733baf"
+}

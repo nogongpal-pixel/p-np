@@ -26,6 +26,9 @@ P ≠ NP가 따라옵니다. 단조 회로나 NOT 게이트가 제한된 회로�
   하나의 단조 NP 언어에 대해 어려운 길이와 반복 가능한 표본 쌍의 동치를
   Lean으로 검증했습니다. [한 번의 비교](PNP/PureSingle.lean)로 얻는 하한의
   범위도 따로 확인했습니다.
+- [임의의 NP 언어를 단조화하는 기계](research/proofs/monotone-lift.md)에서는
+  검증기를 실제로 구성했습니다. 새 언어에 대한 회로를 원래 언어의
+  회로로 옮길 때 추가되는 게이트는 원래 입력의 비트 수 이하입니다.
 - [6변수 반례와 주소 함수](research/proofs/witnesses.md)는 두 계산법이
   언제 달라지는지 작은 예로 보여 줍니다.
 - [단조성과 표본 하한](research/proofs/marked-steps.md)에서는 선형시간 기계로

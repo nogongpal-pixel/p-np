@@ -1,0 +1,22 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "BALANCE_01",
+    "program": "TRACES_03",
+    "route": "BALANCE",
+    "base_event": "E000123",
+    "base_revision": "git:3cd64da22b1d9de46b32c27cd4977be01da7f4de",
+    "executor": "codex",
+    "work_scope": [
+      "Prove the integer discrepancy guarantee for a finite collection of tests.",
+      "Count tests and construct disjoint samples at a fixed weight with a uniform rule across lengths.",
+      "Quantify the lower bound and audit the remaining uniform verification gap."
+    ]
+  },
+  "event_id": "E000124",
+  "created_at": "2026-12-30T21:47:37.816715+00:00",
+  "previous": "68e7019175d77d7a9aef4efd013cd6d500438be5914b59538c007d71520b60f0",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "c0528323fed08f3fc3d5f10a994b5fae4aec8b2a0d8efc879ce33ace037da925"
+}

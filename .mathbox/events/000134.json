@@ -1,0 +1,52 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "MONO_LIFT",
+    "kind": "proof",
+    "requires": [
+      "E000133"
+    ],
+    "summary": "Hold the transformed witness fixed and inspect the earliest changed tag. On encoded inputs prove the two certificate maps induce pointwise recovery of all original verifier words.",
+    "artifacts": [
+      {
+        "path": "PNP/PureLiftOrder.lean",
+        "sha256": "2a0c9a9346c35c088b0e2f3c82dd94af57e6050d9203bbfefbf83f40a1685b4a"
+      },
+      {
+        "path": "PNP/PureLiftCode.lean",
+        "sha256": "45c70d92ffa2e72d3120a6236f020831de301f4c13b98de7b613ef2fa1793c5d"
+      },
+      {
+        "path": "PNP/PureLiftProjection.lean",
+        "sha256": "cf01774f6696eb701f8afd38aee1484be4b0cbc918016a3a193d8fdcf6ff38e5"
+      },
+      {
+        "path": "PNP/PureWords.lean",
+        "sha256": "8dc73f322b625fb86763a8f9b3af111e92193fec0b1d5f5d037dc3f70f8c8d60"
+      },
+      {
+        "path": "research/proofs/monotone-lift.md",
+        "sha256": "9b61e9f5913877abd6fdc92f25581bc14671c036794bc6ec072ba951c188311b"
+      },
+      {
+        "path": "verification/phase6.json",
+        "sha256": "a292e4920e8c9d4046e8bd6263b8f17e388409168385f712c98aa0a249b3b290"
+      },
+      {
+        "path": "verification/phase6-report.json",
+        "sha256": "167988966f4ae6969334bc112028d9f5eaed2040fd08696000de061f288a11e8"
+      }
+    ],
+    "snapshot": {
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "MONO_LIFT": 1
+    }
+  },
+  "event_id": "E000134",
+  "created_at": "2026-12-30T22:18:51.256755+00:00",
+  "previous": "e1ba2b1d349357b5a0b3ef67c5cf4c0f0c55e9473486839cd6dced8e142462b5",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "af79c26f25a1e8717d9f07b1c9c5759561d94e11827c676fb96d259847fac2d7"
+}

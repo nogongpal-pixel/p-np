@@ -1,0 +1,52 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "PROGRAM_LIFT",
+    "kind": "proof",
+    "requires": [
+      "E000079"
+    ],
+    "summary": "Share all n input complements. Substitute every available signal at zero additional cost. Compose the size bound with the encoding length.",
+    "artifacts": [
+      {
+        "path": "PNP/PureLiftCode.lean",
+        "sha256": "45c70d92ffa2e72d3120a6236f020831de301f4c13b98de7b613ef2fa1793c5d"
+      },
+      {
+        "path": "PNP/PureLiftProgram.lean",
+        "sha256": "1f867564e6abe57a16765047c4c0053bd02ca34697a1bd45de0ca7c6e5c01b36"
+      },
+      {
+        "path": "PNP/PureLiftBridge.lean",
+        "sha256": "ad976e854cec967fd3c8a8c90dc23d0bf386dea5a4d19ef2f8abda5cbf1ee5fc"
+      },
+      {
+        "path": "PNP/PureProgram.lean",
+        "sha256": "987609edc4917a5f54c571fc22a2a161672c4c4320e096520584843c9c936373"
+      },
+      {
+        "path": "research/proofs/monotone-lift.md",
+        "sha256": "9b61e9f5913877abd6fdc92f25581bc14671c036794bc6ec072ba951c188311b"
+      },
+      {
+        "path": "verification/phase6.json",
+        "sha256": "a292e4920e8c9d4046e8bd6263b8f17e388409168385f712c98aa0a249b3b290"
+      },
+      {
+        "path": "verification/phase6-report.json",
+        "sha256": "167988966f4ae6969334bc112028d9f5eaed2040fd08696000de061f288a11e8"
+      }
+    ],
+    "snapshot": {
+      "CUT": 1,
+      "PROGRAM_LIFT": 1,
+      "TEST_MODEL": 1
+    }
+  },
+  "event_id": "E000135",
+  "created_at": "2026-12-30T22:18:51.299063+00:00",
+  "previous": "af79c26f25a1e8717d9f07b1c9c5759561d94e11827c676fb96d259847fac2d7",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "7cbfe6db0febe3ae8556a7e2adfa42f5a0f4e4d928f20b17f5e01eb475695271"
+}

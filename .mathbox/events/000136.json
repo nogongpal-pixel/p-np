@@ -1,0 +1,59 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "ARBITRARY_TARGET",
+    "kind": "proof",
+    "requires": [
+      "E000134",
+      "E000135",
+      "E000111",
+      "E000112"
+    ],
+    "summary": "Lift the existential target before applying the comparison theorems. Project back only the small program or its size bound.",
+    "artifacts": [
+      {
+        "path": "PNP/PureLiftBridge.lean",
+        "sha256": "ad976e854cec967fd3c8a8c90dc23d0bf386dea5a4d19ef2f8abda5cbf1ee5fc"
+      },
+      {
+        "path": "PNP/PureEquivalence.lean",
+        "sha256": "90c5bce4aa12be47d2e8e0c3b6e744cb6d3d5ee3363f5a49a1a59a70e5240786"
+      },
+      {
+        "path": "research/proofs/monotone-lift.md",
+        "sha256": "9b61e9f5913877abd6fdc92f25581bc14671c036794bc6ec072ba951c188311b"
+      },
+      {
+        "path": "verification/phase6.json",
+        "sha256": "a292e4920e8c9d4046e8bd6263b8f17e388409168385f712c98aa0a249b3b290"
+      },
+      {
+        "path": "verification/phase6-report.json",
+        "sha256": "167988966f4ae6969334bc112028d9f5eaed2040fd08696000de061f288a11e8"
+      }
+    ],
+    "snapshot": {
+      "ARBITRARY_TARGET": 1,
+      "COSTED_BANDS": 1,
+      "CUT": 1,
+      "FAMILY_BOUND": 1,
+      "FINITE_REVERSE": 1,
+      "INTERVAL": 1,
+      "LIFT_MACHINE": 1,
+      "LOCAL_MASS": 1,
+      "MACHINE_SIM": 1,
+      "MONO_LIFT": 1,
+      "NO_BLOCKER": 1,
+      "PROGRAM_LIFT": 1,
+      "RANK_OR_PAIR": 1,
+      "TEST_MODEL": 1,
+      "TRACE_EQUIVALENCE": 1
+    }
+  },
+  "event_id": "E000136",
+  "created_at": "2026-12-30T22:18:51.494368+00:00",
+  "previous": "7cbfe6db0febe3ae8556a7e2adfa42f5a0f4e4d928f20b17f5e01eb475695271",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "332f70b5a0c33344c0b180a7810e97aef6ef43108ad08dea797ab40302126bd4"
+}

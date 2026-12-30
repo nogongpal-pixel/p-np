@@ -1,0 +1,20 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "REVERSE_REF_01",
+    "program": "TRACES_03",
+    "route": "REVERSE_REF",
+    "base_event": "E000124",
+    "base_revision": "git:65072055adb56c06af9acf834bcbb8153cf3075b",
+    "executor": "codex",
+    "work_scope": [
+      "Correct the revision metadata for E000119 and E000120. Compare every pinned artifact with its Git blob and recheck the exported graphs."
+    ]
+  },
+  "event_id": "E000126",
+  "created_at": "2026-12-30T22:17:50.654332+00:00",
+  "previous": "3c80d6270576fbc91725362a8b60351f085dd471799506da20e3e038b6461a60",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "eb35503e6559aa51ae673c48be211a1f30235dad803d5458a0d384e1bed58d6a"
+}

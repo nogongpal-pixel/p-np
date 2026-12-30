@@ -1,0 +1,23 @@
+{
+  "type": "route",
+  "actor": "codex",
+  "payload": {
+    "id": "REVERSE_REF",
+    "claim": "P_NE_NP",
+    "mechanism": "A finite list represents all bounded monotone tests up to pointwise equality. Update pair weights in natural numbers to obtain either a small threshold or a pair of samples that can alternate.",
+    "question": "Which precise reverse and negative equivalences admit axiom-free proofs?",
+    "discriminator": "Check a strict integer gap, arbitrary polynomial budgets, empty layers, input representation and the distinction between negation and witnessed lengths.",
+    "success": "Recover a long trace from witnessed hardness and characterize the small-family obstruction without classical choice.",
+    "failure": "Any unbounded cost, double-negation elimination, or loss of fixed-length quantifier order invalidates the conclusion.",
+    "prerequisites": [],
+    "gain": 5,
+    "cost": 4,
+    "reopens": "E000120",
+    "changed_input": "No mathematical premise changed. The revision text was missing in the REVERSE_01 result E000119 and its reconciliation E000120. Resolve both references against the completed phase-five commit and verify the SHA-256 of all three artifact blobs there."
+  },
+  "event_id": "E000125",
+  "created_at": "2026-12-30T22:17:50.654272+00:00",
+  "previous": "c0528323fed08f3fc3d5f10a994b5fae4aec8b2a0d8efc879ce33ace037da925",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3c80d6270576fbc91725362a8b60351f085dd471799506da20e3e038b6461a60"
+}

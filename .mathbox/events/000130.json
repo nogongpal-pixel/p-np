@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "MONO_LIFT",
+    "statement": "For each NP family F with witness polynomial q there is an increasing NP family G such that F at length n agrees with G at the triple encoding of length 3(n+q(n)).",
+    "hypotheses": [],
+    "regime": "Identity witness length for G. Fixed new machine independent of n and q. Includes empty inputs and empty certificates.",
+    "level": "Constructive encoding PNP.Pure.Tape.Lift.raise_language",
+    "dependencies": [
+      "LIFT_MACHINE"
+    ]
+  },
+  "event_id": "E000130",
+  "created_at": "2026-12-30T22:18:51.125059+00:00",
+  "previous": "7a9233e643a6261ce6b530c3f6370407fb27a92be91fdff3d0281bde2f3754b5",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ebde3ff6775c90482d7e436f957df20eeada3f6fe9068b4fad59f545626e0223"
+}

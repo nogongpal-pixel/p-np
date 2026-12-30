@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "PROGRAM_LIFT",
+    "statement": "If a shared program computes the lifted family at length 3(n+q(n)), a program with at most n additional gates computes the original family at length n. Polynomial upper bounds pull back and witnessed hard lengths push forward.",
+    "hypotheses": [
+      "A pair of families with Embeds F G q and polynomial q for the asymptotic claims."
+    ],
+    "regime": "AND, OR and NOT cost one each. Free pins and constants. Natural-coefficient polynomials.",
+    "level": "Constructive cost transfer PNP.Pure.Tape.Lift.transfer, small_of_lift and lift_escapes",
+    "dependencies": [
+      "TEST_MODEL"
+    ]
+  },
+  "event_id": "E000131",
+  "created_at": "2026-12-30T22:18:51.125142+00:00",
+  "previous": "ebde3ff6775c90482d7e436f957df20eeada3f6fe9068b4fad59f545626e0223",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "593eed30cea6dc0407132fc49b5e3e4421ed97a23ea73f8f24914cfbaf691abc"
+}
