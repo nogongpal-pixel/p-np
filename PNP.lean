@@ -12,3 +12,9 @@ import PNP.PureCounting
 import PNP.PureLayer
 import PNP.PureSeparation
 import PNP.PureFamily
+import PNP.PureCompiler
+import PNP.PureProgram
+import PNP.PureMachine
+import PNP.PureTransition
+import PNP.PureTime
+import PNP.PureVerifier
