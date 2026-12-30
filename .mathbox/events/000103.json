@@ -1,0 +1,22 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "REVERSE_01",
+    "program": "TRACES_03",
+    "route": "REVERSE",
+    "base_event": "E000102",
+    "base_revision": "git:c415e1f84ac52d4648b6647df557668bf21a5239",
+    "executor": "codex",
+    "work_scope": [
+      "Prove finite coverage and boosting with integer weights including empty and singleton cases.",
+      "Construct two-way samples on one weight layer or glue tests into a polynomial circuit.",
+      "Distinguish ordinary negation from witnessed hard lengths and independently replay the proofs."
+    ]
+  },
+  "event_id": "E000103",
+  "created_at": "2026-12-30T21:05:06.424948+00:00",
+  "previous": "6f1f7fc0047eaf6f7caef45b75e9808b89f732b4be170afaca2d0a9c185c9a17",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "45c11e7d9fcdf0e19fa34bc3f1a39a98f0cd627829995b907e61bdf52d9c1a94"
+}

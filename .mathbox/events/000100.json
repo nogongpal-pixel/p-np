@@ -1,0 +1,55 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "FILTER_01",
+    "outcome": "succeeded",
+    "reason": "A concrete linear-time counterexample and marked-step bounds were verified. Concentration tests now charge the local error and cover both sides. No NP lower bound is claimed.",
+    "next_question": "Can the reverse direction from witnessed hardness to repeated pairs be proved constructively?",
+    "result_revision": "git:c415e1f84ac52d4648b6647df557668bf21a5239",
+    "artifacts": [
+      {
+        "path": "research/records/2026-12-30-marked-steps.md",
+        "sha256": "39ca2d1a521c26fcd820129b9e86c2316f1cae04c9bbd034c3a5b2b0232d159f"
+      },
+      {
+        "path": "PNP/PureAlternating.lean",
+        "sha256": "1d1e06eb548183bae518fca86c5a0d2a8bea4d7150511ad91e9faa382233c08c"
+      },
+      {
+        "path": "research/proofs/marked-steps.md",
+        "sha256": "8be28aedc3f92a65f42b9d82ff8dd1e2cc2754bfb12d52f2ea317f0258dfbd83"
+      },
+      {
+        "path": "verification/phase4.json",
+        "sha256": "a263735da9b94dc021c563df85fe5fbdb4dc9f8dc6ded34b52abe3fed6195a14"
+      },
+      {
+        "path": "verification/phase4-report.json",
+        "sha256": "7dd52a4c0ce7dfc298187e414fe005ec38fbde03a690879b5dc43f367852a687"
+      },
+      {
+        "path": "PNP/PureVerifier.lean",
+        "sha256": "ca039f3b420e203678b9b32df66e0427fd966e5e06b9ada010874ae1e0bfdd93"
+      },
+      {
+        "path": "PNP/PureCones.lean",
+        "sha256": "d025887984d230165d275ac924c9c875b64f5e7d1eb13f5444a68a469c843797"
+      },
+      {
+        "path": "PNP/PureMass.lean",
+        "sha256": "739a780d47133f11bd526fc809ae7c29252dc187c69c2866627f1f0b516dfca5"
+      }
+    ],
+    "evidence": [
+      "E000094",
+      "E000095",
+      "E000096"
+    ]
+  },
+  "event_id": "E000100",
+  "created_at": "2026-12-30T21:04:48.771188+00:00",
+  "previous": "ac659402fbb663bb3a5901489f527d78185b3b0d3c604c7e8612559e21b39472",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "74428e6323d9f3f25c598d8a52e28821cc0d41387cda359f92d13c18733cd55a"
+}

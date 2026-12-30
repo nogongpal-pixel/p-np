@@ -21,3 +21,14 @@ import PNP.PureVerifier
 import PNP.PureAlternating
 import PNP.PureCones
 import PNP.PureMass
+import PNP.PureWords
+import PNP.PureCycle
+import PNP.PureProduct
+import PNP.PureCatalogue
+import PNP.PureWeights
+import PNP.PureGame
+import PNP.PureBallot
+import PNP.PureLayerChoice
+import PNP.PureGlue
+import PNP.PureEquivalence
+import PNP.PureSingle
