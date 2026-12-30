@@ -1,0 +1,22 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "CLOCKS_01",
+    "program": "UNIFORM_04",
+    "route": "CLOCKS",
+    "base_event": "E000163",
+    "base_revision": "git:c0aa661ab4946ceb1cc80805d82e19305a6b96a9",
+    "executor": "codex",
+    "work_scope": [
+      "Prove coverage of the formal machine and verifier families under an explicit indexing.",
+      "Construct and compare diagonal labelings and nonuniform constant programs.",
+      "Investigate what conditional statements would suffice for a uniform NP witness."
+    ]
+  },
+  "event_id": "E000168",
+  "created_at": "2026-12-30T22:42:02.750240+00:00",
+  "previous": "283341eb68af87be15731f23176c14a08432a904d9d241e7ce910a90aee7a25e",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "7c0ad96bb01430be1854e60a4ade6a15fba168d768c53fa244d2dfddc8a33d4f"
+}

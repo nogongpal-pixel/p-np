@@ -1,0 +1,42 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "BALANCE_01",
+    "outcome": "succeeded",
+    "reason": "One increasing family has a strict whole-layer discrepancy bound against K times each polynomial size and is outside P. The same family has no established NP verifier.",
+    "next_question": "Can the verification requirement be derived from the structural and quantitative properties of this construction?",
+    "result_revision": "git:c0aa661ab4946ceb1cc80805d82e19305a6b96a9",
+    "artifacts": [
+      {
+        "path": "research/proofs/layer-discrepancy.md",
+        "sha256": "fb891827af0668bf90e1cb396f8a81eaa673c4db02013c9e1a62dc2b1a87ea0d"
+      },
+      {
+        "path": "research/records/2026-12-30-layer-discrepancy.md",
+        "sha256": "25e6dcdf2af5e644b9e414e0b02da817152cd804779f8b8d57c0fd7475a5874b"
+      },
+      {
+        "path": "verification/phase7-report.json",
+        "sha256": "821fba2957347137d49f5ecbac29e07871221e794dfdbc11cb37d902b1414538"
+      },
+      {
+        "path": "verification/phase7-all.json",
+        "sha256": "98b73a7c5d2d49c1de607adc0e4a897b99a598200d62cd0f5fee73d9fdc07f28"
+      }
+    ],
+    "evidence": [
+      "E000149",
+      "E000150",
+      "E000151",
+      "E000152",
+      "E000153",
+      "E000154"
+    ]
+  },
+  "event_id": "E000161",
+  "created_at": "2026-12-30T22:41:35.208964+00:00",
+  "previous": "6cabfd778b4895cdaab86a31535631f668c7de8cc201319ca09b4ff6d94df88c",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "7cacf8b369f7eaad63061ed8dbccc56a2756e61584df8bb79ae5a123ef43aa25"
+}
