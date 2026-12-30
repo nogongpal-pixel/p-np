@@ -1,0 +1,22 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "LIFT_01",
+    "program": "TRACES_03",
+    "route": "LIFT",
+    "base_event": "E000121",
+    "base_revision": "git:65072055adb56c06af9acf834bcbb8153cf3075b",
+    "executor": "codex",
+    "work_scope": [
+      "Implement a one-tape verifier with a polynomial clock and semantics for every length.",
+      "Prove fixed-certificate monotonicity and exact projection of padded words and witnesses.",
+      "Transfer small general programs and state both conditional equivalences for arbitrary NP families."
+    ]
+  },
+  "event_id": "E000122",
+  "created_at": "2026-12-30T21:36:46.520915+00:00",
+  "previous": "175bcf35a8cad3719f0ff7bfb511cb1d66bf13a147977c18167f736334990f4a",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "f0b51192ffaa7225502858572a6cd50367dc510923c451a42246a61a415e3abe"
+}
