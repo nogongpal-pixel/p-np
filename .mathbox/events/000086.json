@@ -1,0 +1,22 @@
+{
+  "type": "route-reconcile",
+  "actor": "codex",
+  "payload": {
+    "route": "MACHINE",
+    "results": [
+      "E000085"
+    ],
+    "base_event": "E000072",
+    "base_revision": "git:9e1d4e0099dead4257eeaed0be66c254e666f282",
+    "current_revision": "git:f0117338f6f2e200df2df0427ceb345bcf7e7ba3",
+    "decision": "succeeded",
+    "reason": "The cost-preserving test compiler, deterministic simulation and verifier implication passed direct and constructor-only kernel replay. There is no witness for the remaining antecedent.",
+    "next_question": "Which attempted witnesses are ruled out by monotonicity and concentration at marked steps?",
+    "conflicts": []
+  },
+  "event_id": "E000086",
+  "created_at": "2026-12-30T20:35:15.092111+00:00",
+  "previous": "09b779247ed1178578eb320cc5e9886cf218caf82c20e5b3b0ac804c1239deab",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "d268f9fa7a3ee32357052f5463522979c75af94c4548883c041d8cd9d807fd54"
+}

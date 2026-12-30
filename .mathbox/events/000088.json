@@ -1,0 +1,16 @@
+{
+  "type": "program",
+  "actor": "codex",
+  "payload": {
+    "id": "TRACES_03",
+    "goal": "P_NE_NP",
+    "objective": "Determine how much of the proposed witness criterion can be made exact and isolate what blocks obvious constructions. Check the constructive proof terms without axioms.",
+    "base_event": "E000087",
+    "base_revision": "git:f0117338f6f2e200df2df0427ceb345bcf7e7ba3"
+  },
+  "event_id": "E000088",
+  "created_at": "2026-12-30T20:35:34.993779+00:00",
+  "previous": "f92c02fa044ca57e223262b0109c9d8e950e0262d3db4fb7c705378e726402a0",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "4a2a9d0236aedb4c4a862819b7ef443b706a6f1a7d334d9d9e33f834bd9e0162"
+}

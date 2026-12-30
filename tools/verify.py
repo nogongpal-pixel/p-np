@@ -50,7 +50,7 @@ def scan():
         code = src.read_text(encoding="utf-8")
         if bad := BLOCKED_LEAN.search(code):
             raise ValueError(f"Inspect {bad[0]!r} in {src}")
-    docs = [*Path(".").glob("*.md"), *Path("harness").rglob("*.md"),
+    docs = [*Path(".").glob("*.md"), *Path("verification").rglob("*.md"), *Path("harness").rglob("*.md"),
             *Path("research").rglob("*.md")]
     count = 0
     for doc in docs:

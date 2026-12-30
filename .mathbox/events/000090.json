@@ -1,0 +1,22 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "FILTER_01",
+    "program": "TRACES_03",
+    "route": "FILTER",
+    "base_event": "E000087",
+    "base_revision": "git:f0117338f6f2e200df2df0427ceb345bcf7e7ba3",
+    "executor": "codex",
+    "work_scope": [
+      "Construct a linear time family with arbitrarily long traces and identify which hypothesis it violates.",
+      "Bound the mass or support visible to small monotone tests on marked transitions, accounting for accumulated error.",
+      "Test the proof closure of the entire constructive development, including auxiliary lemmas."
+    ]
+  },
+  "event_id": "E000090",
+  "created_at": "2026-12-30T20:35:34.994008+00:00",
+  "previous": "4d3bcae682760a24b3ef05b42bc62939d791cf2d2babc56adda8767f356181be",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "73420b2a97e014594394d16520b4efc5dfb850790188ac26f1efb79c40de4379"
+}

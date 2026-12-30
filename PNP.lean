@@ -18,3 +18,6 @@ import PNP.PureMachine
 import PNP.PureTransition
 import PNP.PureTime
 import PNP.PureVerifier
+import PNP.PureAlternating
+import PNP.PureCones
+import PNP.PureMass
