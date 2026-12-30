@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000030",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked signed weight factors, strict gap constants and threshold cost. The choice is nonuniform.",
+    "artifact": {
+      "path": "research/reviews/2026-12-30-first-circuit-audit.md",
+      "sha256": "bd0f5a2b5474dea2bc70419f82f3e0a427fb7dd1705b511ea8a8c525dd40cd22"
+    }
+  },
+  "event_id": "E000046",
+  "created_at": "2026-12-30T19:54:50.632694+00:00",
+  "previous": "6adef3f7047daa436306e8099433a16dcb0177e6d251ecf6b1d4bc7084420aaf",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "7746780304c8069ea612967f99795bbeb9a58409e65448ad8105653315168b0c"
+}

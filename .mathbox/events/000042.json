@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000026",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Conditioned on both ends of a random chain step, including mixed orientations.",
+    "artifact": {
+      "path": "research/reviews/2026-12-30-first-circuit-audit.md",
+      "sha256": "bd0f5a2b5474dea2bc70419f82f3e0a427fb7dd1705b511ea8a8c525dd40cd22"
+    }
+  },
+  "event_id": "E000042",
+  "created_at": "2026-12-30T19:54:50.596408+00:00",
+  "previous": "c754a21e4a0acd1759377126c638a7d6b0adc0136730b6039285b8c94425c6ad",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "a4d0b8aa537faad6b55db82a28fa04381e9ba64233ef5f0f3de2f4ace7283c72"
+}

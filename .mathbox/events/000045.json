@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000029",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Rechecked marked and unmarked error, independence of unchanged blocks and the order of averaging.",
+    "artifact": {
+      "path": "research/reviews/2026-12-30-first-circuit-audit.md",
+      "sha256": "bd0f5a2b5474dea2bc70419f82f3e0a427fb7dd1705b511ea8a8c525dd40cd22"
+    }
+  },
+  "event_id": "E000045",
+  "created_at": "2026-12-30T19:54:50.626270+00:00",
+  "previous": "04804196bbc30f0922ae3e4da036f12988ea52f5c5d5c2246bbbe98ab534c374",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "6adef3f7047daa436306e8099433a16dcb0177e6d251ecf6b1d4bc7084420aaf"
+}

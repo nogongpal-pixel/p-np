@@ -1,0 +1,80 @@
+# 순수 커널 검증을 재현하는 법
+
+**검증 범위**는 명시적으로 고른 정리와 그 정리들이 참조하는 선언입니다.
+정리의 가정은 그대로 남습니다. 정리가 언급하는 모든 대상이 존재한다는 주장이나
+P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
+
+## 1차 검증
+
+[검사 대상 12개](phase1.json) · [실제 결과](phase1-report.json) ·
+[검증한 소스 버전](https://github.com/nogongpal-pixel/p-np/tree/be0d28a0bf3633c89bda1d2a37d3050d2e1d6c48)
+
+| 파일 | 확인한 내용 | 남아 있는 조건 |
+|---|---|---|
+| [PureCircuit](../PNP/PureCircuit.lean) | NOT 게이트 입력의 순위, 출력의 홀짝, 단조성, 각 기준별 게이트 수 | 공유를 허용하는 `Program`과 `Test`의 명시적 의미 |
+| [PurePath](../PNP/PurePath.lean) | 오차 누적과 $k<2^q$ | 정수 중복도를 갖는 유한 표본과 방향별 비교 |
+| [PureBands](../PNP/PureBands.lean) | 어려운 구간 추출과 길이 총합 | 상단 절단 검사가 주어진 예산에 들어가는 정수 통계량 |
+| [PureSparse](../PNP/PureSparse.lean) | 희소 입력에서 단조 시뮬레이션이 정확함 | 유한 입력 목록, 색 구분, 양·음 신호의 정확성, 색칠 덮개 |
+
+같은 주장 일부를 명제 논리로 표현한 초기 파일도 보존합니다.
+`Pure` 정리의 증명에 필요한 부분만 추출하면 초기 파일의 자료형을
+가져오더라도 공리 의존성이 남지 않습니다. 초기 파일 전체에 대한
+`#print axioms` 결과에는 `propext`, `Classical.choice`, `Quot.sound`가
+나올 수 있습니다. **저장소의 모든 정리가 무공리라는 주장은 하지 않습니다.**
+
+## 명령
+
+Lean 4.36.0, Git 및 Python 3.11 이상에서 저장소 루트에서 실행합니다.
+`lean-toolchain`과 같은 버전이 설치되어 있어야 합니다. 첫 명령은
+지정한 정리의 증명 항을 확인합니다. 두 번째 명령은 **추가로**
+`PNP`의 임포트까지 빈 환경에서 다시 확인합니다.
+
+```sh
+python -B tools/kernel_check.py --targets verification/phase1.json
+python -B tools/kernel_check.py --targets verification/phase1.json --fresh
+```
+
+[검사 스크립트](../tools/kernel_check.py)는 `.work/kernel-…` 아래 빈
+폴더에 `lean -t 0`으로 의존 순서대로 컴파일합니다. 현재 프로젝트의
+기존 `.olean`을 재사용하지 않습니다. `leanexport`가 출력한 원본에는
+지정한 정리의 본문이 전부 있어야 합니다. 공리, 불투명 선언, 안전하지 않은
+선언, 미지원 레코드, 누락된 대상은 거부합니다. 검사 결과는 매번 새 폴더에
+남으며 이전 결과를 덮어쓰지 않습니다.
+
+1. `direct.jsonl`은 원본입니다. `leanchecker --from-export`와
+   `leanchecker-paranoid --from-export`에 각각 넣고, Nanoda에서
+   허용 공리 목록을 비워 검사합니다. 문자열 확장은 끕니다.
+2. `constructors.jsonl`은 [별도 변환](../tools/unary_export.py)으로
+   자연수 리터럴을 `Nat.zero`와 `Nat.succ` 생성자로 바꾸고 동일한 부분식의
+   번호를 합친 파일입니다. 같은 세 검사기를 다시 실행합니다.
+   Nanoda의 자연수·문자열 확장을 모두 끕니다. 원본 검사를 대체하지 않습니다.
+3. `report.json`은 소스와 두 내보내기 파일의 SHA-256 및 각 검사 결과를
+   기록합니다. 버전과 운영체제에 따라 내보내기 파일의 바이트가 달라질 수 있습니다.
+   특정 체크포인트를 재현할 때는 해당 소스 버전을 사용합니다.
+
+1차에서는 각각 선언 531개가 통과했고 두 파일 모두 공리 선언은 0개였습니다.
+기본 검사기와 강화 검사기는 같은 Lean 코드 계열입니다.
+[Nanoda](https://github.com/ammkrn/nanoda_lib)는 별도 구현입니다.
+검증에 사용한 버전은 0.4.17입니다. 각 검사는 운영체제, 실행 파일 및
+입출력 형식이 의도대로 작동한다고 전제합니다.
+
+## Lean4Lean을 통한 추가 확인
+
+Windows에 동봉된 `lean4lean`은 이 환경에서 객체 파일 헤더를 읽지 못했습니다.
+프로젝트와 같은 Lean 4.36.0을 쓰는 [Lean4Lean 소스](https://github.com/digama0/lean4lean/tree/d0d21c1f65677ea6b6cbf302e3c5f4b5d55c1436)로
+별도 빌드했습니다. Batteries 의존성은 해당 저장소 잠금 파일의
+`b4b25a3886a16daacaf6615c2eea7170a6e8f458`입니다.
+이 도구만 처음 빌드할 때는 별도 소스와 네트워크가 필요합니다.
+
+```sh
+git clone https://github.com/digama0/lean4lean.git .work/lean4lean-4.36
+git -C .work/lean4lean-4.36 checkout --detach d0d21c1f65677ea6b6cbf302e3c5f4b5d55c1436
+lake -d .work/lean4lean-4.36 build lean4lean
+python -B tools/kernel_check.py --targets verification/phase1.json --fresh --lean4lean .work/lean4lean-4.36/.lake/build/bin/lean4lean.exe
+```
+
+Unix에서는 마지막 실행 파일의 `.exe` 확장자를 생략합니다.
+동시 실행의 비정상 종료를 피해 모듈을 하나씩 검사합니다.
+`lean4lean`의 모듈별 검사는 그 모듈에 새로 들어온 선언을 검사합니다.
+임포트 전체 재검사는 Lean의 `--fresh`가 맡습니다.
+각 결과는 수학적 진술과 구현이 의도한 바를 반영하는지에 대한 검토와 함께 읽어야 합니다.

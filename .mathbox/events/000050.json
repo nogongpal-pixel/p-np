@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000034",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Source mapping only. The cited theorem implies the named premise with the stated version and budget.",
+    "artifact": {
+      "path": "research/reviews/2026-12-30-first-circuit-audit.md",
+      "sha256": "bd0f5a2b5474dea2bc70419f82f3e0a427fb7dd1705b511ea8a8c525dd40cd22"
+    }
+  },
+  "event_id": "E000050",
+  "created_at": "2026-12-30T19:54:50.654986+00:00",
+  "previous": "f54ed5a2e4d535531d566d783e8688983dee3894d4b7d00f6adae7e08b21fa0c",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "c6134341767fc52832a40b321f1e50d7f3bc56da6962dd65ce8fe3aea6350ae4"
+}

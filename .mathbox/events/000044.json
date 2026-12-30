@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000028",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Rechecked attainable extreme ranks and restrictions on the disjoint child domains.",
+    "artifact": {
+      "path": "research/reviews/2026-12-30-first-circuit-audit.md",
+      "sha256": "bd0f5a2b5474dea2bc70419f82f3e0a427fb7dd1705b511ea8a8c525dd40cd22"
+    }
+  },
+  "event_id": "E000044",
+  "created_at": "2026-12-30T19:54:50.614143+00:00",
+  "previous": "81568ff73a33e32107b7f2dc73027ffa84f37915f79e4af23ff44a9f9c30df72",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "04804196bbc30f0922ae3e4da036f12988ea52f5c5d5c2246bbbe98ab534c374"
+}
