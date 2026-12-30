@@ -1,0 +1,17 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "LAYER",
+    "statement": "If each weight layer of an interval of span at most d has a monotone size-m representative of monotone f, a clamped separator exists of size at most (d+2)^2 n^d (m+8n^2+1).",
+    "hypotheses": [],
+    "regime": "n>=2. Layer representatives may behave arbitrarily off their layer.",
+    "level": "Lemma L",
+    "dependencies": []
+  },
+  "event_id": "E000021",
+  "created_at": "2026-12-30T19:36:16.239976+00:00",
+  "previous": "04cf651a14f17ba1b1c87fd88d9d02eb2772a2bf828c5198cbfe2e695d8d9a08",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "f177851b9825271c36e22c5aebd3c80461d6592ea3d35efe45d9e25266d2d70b"
+}

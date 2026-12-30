@@ -1,0 +1,17 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "ITERATE",
+    "statement": "Walk capacities compose exactly for disjoint nonconstant monotone inner functions. For J on a,b groups and two controls the score is (a+b+2)t-min(t,a-2,b-2). For fixed essential F of arity b, w_t(F)=bt-lambda eventually.",
+    "hypotheses": [],
+    "regime": "Per-bit descent capacities on parity grids, a,b>=2 and t>=1 for J",
+    "level": "Composition and iteration",
+    "dependencies": []
+  },
+  "event_id": "E000017",
+  "created_at": "2026-12-30T19:36:16.239756+00:00",
+  "previous": "3d60d82a71f10619e93b7e36f9aba5cbb71d3e3e7d2d1685ee31ce38224ad81a",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "5b57df69bb112af0ed7410c62289897026cc87e6b5dfcb042519f49450ec4b5b"
+}

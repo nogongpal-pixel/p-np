@@ -1,0 +1,49 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "FINITE",
+    "kind": "computation",
+    "manifest": {
+      "path": "research/runs/finite-02/manifest.json",
+      "sha256": "b3070304142045d6a115bfbe2d06c7b02b22508f6c86d504d47160924a9bd04c"
+    },
+    "assertion": "The two scores equal essential arity on all monotone truth tables through arity five. The selected arity-six and address witnesses give (6,5,6) and (10,9). The sparse profile tests hold for 1<=k<=n<=4.",
+    "bounds": "Exhaustive arities 0..5, one arity-six and one arity-ten table, all supports and colorings with 1<=k<=n<=4. At most 4^10 grid states.",
+    "non_claims": [
+      "No enumeration of all functions at arity six or above.",
+      "No asymptotic circuit lower bound follows from this run."
+    ],
+    "summary": "The deterministic experiment reported 7780 tables, two separate witnesses and 98 sparse cases with 20932 enabled branches. No general proof is inferred.",
+    "artifacts": [
+      {
+        "path": "research/experiments/contract.json",
+        "sha256": "10efc622cbe04b2f4e195dc188665a52df0c220ee95fb0eb78dad6c8a38e7acc"
+      }
+    ],
+    "manifest_inputs": [
+      {
+        "path": "research/experiments/finite.py",
+        "sha256": "24582f0f7cd5f8efeba4b36b85ccee95a40fe6812842a4372d2768b43792823c"
+      }
+    ],
+    "manifest_outputs": [
+      {
+        "path": "research/runs/finite-02/stdout.txt",
+        "sha256": "62b08e7cc405cf7329f5a3d8e0cf8cb97a8d1df177eea50be167dd2e845b41a1"
+      },
+      {
+        "path": "research/runs/finite-02/stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "snapshot": {
+      "FINITE": 1
+    }
+  },
+  "event_id": "E000040",
+  "created_at": "2026-12-30T19:48:56.182852+00:00",
+  "previous": "d086768397adfc333ff1562183cd16c3881ed198776c1b95c025fe59dbbf9214",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "c59525496d90c2e947411bb1f3370cc765a7953e4df89078b7e2c04a34e0eec2"
+}

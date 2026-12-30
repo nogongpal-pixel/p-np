@@ -1,0 +1,24 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "SIX",
+    "kind": "proof",
+    "requires": [],
+    "summary": "Pair symmetries exclude a full pivot tree and six specified falls achieve a full walk. The argument does not rely on enumeration.",
+    "artifacts": [
+      {
+        "path": "research/proofs/witnesses.md",
+        "sha256": "b9f6c378cf87e4c68257eedad0b1ba0e3c54602f941a3752bbd5e77b9963f4f1"
+      }
+    ],
+    "snapshot": {
+      "SIX": 1
+    }
+  },
+  "event_id": "E000031",
+  "created_at": "2026-12-30T19:48:56.106452+00:00",
+  "previous": "6c803fb981afd8aaf54476cd6cef52bcf0c95a8dfbebc0e1d1b10052b4919113",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "9efebe201b03d9531be35cf7bdd8462d2a3f14a9eced2c0aa298738e1f72cf30"
+}

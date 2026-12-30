@@ -1,0 +1,27 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "HARD_BASE",
+    "kind": "source",
+    "identifier": "arXiv:2608.07611",
+    "version": "v2, 2026-12-16",
+    "locator": "Theorem 4 on p.7 and Section 9 p.29",
+    "translation": "Use the logspace-uniform NC^2 family with worst-case randomized monotone lower bound in the smaller deterministic exact model and evaluate its uniform circuits in P.",
+    "summary": "Uniform NC^2 yields P. The worst-case randomized lower bound covers deterministic exact circuits, and the stated padding covers all large lengths.",
+    "artifacts": [
+      {
+        "path": "research/sources.md",
+        "sha256": "39fcbfa61f366ada1cc786528708a325f642e903c84de68406d916278b362a99"
+      }
+    ],
+    "snapshot": {
+      "HARD_BASE": 1
+    }
+  },
+  "event_id": "E000034",
+  "created_at": "2026-12-30T19:48:56.116176+00:00",
+  "previous": "595a05fc3741acfaf4a602ef6d99892a5e8d203ce42e6ba3daac7362e6c7ed3f",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "7d455d0314ed6af35ecb1c1ae0ffbc1b909b50aaeaa7b0cb2e560cf0b62f7224"
+}

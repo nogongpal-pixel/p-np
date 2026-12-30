@@ -1,0 +1,35 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "RATE",
+    "kind": "proof",
+    "requires": [
+      "E000034",
+      "E000030",
+      "E000033",
+      "E000032"
+    ],
+    "summary": "Capacity-weighted selector walks, a scale restriction and two shared-inverter constructions sandwich the leading rate. The family is in P.",
+    "artifacts": [
+      {
+        "path": "research/proofs/address-rate.md",
+        "sha256": "9470a6f3550d3069f345e8a31aca54f451b07cd6ed1f9af03805662fbc052cb3"
+      }
+    ],
+    "snapshot": {
+      "ADDRESS": 1,
+      "CUT": 1,
+      "HARD_BASE": 1,
+      "ITERATE": 1,
+      "RATE": 1,
+      "VOTE": 1,
+      "WALK": 1
+    }
+  },
+  "event_id": "E000035",
+  "created_at": "2026-12-30T19:48:56.129712+00:00",
+  "previous": "7d455d0314ed6af35ecb1c1ae0ffbc1b909b50aaeaa7b0cb2e560cf0b62f7224",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "c6113d5760cb9fb420f48f6ee8abdb5bc471a4f46aa9a31ae6af493b9e2e48b4"
+}

@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "WALK",
+    "statement": "With directed error sum below one, a path of k exact positive-to-negative steps forces k<2^q. On the parity grid this yields w(F)<2^q. With worst-case error rho<1/2, 1+(1-2rho)w(F)<=2^q(1+sum eta_i).",
+    "hypotheses": [
+      "All monotone size-S tests satisfy the per-step inequalities. Randomized members each obey both circuit budgets."
+    ],
+    "regime": "Moving thresholds and independent product block laws",
+    "level": "Lemma T and Theorem W",
+    "dependencies": [
+      "CUT"
+    ]
+  },
+  "event_id": "E000013",
+  "created_at": "2026-12-30T19:36:16.239528+00:00",
+  "previous": "30864d6d83715b3a8116de3b8fb2e1380f8353a5c08d3afcf7836ade7b5c157b",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8943444be795160e847c06025f4451f6d9c05ad9cae94287d39e7228ceec5aef"
+}

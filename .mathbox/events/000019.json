@@ -1,0 +1,24 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "RATE",
+    "statement": "For each fixed rational gamma>0 the all-essential monotone P family in Theorem R has necessary and sufficient leading NOT fraction min(1,2gamma/(1+gamma)) with additive O(log log N) at polynomial size.",
+    "hypotheses": [
+      "The monotone lower bound supplied by HARD_BASE."
+    ],
+    "regime": "Every fixed size exponent for the lower bound and some fixed exponent for the upper. Worst-case fixed error below one half allowed.",
+    "level": "Theorem R conditional on external premise",
+    "dependencies": [
+      "HARD_BASE",
+      "VOTE",
+      "ITERATE",
+      "ADDRESS"
+    ]
+  },
+  "event_id": "E000019",
+  "created_at": "2026-12-30T19:36:16.239871+00:00",
+  "previous": "a4d4cd8814ed459b1854315f1aeced95c783ca565839449b47c6545cc1100ccb",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "02176c798f543b2fc969aa7924097c6880ab135c12307b7187cf98baec2b8c8e"
+}

@@ -1,0 +1,24 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "ITERATE",
+    "kind": "proof",
+    "requires": [],
+    "summary": "Interleave the output changes of maximizing inner walks. Count lost falls between full and empty groups. Pad a minimum-waste covering walk.",
+    "artifacts": [
+      {
+        "path": "research/proofs/iteration.md",
+        "sha256": "0243be02742285f65359d521fae3fff0ad099e25d9e7b4eda628517cc8f8b7ed"
+      }
+    ],
+    "snapshot": {
+      "ITERATE": 1
+    }
+  },
+  "event_id": "E000033",
+  "created_at": "2026-12-30T19:48:56.113179+00:00",
+  "previous": "244707ebac5bfe533fae67ebdb82e909f0c5ec24b2098f9a558ed00e5d59b11d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "595a05fc3741acfaf4a602ef6d99892a5e8d203ce42e6ba3daac7362e6c7ed3f"
+}

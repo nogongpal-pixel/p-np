@@ -1,0 +1,24 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "COVER",
+    "kind": "proof",
+    "requires": [],
+    "summary": "Monotone anchor certificates permit switching from the boosted threshold to the plain weight tail at the marked step. Tail sums telescope without independence.",
+    "artifacts": [
+      {
+        "path": "research/proofs/concentration.md",
+        "sha256": "cda4464f34acf40ff911009e5d1eeaca20e6f486bc8ac9c3771ec26c2f8fd68a"
+      }
+    ],
+    "snapshot": {
+      "COVER": 1
+    }
+  },
+  "event_id": "E000039",
+  "created_at": "2026-12-30T19:48:56.158575+00:00",
+  "previous": "d51bfed248207ad137f5a3169acf21f53bce97bc9c6eaab3b31d4f17558e0e9f",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "d086768397adfc333ff1562183cd16c3881ed198776c1b95c025fe59dbbf9214"
+}

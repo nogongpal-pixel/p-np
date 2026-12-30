@@ -1,0 +1,32 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "INTERVAL",
+    "kind": "proof",
+    "requires": [],
+    "summary": "Preserve a tail mass after the paid loss. Each marked transition gives a feasible cut with no feasible successor, forcing a hard interval.",
+    "artifacts": [
+      {
+        "path": "research/proofs/intervals.md",
+        "sha256": "965127dee6ebeb140b11bc8703dcd557ecd2f458183ccc76d0ef516299aa6264"
+      },
+      {
+        "path": "PNP/Bands.lean",
+        "sha256": "390b87b8b36a901205224a2593bd6fc04f66660e831f72026fbe2ed5e835b530"
+      },
+      {
+        "path": "PNP/PureBands.lean",
+        "sha256": "2df191ff2ecbef8f63dfdac2cd7c2a34930bdc895edf56853f9198272748bfb6"
+      }
+    ],
+    "snapshot": {
+      "INTERVAL": 1
+    }
+  },
+  "event_id": "E000036",
+  "created_at": "2026-12-30T19:48:56.137901+00:00",
+  "previous": "c6113d5760cb9fb420f48f6ee8abdb5bc471a4f46aa9a31ae6af493b9e2e48b4",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "14be0e1305f459424be79b7013e23c2f8c063fc99f309d2bac9b53cf646fd5b3"
+}

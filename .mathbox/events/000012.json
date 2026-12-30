@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "SPLIT",
+    "statement": "Any exact circuit of size S with q NOT gates for disjoint monotone composition G=F(h_i) satisfies p(F)<2^q if each inner monotone size exceeds S.",
+    "hypotheses": [
+      "F monotone and all h_i nonconstant monotone with disjoint blocks."
+    ],
+    "regime": "Pivotal recurrence in the block note, binary gates",
+    "level": "Theorem P",
+    "dependencies": [
+      "CUT"
+    ]
+  },
+  "event_id": "E000012",
+  "created_at": "2026-12-30T19:36:16.239460+00:00",
+  "previous": "bc496bcbee7ee2299e9c1e5089260d5227d4ac0ccf6c80566d026abb3d4f0a2e",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "30864d6d83715b3a8116de3b8fb2e1380f8353a5c08d3afcf7836ade7b5c157b"
+}

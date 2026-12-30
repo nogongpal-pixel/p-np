@@ -1,0 +1,17 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "FIBERS",
+    "statement": "A nondecreasing Q-level rank on the n-cube with at most k equal-rank immediate predecessors per vertex needs Q>=1+sum_{j=1}^n max(0,1-k/j). Components with either orientation of radius k require Q>=1+n-2k(1+ln(n/k)) for 1<=k<=n.",
+    "hypotheses": [],
+    "regime": "Integer ranks, component orientation fixed per component",
+    "level": "Theorem F",
+    "dependencies": []
+  },
+  "event_id": "E000010",
+  "created_at": "2026-12-30T19:36:16.239317+00:00",
+  "previous": "3025e1c75a484d8a1bc3f232d8b66af5bac213eb3a72b09a171d3c64489d87fc",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e68a025ec16d14f62f1f08654880761367c247f92e05e2878e6e325b3eaf1cfc"
+}

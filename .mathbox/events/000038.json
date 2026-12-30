@@ -1,0 +1,33 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "CYCLE",
+    "kind": "proof",
+    "requires": [
+      "E000036",
+      "E000037",
+      "E000030"
+    ],
+    "summary": "Short hard intervals force one hard layer. Conversely select a hard layer, use the pair-weight proof of V there, and dualize the tests on that layer. A middle-layer encoding lifts arbitrary NP languages.",
+    "artifacts": [
+      {
+        "path": "research/proofs/intervals.md",
+        "sha256": "965127dee6ebeb140b11bc8703dcd557ecd2f458183ccc76d0ef516299aa6264"
+      }
+    ],
+    "snapshot": {
+      "CUT": 1,
+      "CYCLE": 1,
+      "INTERVAL": 1,
+      "LAYER": 1,
+      "VOTE": 1,
+      "WALK": 1
+    }
+  },
+  "event_id": "E000038",
+  "created_at": "2026-12-30T19:48:56.154750+00:00",
+  "previous": "6e317be6669569fb72e20349ff9ab7f2db2ed03a5ccfe543e42d8a763accc284",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "d51bfed248207ad137f5a3169acf21f53bce97bc9c6eaab3b31d4f17558e0e9f"
+}

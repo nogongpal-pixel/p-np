@@ -1,0 +1,32 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "SPARSE",
+    "kind": "proof",
+    "requires": [],
+    "summary": "The active colors branch dominates the legal positive rails. One injective coloring forces consistency of all enabled branches. A union bound and shared except-one tests give the gate count.",
+    "artifacts": [
+      {
+        "path": "research/proofs/sparse.md",
+        "sha256": "947509dc0d33f612212e227f2f40d963c19abed998dfdb10e90b5965f8e5dc62"
+      },
+      {
+        "path": "PNP/Sparse.lean",
+        "sha256": "f8a7873839a96d72ae3a3ade4e69c8488c6ffcf8911ec6ae903fa2c83e2746fe"
+      },
+      {
+        "path": "PNP/PureSparse.lean",
+        "sha256": "46707b490ef348bccb27da9ac445795c07f8295aefbefa2937e482b63eb4ad17"
+      }
+    ],
+    "snapshot": {
+      "SPARSE": 1
+    }
+  },
+  "event_id": "E000025",
+  "created_at": "2026-12-30T19:48:56.059827+00:00",
+  "previous": "7c3ad1a5fe6bc88e4dfd6c64da83aa8b4b5a1c2fe2631f911e20f8ff24cb2024",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "00c5ae254b970f9cb6e44a2fcdc42528414ff866193a08db529b6de118799819"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "VOTE",
+    "statement": "For b disjoint copies of a nonconstant monotone u-bit h in monotone F with 2^q<=w(F), exact size S implies L+(h)<=T S+2T^2 for T=8b^2(u+1). The same hardness gives 2^(q+1)>1+(1-2rho)w(F) at worst-case error rho<1/2.",
+    "hypotheses": [],
+    "regime": "Binary monotone size and nonuniform voting, b,u>=1",
+    "level": "Theorem V",
+    "dependencies": [
+      "WALK"
+    ]
+  },
+  "event_id": "E000014",
+  "created_at": "2026-12-30T19:36:16.239585+00:00",
+  "previous": "8943444be795160e847c06025f4451f6d9c05ad9cae94287d39e7228ceec5aef",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e9cbb629679c11ff09e5223d3e0bf271a01ad5939d6edfc8e0421d9005db2f8f"
+}

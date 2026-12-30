@@ -1,0 +1,17 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "ADDRESS",
+    "statement": "The monotone weight-k address function on m address bits and C(m,k) data bits has every bit essential and w=2m+1.",
+    "hypotheses": [],
+    "regime": "m>=4 and 2<=k<=m-2",
+    "level": "Address witness",
+    "dependencies": []
+  },
+  "event_id": "E000016",
+  "created_at": "2026-12-30T19:36:16.239707+00:00",
+  "previous": "14e7cabaeba1300be72fedd50f28c3f5e71d3c1b74d0c8abbcfd8b1c8c3e0105",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3d60d82a71f10619e93b7e36f9aba5cbb71d3e3e7d2d1685ee31ce38224ad81a"
+}

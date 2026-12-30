@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "COVER",
+    "statement": "For arbitrary directed segments, the summed expected excess g_j(X)-|X| at segment starts is at most n+(n+d+1)*epsilon where epsilon is total error.",
+    "hypotheses": [
+      "At most m anchors per segment. Budget S>=2n^2+(n+1)m B_d(n)+1."
+    ],
+    "regime": "Theorem COV on a monotone predicate, n>=1 and 0<=d<=n",
+    "level": "Concentration obstruction",
+    "dependencies": []
+  },
+  "event_id": "E000023",
+  "created_at": "2026-12-30T19:36:16.240080+00:00",
+  "previous": "26b8a06486228dbc8d9a26d93a9332ce58cc462a9d59d50513a8c77d9d25494b",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "1460ea2d3dd0edd2ecb6d4ec77acdcb635143e02d053d5c2b4817ce4b07afeff"
+}

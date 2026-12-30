@@ -1,0 +1,16 @@
+{
+  "roots": [
+    "PNP.Pure.Test.increasing",
+    "PNP.Pure.rank_bound",
+    "PNP.Pure.rank_increasing",
+    "PNP.Pure.code_bound",
+    "PNP.Pure.output_parity",
+    "PNP.Pure.cut_test",
+    "PNP.Pure.reach",
+    "PNP.Pure.lower_bound",
+    "PNP.Pure.extract",
+    "PNP.Pure.capacity",
+    "PNP.Pure.short_bands",
+    "PNP.Pure.sparse_simulation"
+  ]
+}

@@ -66,7 +66,7 @@ def scan():
     print(f"{len(inputs)} Lean files, {len(docs)} Markdown files, {count} local links checked.")
 
 
-def lean_check():
+def setup_lean():
     toolchain = Path("lean-toolchain").read_text(encoding="utf-8").strip()
     name = toolchain.replace("/", "--").replace(":", "---")
     home = Path(os.getenv("ELAN_HOME") or Path.home() / ".elan")
@@ -81,6 +81,11 @@ def lean_check():
     if f"version {pinned}," not in version and f"version {pinned} " not in version:
         raise ValueError(f"Expected {pinned}, got {version.strip()}")
     print(version.strip())
+    return pinned
+
+
+def lean_check():
+    setup_lean()
     run("lake", "build")
     # Re-query the imported declarations so a cached build is checked too.
     names = []
@@ -94,8 +99,14 @@ def lean_check():
                             stdout=subprocess.PIPE, timeout=120, check=False)
     report = result.stdout.decode("utf-8")
     print(report.rstrip())
-    if result.returncode or report.count("depend") != len(names):
+    reports = re.findall(r"'([^']+)' (does not depend on any axioms|depends on axioms: \[[^\]]*\])", report)
+    if result.returncode or len(reports) != len(names):
         raise ValueError("Incomplete Lean axiom report")
+    for name, (actual, status) in zip(names, reports):
+        if actual != name and not actual.endswith("." + name):
+            raise ValueError(f"Expected a report for {name}, got {actual}")
+        if actual.startswith("PNP.Pure.") and status != "does not depend on any axioms":
+            raise ValueError(f"Unexpected axiom in {actual}: {status}")
     for term in re.findall(r"depends on axioms: \[([^\]]*)\]", report):
         if extras := {a.strip() for a in term.split(",")} - ALLOWED:
             raise ValueError(f"Unexpected axioms: {sorted(extras)}")

@@ -1,0 +1,28 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "VOTE",
+    "kind": "proof",
+    "requires": [
+      "E000029"
+    ],
+    "summary": "A multiplicative-weights choice of tests gives a strict vote gap on all opposite-label pairs unless a pair of distributions has small directed error. Then apply the walk proof.",
+    "artifacts": [
+      {
+        "path": "research/proofs/vote.md",
+        "sha256": "001d738cd89f69c49731e738190c526af521c0fb08831a88a0e0b134bebe399f"
+      }
+    ],
+    "snapshot": {
+      "CUT": 1,
+      "VOTE": 1,
+      "WALK": 1
+    }
+  },
+  "event_id": "E000030",
+  "created_at": "2026-12-30T19:48:56.103212+00:00",
+  "previous": "fa7231a976829d2fa6f6b504682b36ee3ef206c587012f2951fdf2a6836ba7cc",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "6c803fb981afd8aaf54476cd6cef52bcf0c95a8dfbebc0e1d1b10052b4919113"
+}
