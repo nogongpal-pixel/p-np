@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "INTEGER_PAIRS",
+    "statement": "For an integer p>0 and a list of at most 2^b/2 Boolean tests, orienting M=p^2(2b+1) consecutive pairs controls each absolute hit discrepancy by p(2b+1)-1.",
+    "hypotheses": [
+      "At least 2M input points."
+    ],
+    "regime": "Finite lists of points. A multiset of tests is allowed.",
+    "level": "PNP.Pure.Balance.within_catalogue",
+    "dependencies": [
+      "RANK_OR_PAIR"
+    ]
+  },
+  "event_id": "E000143",
+  "created_at": "2026-12-30T22:38:21.979344+00:00",
+  "previous": "8f81d955005a516ece2d7121ab4c7851dd1cdfb93080f60714b50e52ad9530da",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "04a89b06698d4f201a9d6fbb253c712cc8cedae7f23700fcb177e861bf8c0ceb"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000149",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked both orientations, the initial factor two, the integer product invariant and the strict final gap.",
+    "artifact": {
+      "path": "research/records/2026-12-30-layer-discrepancy.md",
+      "sha256": "25e6dcdf2af5e644b9e414e0b02da817152cd804779f8b8d57c0fd7475a5874b"
+    }
+  },
+  "event_id": "E000155",
+  "created_at": "2026-12-30T22:39:39.483877+00:00",
+  "previous": "6d455ef5ec3735b65f9c00ddad6c4b8678bf13938c0d9dcfa80541c882599ca3",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "2dad6d149a9549be8ffa049cf253ecdd377114e3dc42d3f6c34550d677cdd1cb"
+}

@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "LAYER_ACCURACY",
+    "statement": "For every polynomial S, at every sufficiently large n, each general program of size at most K*S(n) has accuracy strictly between (K-1)/(2K) and (K+1)/(2K) against the fixed target.",
+    "hypotheses": [],
+    "regime": "K=2^floor(n/4). Uniform on the first largest Hamming layer only.",
+    "level": "PNP.Pure.Balance.huge_sample, huge_layer and exponential",
+    "dependencies": [
+      "LONG_EXAMPLE",
+      "TEST_MODEL"
+    ]
+  },
+  "event_id": "E000146",
+  "created_at": "2026-12-30T22:38:21.979459+00:00",
+  "previous": "87083d3c853c86921f0af878ed2e4b79bb108dbdd15ce22f6224c5e5df52e77b",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3fd04ce2112ff08ee931bb1c477551db622f80aaec900677813869e2f604bdd3"
+}

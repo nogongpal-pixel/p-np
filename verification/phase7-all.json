@@ -1,0 +1,156 @@
+{
+  "audit_scripts": {
+    "tools/ExportProject.lean": "5de6d8411f8b91c62c2057adb87ae213c92f4c31ce1db2e69f12892def04558e",
+    "tools/export_all.py": "a6a18fc11a67a3e397c69be2537d732bd0a9d6a57aa6e96fb7979c0170d3184b"
+  },
+  "by_module": {
+    "PNP.PureAlternating": 43,
+    "PNP.PureBalanceAgreement": 8,
+    "PNP.PureBalanceChoice": 29,
+    "PNP.PureBalanceDistinct": 17,
+    "PNP.PureBalanceFamily": 18,
+    "PNP.PureBalanceFinite": 16,
+    "PNP.PureBalanceGap": 11,
+    "PNP.PureBalanceGrowth": 4,
+    "PNP.PureBalanceLayer": 23,
+    "PNP.PureBalancePrediction": 19,
+    "PNP.PureBalanceRemainder": 9,
+    "PNP.PureBalanceSamples": 22,
+    "PNP.PureBalanceScale": 20,
+    "PNP.PureBalanceWhole": 21,
+    "PNP.PureBalanceWitnesses": 10,
+    "PNP.PureBallot": 14,
+    "PNP.PureBands": 42,
+    "PNP.PureCatalogue": 40,
+    "PNP.PureCatalogueSize": 8,
+    "PNP.PureCircuit": 85,
+    "PNP.PureCompiler": 29,
+    "PNP.PureCones": 42,
+    "PNP.PureCounting": 19,
+    "PNP.PureCycle": 11,
+    "PNP.PureEquivalence": 19,
+    "PNP.PureFamily": 49,
+    "PNP.PureGame": 12,
+    "PNP.PureGlue": 14,
+    "PNP.PureJourney": 19,
+    "PNP.PureLayer": 40,
+    "PNP.PureLayerChoice": 20,
+    "PNP.PureLiftBridge": 8,
+    "PNP.PureLiftCode": 32,
+    "PNP.PureLiftComputation": 19,
+    "PNP.PureLiftFront": 11,
+    "PNP.PureLiftIndex": 15,
+    "PNP.PureLiftLaunch": 8,
+    "PNP.PureLiftOrder": 22,
+    "PNP.PureLiftProgram": 10,
+    "PNP.PureLiftProjection": 10,
+    "PNP.PureLiftRear": 10,
+    "PNP.PureLiftRound": 8,
+    "PNP.PureLiftRule": 26,
+    "PNP.PureLiftStride": 7,
+    "PNP.PureLiftTable": 160,
+    "PNP.PureLiftTail": 13,
+    "PNP.PureLiftWork": 19,
+    "PNP.PureLiftZone": 21,
+    "PNP.PureMachine": 163,
+    "PNP.PureMass": 25,
+    "PNP.PurePath": 38,
+    "PNP.PureProduct": 27,
+    "PNP.PureProgram": 25,
+    "PNP.PureRails": 15,
+    "PNP.PureSeparation": 32,
+    "PNP.PureSharing": 29,
+    "PNP.PureSingle": 12,
+    "PNP.PureSparse": 10,
+    "PNP.PureTime": 14,
+    "PNP.PureTransition": 17,
+    "PNP.PureVerifier": 21,
+    "PNP.PureWeights": 32,
+    "PNP.PureWords": 17,
+    "PNP.Sparse": 27,
+    "PNP.Transcript": 59
+  },
+  "constructors": {
+    "axiom_declarations": 0,
+    "declarations": 2222,
+    "leanchecker": "Lean default kernel accepts the solution",
+    "leanchecker-paranoid": "Lean default kernel accepts the solution",
+    "meta": {
+      "exporter": {
+        "name": "lean4export",
+        "version": "3.1.0"
+      },
+      "format": {
+        "version": "3.1.0"
+      },
+      "lean": {
+        "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "version": "4.36.0"
+      }
+    },
+    "nanoda": "Checked 2222 declarations with no errors",
+    "natural_literals": [],
+    "sha256": "66ebd408182d810827995b20a85cb56942ad82e8a640005f704e557c78698ce1"
+  },
+  "direct": {
+    "axiom_declarations": 0,
+    "declarations": 2222,
+    "leanchecker": "Lean default kernel accepts the solution",
+    "leanchecker-paranoid": "Lean default kernel accepts the solution",
+    "meta": {
+      "exporter": {
+        "name": "lean4export",
+        "version": "3.1.0"
+      },
+      "format": {
+        "version": "3.1.0"
+      },
+      "lean": {
+        "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "version": "4.36.0"
+      }
+    },
+    "nanoda": "Checked 2222 declarations with no errors",
+    "natural_literals": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "sha256": "77ded5394a9e7ff39a1317c4901610e5f1c180bf16d6aa2b44160f2662559e79"
+  },
+  "exact_prefix": true,
+  "helpers": {
+    "partial": 38,
+    "unsafe": 6
+  },
+  "project_declarations": 1695,
+  "public_graph_project_declarations": 1482,
+  "rewrite": {
+    "expressions_after": 166756,
+    "expressions_before": 166765,
+    "largest_constructor_numeral": 15
+  },
+  "roster_sha256": "9c1c77b20cb59a73fcec9614262f380cc49b68d1e367f76bd1b76f69cbd33475",
+  "safe_declarations": 1651,
+  "safe_kinds": {
+    "ctors": 72,
+    "def": 766,
+    "recs": 25,
+    "thm": 763,
+    "types": 25
+  },
+  "source_report_sha256": "821fba2957347137d49f5ecbac29e07871221e794dfdbc11cb37d902b1414538"
+}

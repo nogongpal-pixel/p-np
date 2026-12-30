@@ -4,6 +4,21 @@
 정리의 가정은 그대로 남습니다. 정리가 언급하는 모든 대상이 존재한다는 주장이나
 P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
 
+## 7차 검증
+
+[공개 정리 703개](phase7.json) · [두 빌드](phase7-report.json) · [확장 검사](phase7-all.json) ·
+[검증한 Lean 소스](https://github.com/nogongpal-pixel/p-np/tree/645159400228364cccd9e94dc1664941e54ce3c8)
+
+[가장 큰 무게층의 근사 하한](../research/proofs/layer-discrepancy.md)을 포함한다.
+공개 정리의 의존 선언 2,049개가 기본 빌드와 `Init` 격리 빌드에서 각각 두 형식으로
+통과했다. 두 빌드 모두 `--fresh`를 통과했고 Lean4Lean으로 기본 67개, 격리 65개
+모듈을 확인했다. [재현과 반례 검토](../research/records/2026-12-30-layer-discrepancy.md)에 적용 범위를 적었다.
+
+격리 프로젝트 선언 1,695개에 대해 공리 의존성을 조회했다. 실행용 보조 정의
+44개를 제외한 안전한 1,651개 전부를 확장 그래프에서 독립적으로 재검사했다.
+기초 라이브러리까지 포함한 확장 그래프는 2,222개 선언이고 공리는 0개다.
+기존 공개 정리의 그래프를 포함하므로 두 개수를 합산하지 않는다.
+
 ## 6차 검증
 
 [검사 대상 563개](phase6.json) · [실제 결과](phase6-report.json) ·
@@ -11,7 +26,7 @@ P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
 
 임의의 NP 언어를 단조 NP 언어로 옮기는 [한 테이프 검증기](../research/proofs/monotone-lift.md)를
 포함합니다. 두 빌드의 각 표현에서 선언 1,827개, 공리 0개를 확인했습니다.
-격리 빌드에 추가된 선언 1,460개, 두 빌드의 임포트 전체와 기본 52개,
+격리 빌드에 추가된 선언 1,460개, 두 빌드에서 임포트한 안전한 선언과 기본 52개,
 격리 50개 모듈도 재검사했습니다. [자체 검토](../research/records/2026-12-30-monotone-lift.md)에
 전역 이름의 차이를 바로잡은 과정과 가정의 범위를 기록했습니다.
 
@@ -93,7 +108,7 @@ P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
 Lean 4.36.0, Git 및 Python 3.11 이상에서 저장소 루트에서 실행합니다.
 `lean-toolchain`과 같은 버전이 설치되어 있어야 합니다. 첫 명령은
 두 빌드에서 수집한 공개 정리의 증명 항을 확인합니다. 두 번째 명령은 **추가로**
-양쪽의 임포트까지 빈 환경에서 다시 확인합니다.
+양쪽의 임포트 중 Lean이 재생하는 안전한 선언을 빈 환경에서 다시 확인합니다.
 
 ```sh
 python -B tools/kernel_check.py --complete
@@ -105,6 +120,23 @@ python -B tools/kernel_check.py --complete --fresh
 명시한 목록과 분리 빌드에서 수집한 전체 목록이 일치해야 합니다.
 출력 파일의 위치는 실행 시 출력되는 `.work/kernel-…`입니다.
 
+### 격리 프로젝트의 안전한 선언 전체 검사
+
+[확장 검사](../tools/export_all.py)는 완전 검사 직후 다음과 같이 실행합니다.
+`kernel-…`는 해당 실행의 출력 폴더명입니다.
+
+```sh
+python -B tools/export_all.py .work/kernel-…
+```
+
+[명단 추출](../tools/ExportProject.lean)은 격리 프로젝트의 비공개 선언까지
+모두 열거합니다. `partial`인 `_unsafe_rec`와 `unsafe`인 `ctorIdx._impl`은
+안전한 부모의 이름, 타입, 우주 변수와 소속 모듈을 대조해 실행용으로 기록합니다.
+이들은 증명 그래프에 들어가면 안 됩니다. 나머지는 모든 선언을 내보내고
+원본과 생성자 형식에서 각각 재검사합니다. 명단과 비교할 때 숫자 이름 조각과
+문자열을 구분합니다. 격리 공개 그래프 전체가 대응하는 확장 그래프의 시작 부분과
+바이트 단위로 일치해야 합니다. 결과는 `.work/all-…/project`에 남습니다.
+
 ### 증명 파일만 옮겨서 확인하기
 
 [묶음 도구](../tools/proof_pack.py)는 `--complete`로 검증을 마친 디렉터리에서
@@ -113,7 +145,11 @@ python -B tools/kernel_check.py --complete --fresh
 
 ```sh
 python -B tools/proof_pack.py build .work/kernel-…
+python -B tools/proof_pack.py build .work/kernel-… --project .work/all-…/project
 ```
+
+첫 명령은 공개 정리의 네 그래프를, 두 번째 명령은 확장 검사를 포함한
+여섯 그래프를 묶습니다. 둘 중 필요한 명령 하나를 선택합니다.
 
 해시를 대조한 뒤 새 폴더에 압축을 풀고 그 폴더에서 실행합니다. 스킬이나
 원본 Git 저장소가 필요하지 않습니다. Python 3.11 이상과 지정한 버전의
@@ -192,5 +228,6 @@ python -B tools/kernel_check.py --complete --fresh --lean4lean .work/lean4lean-4
 Unix에서는 마지막 실행 파일의 `.exe` 확장자를 생략합니다.
 동시 실행의 비정상 종료를 피해 모듈을 하나씩 검사합니다.
 `lean4lean`의 모듈별 검사는 그 모듈에 새로 들어온 선언을 검사합니다.
-임포트 전체 재검사는 Lean의 `--fresh`가 맡습니다.
+임포트의 안전한 선언 재검사는 Lean의 `--fresh`가 맡습니다.
+공리 0개라는 결론은 별도 그래프 검사와 그 의존 관계에서 확인합니다.
 각 결과는 수학적 진술과 구현이 의도한 바를 반영하는지에 대한 검토와 함께 읽어야 합니다.

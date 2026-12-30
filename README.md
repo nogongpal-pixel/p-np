@@ -17,6 +17,11 @@ P ≠ NP가 따라옵니다. 단조 회로나 NOT 게이트가 제한된 회로�
 
 ## 확인한 내용
 
+- [한 층에서의 근사 하한](research/proofs/layer-discrepancy.md)은 단조 함수족 하나가
+  어떤 다항식 크기의 일반 회로와도 최대 무게층에서 거의 절반만 일치함을 보입니다.
+  [NP 예측 조건](PNP/PureBalanceAgreement.lean)과 [증인 목록 하한](PNP/PureBalanceWitnesses.lean)을
+  분리해 확인했습니다. 이 함수족이 NP에 속하는지는 알 수 없습니다.
+
 - [기계와 검증기의 Lean 정리](PNP/PureVerifier.lean)에서
   `PathWitness → ¬PeqNP`를 증명했습니다. [기계 모형과 가정](research/proofs/machine-criterion.md)을
   먼저 읽으면 아직 증명되지 않은 `PathWitness`가 무엇인지 확인할 수 있습니다.
@@ -56,5 +61,6 @@ Windows에서는 스킬을 설치한 뒤 `.\tools\verify.ps1 -Full -Kernel -Fres
 일반 검사와 두 빌드의 순수 커널 검증을 함께 실행할 수 있습니다.
 [Lean4Lean을 별도 빌드](verification/README.md)했다면
 `-Lean4Lean .work/lean4lean-4.36/.lake/build/bin/lean4lean.exe`도 추가할 수 있습니다.
+이후 [격리 프로젝트의 안전한 선언 전체를 별도 검사하고 증명 파일을 보관](verification/README.md)할 수 있습니다.
 원장 검사는 증거 파일의 변경과 의존 관계를 확인합니다.
 수학적 결론을 평가할 때는 해당 증명, 가정, 검증 범위도 함께 읽어 주세요.

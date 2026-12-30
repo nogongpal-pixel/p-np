@@ -1,0 +1,23 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "COVER_COST",
+    "statement": "For each polynomial S and all sufficiently large n, any list of at most K*S(n) witnesses accepts fewer than M/(2K) chosen positives. A cover needs more witnesses.",
+    "hypotheses": [
+      "Small V, polynomial witness length q and soundness at every length. Completeness for the corollary on 2^q."
+    ],
+    "regime": "The list is shared among all positive inputs. The acceptance predicate may have nonuniform polynomial-size circuits.",
+    "level": "PNP.Pure.Balance.tiny_fraction, cover_lower and witnesses",
+    "dependencies": [
+      "LAYER_ACCURACY",
+      "PROGRAM_LIFT",
+      "MACHINE_SIM"
+    ]
+  },
+  "event_id": "E000148",
+  "created_at": "2026-12-30T22:38:21.979510+00:00",
+  "previous": "4b19d18600ab99649aea5842153d046e4ab98dd663e967a50f24641986304219",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "c4c5164e30b0b5dca63b92e910313eb70c96f38e078311809756bb4522207774"
+}

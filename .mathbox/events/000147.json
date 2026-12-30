@@ -1,0 +1,22 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "NP_PREDICTION",
+    "statement": "An NP family attaining the upper accuracy threshold against this fixed target on arbitrarily large layers suffices for a uniform separation.",
+    "hypotheses": [
+      "InNP and Predicts hold of the same family. This joint premise is open."
+    ],
+    "regime": "One fixed language. No complexity bound on the Boolean description used to express its labels.",
+    "level": "PNP.Pure.Balance.predictor_suffices",
+    "dependencies": [
+      "LAYER_ACCURACY",
+      "MACHINE_SIM"
+    ]
+  },
+  "event_id": "E000147",
+  "created_at": "2026-12-30T22:38:21.979485+00:00",
+  "previous": "3fd04ce2112ff08ee931bb1c477551db622f80aaec900677813869e2f604bdd3",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "4b19d18600ab99649aea5842153d046e4ab98dd663e967a50f24641986304219"
+}

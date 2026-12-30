@@ -51,10 +51,14 @@ For both builds and both expressions of natural numbers, use Python
     python -B tools/proof_pack.py check
 
 This checks all member hashes, rebuilds the constructor index from
-each unmodified export and replays the four graphs. Add --compile
+each unmodified export and replays four theorem graphs. If present,
+graphs/project also supplies the two graphs for every safe declaration
+in the isolated project, a roster including executable-only helpers,
+and the exact prefix checks linking them to the public theorem graphs.
+Use the same commands for this six-graph archive. Add --compile
 to recompile the Init-only sources with genInjectivity=false, audit
 every new declaration and compare the newly exported proof graph.
-Add --fresh to also replay its imports into an empty Lean environment.
+Add --fresh to replay the safe declarations from its imports as well.
 
     python -B tools/proof_pack.py check --compile --fresh
 
@@ -107,18 +111,36 @@ def nanoda_config(name):
     })
 
 
-def members(stage):
+def exporter():
+    if __package__:
+        from . import export_all
+    else:
+        import export_all
+    return export_all
+
+
+def extras(data):
+    return {f"graphs/project/{fmt}.jsonl": data[fmt] for fmt in FORMATS}
+
+
+def members(stage, project=None):
     raw = (stage / "report.json").read_bytes()
     report = json.loads(raw)
     sources, graphs = pieces(report)
     files = {"report.json": raw, "README.md": NOTES.encode("utf-8")}
+    if project is not None:
+        for name in ("roster.json", "report.json"):
+            files["graphs/project/" + name] = (project / name).read_bytes()
+        graphs.update(extras(json.loads(files["graphs/project/report.json"])))
+        for file in exporter().SCRIPTS:
+            files[file] = (ROOT / file).read_bytes()
     for name in sorted(SCRIPTS | {"tools/proof_pack.py", "lean-toolchain"}):
         files[name] = (ROOT / name).read_bytes()
     for name in sorted(sources):
         files[name] = (stage / "isolated/src" / name).read_bytes()
     for name in sorted(graphs):
         _, build, base = name.split("/")
-        original = stage if build == "full" else stage / "isolated"
+        original = {"full": stage, "isolated": stage / "isolated", "project": project}[build]
         files[name] = (original / base).read_bytes()
         files[name.removesuffix(".jsonl") + ".nanoda.json"] = nanoda_config(name)
     verify_members(files)
@@ -130,6 +152,29 @@ def verify_members(files):
     sources, graphs = pieces(report)
     required = sources | SCRIPTS | {"tools/proof_pack.py", "lean-toolchain",
                                      "README.md", "report.json"} | set(graphs)
+    hashes = {}
+    if "project" in report:
+        raise ValueError("Unexpected combined report")
+    extra_name = "graphs/project/report.json"
+    if extra_name in files:
+        data = json.loads(files[extra_name])
+        roster = "graphs/project/roster.json"
+        if (set(data["audit_scripts"]) != exporter().SCRIPTS
+                or data["source_report_sha256"] != sha(files["report.json"])
+                or data["exact_prefix"] is not True):
+            raise ValueError("Unexpected project report")
+        _, _, summary = exporter().check_roster(json.loads(files[roster]), report["isolated"])
+        if any(data[key] != val for key, val in summary.items()):
+            raise ValueError("Unexpected project declaration census")
+        for fmt in FORMATS:
+            name = f"graphs/project/{fmt}.jsonl"
+            if (data[fmt]["axiom_declarations"] != 0 or
+                    not files[name].startswith(files[f"graphs/isolated/{fmt}.jsonl"])):
+                raise ValueError("Expected a strict project audit with an exact prefix")
+        graphs.update(extras(data))
+        hashes.update({**data["audit_scripts"], roster: data["roster_sha256"]})
+        required |= exporter().SCRIPTS | {extra_name, roster} | set(graphs)
+        report["project"] = data
     for name in graphs:
         cfg = name.removesuffix(".jsonl") + ".nanoda.json"
         required.add(cfg)
@@ -137,7 +182,7 @@ def verify_members(files):
             raise ValueError(f"Nanoda policy mismatch for {name}")
     if set(files) != required:
         raise ValueError("Unexpected archive members")
-    hashes = {**report["isolated"]["sources"], **report["audit_scripts"],
+    hashes = {**hashes, **report["isolated"]["sources"], **report["audit_scripts"],
               **{name: meta["sha256"] for name, meta in graphs.items()}}
     for name, expected in hashes.items():
         if sha(files[name]) != expected:
@@ -148,8 +193,8 @@ def verify_members(files):
     return report
 
 
-def pack(stage):
-    files = members(stage)
+def pack(stage, project=None):
+    files = members(stage, project)
     index = {name: sha(data) for name, data in files.items()}
     files["manifest.json"] = encoded(index)
     output = stage.parent / ("pnp-pure-" + sha(files["manifest.json"])[:16] + ".zip")
@@ -186,10 +231,14 @@ def read_manifest(base):
     return verify_members(files)
 
 
+def labels(report):
+    return BUILD_PATHS + (("project",) if "project" in report else ())
+
+
 def recheck(stage, report, version):
-    """Recreate constructor graphs, then independently check all four."""
-    for label in BUILD_PATHS:
-        stored = report if label == "full" else report["isolated"]
+    """Recreate constructor graphs, then independently check every pair."""
+    for label in labels(report):
+        stored = report if label == "full" else report[label]
         old = ROOT / "graphs" / label
         fresh = stage / label
         fresh.mkdir()
@@ -207,6 +256,12 @@ def recheck(stage, report, version):
     result = kc.compare_binders(stage / "full/direct.jsonl", stage / "isolated/direct.jsonl")
     if result != report["isolated"]["binder_comparison"]:
         raise ValueError("Unexpected build comparison")
+    if "project" in report:
+        dest = stage / "project"
+        (dest / "roster.json").write_bytes((ROOT / "graphs/project/roster.json").read_bytes())
+        summary = exporter().check_extension(dest, stage / "isolated", report)
+        if any(report["project"][key] != val for key, val in summary.items()):
+            raise ValueError("Unexpected graph coverage")
 
 
 def rebuild(stage, report, version, fresh):
@@ -225,6 +280,10 @@ def rebuild(stage, report, version, fresh):
     for fmt in FORMATS:
         if result[fmt] != old[fmt]:
             raise ValueError(f"Recompiled {fmt} differs from recorded results")
+    if "project" in report:
+        project = exporter().export(stage / "rebuilt", stage, report, version, env)
+        if any(report["project"][key] != val for key, val in project.items()):
+            raise ValueError("Recompiled project export differs from recorded results")
     if fresh:
         args = argparse.Namespace(fresh=True, lean4lean=None)
         kc.replay(args, {}, env, order)
@@ -237,6 +296,7 @@ def main():
     opts = parser.add_subparsers(dest="mode", required=True)
     make = opts.add_parser("build", help="package the output directory of kernel_check.py --complete")
     make.add_argument("run", type=Path)
+    make.add_argument("--project", type=Path, help="also package the extension from export_all.py")
     check = opts.add_parser("check", help="verify an unpacked archive")
     check.add_argument("--compile", action="store_true")
     check.add_argument("--fresh", action="store_true")
@@ -249,7 +309,11 @@ def main():
         run = args.run.resolve()
         if run.parent != work or not run.name.startswith("kernel-"):
             raise ValueError("Provide an audited .work/kernel-* directory")
-        pack(run)
+        project = args.project.resolve() if args.project else None
+        if project and (project.parent.parent != work or not project.parent.name.startswith("all-")
+                        or project.name != "project"):
+            raise ValueError("Provide a .work/all-*/project directory")
+        pack(run, project)
         return
     report = read_manifest(ROOT)
     version = kc.setup_lean()
@@ -259,7 +323,7 @@ def main():
     if args.compile or args.fresh:
         rebuild(stage, report, version, args.fresh)
     read_manifest(ROOT)
-    print(f"Verified all four graphs for {len(report['roots'])} public theorem roots")
+    print(f"Verified {2 * len(labels(report))} graphs for {len(report['roots'])} public theorem roots")
 
 
 if __name__ == "__main__":

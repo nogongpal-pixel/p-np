@@ -1,0 +1,56 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "NP_PREDICTION",
+    "kind": "proof",
+    "requires": [
+      "E000152",
+      "E000080"
+    ],
+    "summary": "The target predicts itself. The implication uses the cost bound for a putative polynomial-time decider.",
+    "artifacts": [
+      {
+        "path": "PNP/PureBalanceAgreement.lean",
+        "sha256": "b0830cf2dd349da6e0fec271797f0cd5a1eb97f4e87d9fe57a44642efee6a4d4"
+      },
+      {
+        "path": "research/proofs/layer-discrepancy.md",
+        "sha256": "fb891827af0668bf90e1cb396f8a81eaa673c4db02013c9e1a62dc2b1a87ea0d"
+      },
+      {
+        "path": "verification/phase7.json",
+        "sha256": "7088613000b85117cc2aa34c7de896352e566840f3dbaa65db09dca4a6f43d5e"
+      },
+      {
+        "path": "verification/phase7-report.json",
+        "sha256": "821fba2957347137d49f5ecbac29e07871221e794dfdbc11cb37d902b1414538"
+      },
+      {
+        "path": "verification/phase7-all.json",
+        "sha256": "98b73a7c5d2d49c1de607adc0e4a897b99a598200d62cd0f5fee73d9fdc07f28"
+      }
+    ],
+    "snapshot": {
+      "COSTED_BANDS": 1,
+      "CUT": 1,
+      "FAMILY_BOUND": 1,
+      "FINITE_REVERSE": 1,
+      "INTEGER_PAIRS": 1,
+      "INTERVAL": 1,
+      "LAYER_ACCURACY": 1,
+      "LAYER_PAIRS": 1,
+      "LONG_EXAMPLE": 1,
+      "MACHINE_SIM": 1,
+      "NP_PREDICTION": 1,
+      "RANK_OR_PAIR": 1,
+      "TEST_MODEL": 1,
+      "TRACE_EQUIVALENCE": 1
+    }
+  },
+  "event_id": "E000153",
+  "created_at": "2026-12-30T22:38:22.095099+00:00",
+  "previous": "7ef0b4cd8c2d25986b667595643b6c052294d05e6a5345ab6ec4ebc5c74cb72a",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "4dae7c297dbed8a4395a98b260f9c177565989bbe1a48357439762ab56a253a1"
+}

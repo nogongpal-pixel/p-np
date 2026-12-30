@@ -1,0 +1,53 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "INTEGER_PAIRS",
+    "kind": "proof",
+    "requires": [
+      "E000109"
+    ],
+    "summary": "Integer potential with two scores per test and strict comparison by product estimates.",
+    "artifacts": [
+      {
+        "path": "PNP/PureBalanceGap.lean",
+        "sha256": "784554fd588c99b4edc4d86e84716241527adf78b4b7fe90c7de1be011be014e"
+      },
+      {
+        "path": "PNP/PureBalanceChoice.lean",
+        "sha256": "d430eec7d2413bcafb6e50a5330100137805a3eab2c2af2b181dbe595dc5b70c"
+      },
+      {
+        "path": "PNP/PureProduct.lean",
+        "sha256": "72306f50d931b250786668ae439cfb35a73de726fd8334868f6a5edcc60c1b54"
+      },
+      {
+        "path": "research/proofs/layer-discrepancy.md",
+        "sha256": "fb891827af0668bf90e1cb396f8a81eaa673c4db02013c9e1a62dc2b1a87ea0d"
+      },
+      {
+        "path": "verification/phase7.json",
+        "sha256": "7088613000b85117cc2aa34c7de896352e566840f3dbaa65db09dca4a6f43d5e"
+      },
+      {
+        "path": "verification/phase7-report.json",
+        "sha256": "821fba2957347137d49f5ecbac29e07871221e794dfdbc11cb37d902b1414538"
+      },
+      {
+        "path": "verification/phase7-all.json",
+        "sha256": "98b73a7c5d2d49c1de607adc0e4a897b99a598200d62cd0f5fee73d9fdc07f28"
+      }
+    ],
+    "snapshot": {
+      "CUT": 1,
+      "INTEGER_PAIRS": 1,
+      "RANK_OR_PAIR": 1,
+      "TEST_MODEL": 1
+    }
+  },
+  "event_id": "E000149",
+  "created_at": "2026-12-30T22:38:21.999942+00:00",
+  "previous": "c4c5164e30b0b5dca63b92e910313eb70c96f38e078311809756bb4522207774",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ed7818e3034fdc51a110adb5030ea067398a9e77e03eb5a453734301d7e4faa6"
+}

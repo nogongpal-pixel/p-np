@@ -1,0 +1,22 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "LAYER_PAIRS",
+    "statement": "At the first largest Hamming layer, the upward closure of a chosen sample gives PairAt s k whenever Enough n s k holds and k>0.",
+    "hypotheses": [
+      "s at most 2^n and 2M no greater than the layer size."
+    ],
+    "regime": "Monotone tests with fan-out. d=n+2, b=d+(2d+2)s+1, p=2k.",
+    "level": "PNP.Pure.Catalogue.count_tests and PNP.Pure.Balance.finite",
+    "dependencies": [
+      "INTEGER_PAIRS",
+      "TEST_MODEL"
+    ]
+  },
+  "event_id": "E000144",
+  "created_at": "2026-12-30T22:38:21.979396+00:00",
+  "previous": "04a89b06698d4f201a9d6fbb253c712cc8cedae7f23700fcb177e861bf8c0ceb",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "a9aa55acac28b6669260afebe7421f30b7ca2cfdbb10363786678909cf2c5c81"
+}
