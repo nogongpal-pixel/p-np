@@ -1,0 +1,66 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "CUBIC_LIST",
+    "kind": "proof",
+    "requires": [
+      "E000154",
+      "E000152"
+    ],
+    "summary": "Group the list into 2K blocks. Account for rounding and use a polynomial bound on the charge when m ≤ n.",
+    "artifacts": [
+      {
+        "path": "PNP/PureBalanceBlocks.lean",
+        "sha256": "38c591dd88167a3f5744e9fa05843299a8325865f3fff3bb999b2b41f677cb92"
+      },
+      {
+        "path": "PNP/PureBalanceSharp.lean",
+        "sha256": "c4d442c2661154d8262ce43cfa6c5e72a9bc6814bab1250d944ad5c24043ece6"
+      },
+      {
+        "path": "PNP/PureBalanceArbitrary.lean",
+        "sha256": "f80629df33b1f6ee58d01f10b4b2002bb638fa6e16caea2205d4a23a2a97777e"
+      },
+      {
+        "path": "research/proofs/projected-verifiers.md",
+        "sha256": "83537b11ca6b91f3e34e87cea3ef4f653b5b27fdb1986cd810401ac4d0d48604"
+      },
+      {
+        "path": "verification/phase8.json",
+        "sha256": "aae571237eb951eb13e0b18d944efde53dc1d6785a83506f900ff405fbd02206"
+      },
+      {
+        "path": "verification/phase8-report.json",
+        "sha256": "dbacd4ee0814c973088fd317389b8dc617bc79b2bfec466f3e7b0ba805f9e2c6"
+      },
+      {
+        "path": "verification/phase8-all.json",
+        "sha256": "af3ea6e2b21f8649989aa8591113331b8be494a80690d0bb29bac4fe90e410f4"
+      }
+    ],
+    "snapshot": {
+      "COSTED_BANDS": 1,
+      "COVER_COST": 1,
+      "CUBIC_LIST": 1,
+      "CUT": 1,
+      "FAMILY_BOUND": 1,
+      "FINITE_REVERSE": 1,
+      "INTEGER_PAIRS": 1,
+      "INTERVAL": 1,
+      "LAYER_ACCURACY": 1,
+      "LAYER_PAIRS": 1,
+      "LONG_EXAMPLE": 1,
+      "MACHINE_SIM": 1,
+      "PROGRAM_LIFT": 1,
+      "RANK_OR_PAIR": 1,
+      "TEST_MODEL": 1,
+      "TRACE_EQUIVALENCE": 1
+    }
+  },
+  "event_id": "E000177",
+  "created_at": "2026-12-30T23:19:40.943859+00:00",
+  "previous": "b428c9bd3ac3fbc3143f90dd42883d7c3a773c6dc47ed6508e544cc2fb22161c",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "4fe34c0c3fc1be7655a4d7e8768e8948351e374db312a10c8a5ad7ac45d82eb6"
+}

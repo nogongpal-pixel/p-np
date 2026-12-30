@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "SINGLE_NOT",
+    "statement": "Polynomial-size projections are exactly their one-NOT variant with polynomial width. Ordered projections coincide with Small. Zero-NOT projections coincide with polynomial monotone size.",
+    "hypotheses": [],
+    "regime": "Order only in certificate inputs. One NOT carries no unambiguity requirement.",
+    "level": "PNP.Pure.Hostile.single_iff, ordered_iff, zero_iff and zero_too_weak",
+    "dependencies": [
+      "PIN_WIDTH",
+      "TEST_MODEL",
+      "MACHINE_SIM"
+    ]
+  },
+  "event_id": "E000175",
+  "created_at": "2026-12-30T23:19:40.853582+00:00",
+  "previous": "2f01399ecb940179ee35d3b23fa3989b55f13becd0865828003255120db8332c",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e6675f9d33ea3025e12a1b68b0cba4b4f00a673b98e19e63afc66905fde0242e"
+}

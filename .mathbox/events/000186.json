@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000178",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked the side on which hit counts add, the sign reversal, and polynomial rather than exponential accuracy denominator.",
+    "artifact": {
+      "path": "research/records/2026-12-30-projected-verifiers.md",
+      "sha256": "15690b4f08263ec63a2b8a100430171f29c27dcbdc2597b22e7426d3e07d2608"
+    }
+  },
+  "event_id": "E000186",
+  "created_at": "2026-12-30T23:19:49.427476+00:00",
+  "previous": "4f570dc20fda95659b268bc5bd60279701a60968a6cf27847ac373a43e3672fa",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "b1909bb137ece37b4d64c91a934dd63c6b8cee406f18ca8d07311bd059eca8cc"
+}

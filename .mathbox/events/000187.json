@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000179",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked the single-block bound and the overlap counterexample on the actual marked halves. It carries no size guarantee.",
+    "artifact": {
+      "path": "research/records/2026-12-30-projected-verifiers.md",
+      "sha256": "15690b4f08263ec63a2b8a100430171f29c27dcbdc2597b22e7426d3e07d2608"
+    }
+  },
+  "event_id": "E000187",
+  "created_at": "2026-12-30T23:19:49.433582+00:00",
+  "previous": "b1909bb137ece37b4d64c91a934dd63c6b8cee406f18ca8d07311bd059eca8cc",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8a1721b957b2049a143bd8d492d4c78e2ea574741a0e44535e0e39c1fd9b4963"
+}

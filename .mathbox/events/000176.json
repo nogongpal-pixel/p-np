@@ -1,0 +1,22 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "PROJECTION_GAP",
+    "statement": "Existence of an NP language with a single-NOT projection and no ordered projection is equivalent to NegativeWitness and suffices to refute PeqNP.",
+    "hypotheses": [
+      "Existence of such a language is open."
+    ],
+    "regime": "Nonuniform circuit premise, uniform decision conclusion.",
+    "level": "PNP.Pure.Hostile.gap_iff and gap_sufficient",
+    "dependencies": [
+      "SINGLE_NOT",
+      "ARBITRARY_TARGET"
+    ]
+  },
+  "event_id": "E000176",
+  "created_at": "2026-12-30T23:19:40.853603+00:00",
+  "previous": "e6675f9d33ea3025e12a1b68b0cba4b4f00a673b98e19e63afc66905fde0242e",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "b428c9bd3ac3fbc3143f90dd42883d7c3a773c6dc47ed6508e544cc2fb22161c"
+}

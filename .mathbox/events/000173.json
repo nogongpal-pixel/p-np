@@ -1,0 +1,25 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "PROJECTED_SAMPLE",
+    "statement": "A second increasing target satisfies Regular and excludes absolute bias at least 1/(2K) on the layer for projections of arbitrary width with 16 a (6n+19)(n+1) ≤ K^2. Exact projected computation requires a strictly larger cost.",
+    "hypotheses": [
+      "Prepared n in the finite bounds. This holds eventually."
+    ],
+    "regime": "Size a. First largest layer. The original satisfies Regular and a deterministic square-budget bound.",
+    "level": "PNP.Pure.Hostile.original_regular, regular, original_square, projected_square and size_lower",
+    "dependencies": [
+      "INTEGER_PAIRS",
+      "LAYER_PAIRS",
+      "LONG_EXAMPLE",
+      "LAYER_ACCURACY",
+      "PIN_WIDTH"
+    ]
+  },
+  "event_id": "E000173",
+  "created_at": "2026-12-30T23:19:40.853533+00:00",
+  "previous": "c40d6cbd14efac3084b6397a1f32e4afb69524d7cddca30deae6b8bc28724fca",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "0cfd1508494e2057a160a6e5f1528f453a2986c16a15ebb90c8931138519c978"
+}

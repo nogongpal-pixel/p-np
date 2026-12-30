@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "ONE_SIDE",
+    "statement": "Inverse polynomial advantage for the projected labels with unique accepting certificates on marked negatives requires m+ej > 3 floor(n/4) for all large n and n ≤ 2^j. The dual direction uses uniqueness on marked positives.",
+    "hypotheses": [
+      "Fixed polynomial size bound in n+m, advantage at least 1/(2U(n)) with fixed polynomial U positive at tested lengths."
+    ],
+    "regime": "Original target, first largest layer. Projection labels defined on the cube.",
+    "level": "PNP.Pure.Balance.grouped_charge and advantage_bits",
+    "dependencies": [
+      "CUBIC_LIST"
+    ]
+  },
+  "event_id": "E000170",
+  "created_at": "2026-12-30T23:19:40.853433+00:00",
+  "previous": "51d6ff410402ab81df7a116175169bdda0a551a80c4b3991bffc4baad2e8d909",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "894f91d8ffcc7b4687a85b53a6474da4d167901e6898336da9e0d7a098a14f88"
+}

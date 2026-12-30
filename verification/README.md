@@ -4,6 +4,20 @@
 정리의 가정은 그대로 남습니다. 정리가 언급하는 모든 대상이 존재한다는 주장이나
 P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
 
+## 8차 검증
+
+[공개 정리 914개](phase8.json) · [두 빌드](phase8-report.json) · [확장 검사](phase8-all.json) ·
+[검증한 Lean 소스](https://github.com/nogongpal-pixel/p-np/tree/f54bbf05d7c0be3575e3215cb2e71f4cab7610b8)
+
+[증인 길이와 예측 한계](../research/proofs/projected-verifiers.md) 및
+[중복 반례와 자체 검토](../research/records/2026-12-30-projected-verifiers.md)를 추가했다.
+일반 빌드와 `Init` 격리 빌드의 공개 정리 그래프는 각각 2,400개 선언이다.
+두 빌드 모두 `--fresh`를 통과했고 Lean4Lean으로 일반 87개, 격리 85개 모듈을 확인했다.
+
+격리 프로젝트의 선언 2,039개에 공리 의존성이 없었다. 이 중 실행용 보조 정의
+44개를 제외한 안전한 선언 1,995개와 기초 라이브러리를 포함한 확장 그래프에는
+선언 2,573개가 있다. 별도 경로에 압축을 풀어 여섯 그래프의 검사와 재컴파일을 재현했다.
+
 ## 7차 검증
 
 [공개 정리 703개](phase7.json) · [두 빌드](phase7-report.json) · [확장 검사](phase7-all.json) ·

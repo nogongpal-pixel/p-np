@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000182",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked quantification over arbitrary certificate widths and both directions of correlation. Regular alone is insufficient.",
+    "artifact": {
+      "path": "research/records/2026-12-30-projected-verifiers.md",
+      "sha256": "15690b4f08263ec63a2b8a100430171f29c27dcbdc2597b22e7426d3e07d2608"
+    }
+  },
+  "event_id": "E000190",
+  "created_at": "2026-12-30T23:19:49.462699+00:00",
+  "previous": "c47ef9a1208021102fc69082cebf9a4c3cb16719d04743c1f723fa5c4bfe5645",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "7de1163ed7c450251933b35f567e152f06a260210aedbb3a3cbd3301f7982485"
+}

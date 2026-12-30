@@ -1,0 +1,64 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "PROJECTION_GAP",
+    "kind": "proof",
+    "requires": [
+      "E000183",
+      "E000136"
+    ],
+    "summary": "Apply the two normal forms and the previous equivalence with a hard arbitrary NP language.",
+    "artifacts": [
+      {
+        "path": "PNP/PureHostileBarrier.lean",
+        "sha256": "bb3200c5c0ef3e599558fea0926cd69a2ff98a42dd495645d94328bb7beb0f08"
+      },
+      {
+        "path": "PNP/PureHostileOrder.lean",
+        "sha256": "d836b22874da234f777db061d0938fa5526c06c6378eb27cbcde99213bb604ba"
+      },
+      {
+        "path": "research/proofs/projected-verifiers.md",
+        "sha256": "83537b11ca6b91f3e34e87cea3ef4f653b5b27fdb1986cd810401ac4d0d48604"
+      },
+      {
+        "path": "verification/phase8.json",
+        "sha256": "aae571237eb951eb13e0b18d944efde53dc1d6785a83506f900ff405fbd02206"
+      },
+      {
+        "path": "verification/phase8-report.json",
+        "sha256": "dbacd4ee0814c973088fd317389b8dc617bc79b2bfec466f3e7b0ba805f9e2c6"
+      },
+      {
+        "path": "verification/phase8-all.json",
+        "sha256": "af3ea6e2b21f8649989aa8591113331b8be494a80690d0bb29bac4fe90e410f4"
+      }
+    ],
+    "snapshot": {
+      "ARBITRARY_TARGET": 1,
+      "COSTED_BANDS": 1,
+      "CUT": 1,
+      "FAMILY_BOUND": 1,
+      "FINITE_REVERSE": 1,
+      "INTERVAL": 1,
+      "LIFT_MACHINE": 1,
+      "LOCAL_MASS": 1,
+      "MACHINE_SIM": 1,
+      "MONO_LIFT": 1,
+      "NO_BLOCKER": 1,
+      "PIN_WIDTH": 1,
+      "PROGRAM_LIFT": 1,
+      "PROJECTION_GAP": 1,
+      "RANK_OR_PAIR": 1,
+      "SINGLE_NOT": 1,
+      "TEST_MODEL": 1,
+      "TRACE_EQUIVALENCE": 1
+    }
+  },
+  "event_id": "E000184",
+  "created_at": "2026-12-30T23:19:41.060876+00:00",
+  "previous": "a3b7cfcb19d406d5c3cc9a190d9293bddf34db803b31085269beeb91f75e0637",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "4b479369e2e663e277f9010a05a592321baa4ba9dbb9b7ac124d4c47e47ffa03"
+}

@@ -1,0 +1,66 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "ONE_SIDE",
+    "kind": "proof",
+    "requires": [
+      "E000177"
+    ],
+    "summary": "On the unique side disjoint certificate blocks have additive hit counts. Round the number of blocks to convert cubic volume to length.",
+    "artifacts": [
+      {
+        "path": "PNP/PureBalanceOverlap.lean",
+        "sha256": "992c5ee93f82b5dd32f834d585b9c917e50f221bc8be37f5dd78dc75e88fbcb5"
+      },
+      {
+        "path": "PNP/PureBalanceTrade.lean",
+        "sha256": "d88f49a60a93e3078baa72af7edfaf17061dfad5d509b3f01ecf592261bea097"
+      },
+      {
+        "path": "PNP/PureBalanceAdvantage.lean",
+        "sha256": "de6b69fb2107b2131f2ef9be244a4a08798b62ef1767f74381e4de8b3a4641c9"
+      },
+      {
+        "path": "research/proofs/projected-verifiers.md",
+        "sha256": "83537b11ca6b91f3e34e87cea3ef4f653b5b27fdb1986cd810401ac4d0d48604"
+      },
+      {
+        "path": "verification/phase8.json",
+        "sha256": "aae571237eb951eb13e0b18d944efde53dc1d6785a83506f900ff405fbd02206"
+      },
+      {
+        "path": "verification/phase8-report.json",
+        "sha256": "dbacd4ee0814c973088fd317389b8dc617bc79b2bfec466f3e7b0ba805f9e2c6"
+      },
+      {
+        "path": "verification/phase8-all.json",
+        "sha256": "af3ea6e2b21f8649989aa8591113331b8be494a80690d0bb29bac4fe90e410f4"
+      }
+    ],
+    "snapshot": {
+      "COSTED_BANDS": 1,
+      "COVER_COST": 1,
+      "CUBIC_LIST": 1,
+      "CUT": 1,
+      "FAMILY_BOUND": 1,
+      "FINITE_REVERSE": 1,
+      "INTEGER_PAIRS": 1,
+      "INTERVAL": 1,
+      "LAYER_ACCURACY": 1,
+      "LAYER_PAIRS": 1,
+      "LONG_EXAMPLE": 1,
+      "MACHINE_SIM": 1,
+      "ONE_SIDE": 1,
+      "PROGRAM_LIFT": 1,
+      "RANK_OR_PAIR": 1,
+      "TEST_MODEL": 1,
+      "TRACE_EQUIVALENCE": 1
+    }
+  },
+  "event_id": "E000178",
+  "created_at": "2026-12-30T23:19:40.956354+00:00",
+  "previous": "4fe34c0c3fc1be7655a4d7e8768e8948351e374db312a10c8a5ad7ac45d82eb6",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "cbf65dcf01f64944915d10c58d5abc5e138bca27ce3470575be891b5e53ff782"
+}

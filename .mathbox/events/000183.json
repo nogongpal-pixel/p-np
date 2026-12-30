@@ -1,0 +1,61 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "SINGLE_NOT",
+    "kind": "proof",
+    "requires": [
+      "E000180",
+      "E000079",
+      "E000080"
+    ],
+    "summary": "Guess complementary rails and reject simultaneous ones. For ordered circuits take top certificates. A P language violating monotonicity separates the zero-NOT variant.",
+    "artifacts": [
+      {
+        "path": "PNP/PureHostileGuard.lean",
+        "sha256": "5438fc63e98c9fe21f1795c2329102e928e9d5160664ccb95665f417d95f13fe"
+      },
+      {
+        "path": "PNP/PureHostileProjection.lean",
+        "sha256": "48276fb2933ebc640ce31ca4ce89ff61a8a958a2a6a0e4d74d3e39f529219c80"
+      },
+      {
+        "path": "PNP/PureHostileOrder.lean",
+        "sha256": "d836b22874da234f777db061d0938fa5526c06c6378eb27cbcde99213bb604ba"
+      },
+      {
+        "path": "PNP/PureHostileBarrier.lean",
+        "sha256": "bb3200c5c0ef3e599558fea0926cd69a2ff98a42dd495645d94328bb7beb0f08"
+      },
+      {
+        "path": "research/proofs/projected-verifiers.md",
+        "sha256": "83537b11ca6b91f3e34e87cea3ef4f653b5b27fdb1986cd810401ac4d0d48604"
+      },
+      {
+        "path": "verification/phase8.json",
+        "sha256": "aae571237eb951eb13e0b18d944efde53dc1d6785a83506f900ff405fbd02206"
+      },
+      {
+        "path": "verification/phase8-report.json",
+        "sha256": "dbacd4ee0814c973088fd317389b8dc617bc79b2bfec466f3e7b0ba805f9e2c6"
+      },
+      {
+        "path": "verification/phase8-all.json",
+        "sha256": "af3ea6e2b21f8649989aa8591113331b8be494a80690d0bb29bac4fe90e410f4"
+      }
+    ],
+    "snapshot": {
+      "CUT": 1,
+      "MACHINE_SIM": 1,
+      "PIN_WIDTH": 1,
+      "PROGRAM_LIFT": 1,
+      "SINGLE_NOT": 1,
+      "TEST_MODEL": 1
+    }
+  },
+  "event_id": "E000183",
+  "created_at": "2026-12-30T23:19:41.015854+00:00",
+  "previous": "88a0f77e71825c14851bbc0cbc6e0077d23607042c48c3446454fe4b44d80495",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "a3b7cfcb19d406d5c3cc9a190d9293bddf34db803b31085269beeb91f75e0637"
+}

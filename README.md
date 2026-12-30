@@ -17,6 +17,10 @@ P ≠ NP가 따라옵니다. 단조 회로나 NOT 게이트가 제한된 회로�
 
 ## 확인한 내용
 
+- [증인 길이와 예측의 한계](research/records/2026-12-30-projected-verifiers.md)에서
+  원래 함수족의 정확한 검증에는 약 $3n/4$비트 이상의 증인이 필요함을 보였습니다.
+  같은 회로 하한을 만족하면서 NP 언어의 예측까지 배제하는 두 번째 함수족을 만들었습니다.
+
 - [한 층에서의 근사 하한](research/proofs/layer-discrepancy.md)은 단조 함수족 하나가
   어떤 다항식 크기의 일반 회로와도 최대 무게층에서 거의 절반만 일치함을 보입니다.
   [NP 예측 조건](PNP/PureBalanceAgreement.lean)과 [증인 목록 하한](PNP/PureBalanceWitnesses.lean)을

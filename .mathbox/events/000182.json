@@ -1,0 +1,69 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "NO_PREDICTOR",
+    "kind": "proof",
+    "requires": [
+      "E000181",
+      "E000080",
+      "E000153"
+    ],
+    "summary": "Every uniform verifier gives a small projection. The second target defeats every such projection in both directions.",
+    "artifacts": [
+      {
+        "path": "PNP/PureHostileBarrier.lean",
+        "sha256": "bb3200c5c0ef3e599558fea0926cd69a2ff98a42dd495645d94328bb7beb0f08"
+      },
+      {
+        "path": "PNP/PureHostile.lean",
+        "sha256": "a3e7bbdf51678c67715e2642d45ce6d0bd28dfdf79ea35883705cba3cd88ca29"
+      },
+      {
+        "path": "PNP/PureHostileUnbounded.lean",
+        "sha256": "55b2290c4a055e5685fef1bbcf5f84436e519a54ddbb34c628264c55a1092490"
+      },
+      {
+        "path": "research/proofs/projected-verifiers.md",
+        "sha256": "83537b11ca6b91f3e34e87cea3ef4f653b5b27fdb1986cd810401ac4d0d48604"
+      },
+      {
+        "path": "verification/phase8.json",
+        "sha256": "aae571237eb951eb13e0b18d944efde53dc1d6785a83506f900ff405fbd02206"
+      },
+      {
+        "path": "verification/phase8-report.json",
+        "sha256": "dbacd4ee0814c973088fd317389b8dc617bc79b2bfec466f3e7b0ba805f9e2c6"
+      },
+      {
+        "path": "verification/phase8-all.json",
+        "sha256": "af3ea6e2b21f8649989aa8591113331b8be494a80690d0bb29bac4fe90e410f4"
+      }
+    ],
+    "snapshot": {
+      "COSTED_BANDS": 1,
+      "CUT": 1,
+      "FAMILY_BOUND": 1,
+      "FINITE_REVERSE": 1,
+      "INTEGER_PAIRS": 1,
+      "INTERVAL": 1,
+      "LAYER_ACCURACY": 1,
+      "LAYER_PAIRS": 1,
+      "LONG_EXAMPLE": 1,
+      "MACHINE_SIM": 1,
+      "NO_PREDICTOR": 1,
+      "NP_PREDICTION": 1,
+      "PIN_WIDTH": 1,
+      "PROGRAM_LIFT": 1,
+      "PROJECTED_SAMPLE": 1,
+      "RANK_OR_PAIR": 1,
+      "TEST_MODEL": 1,
+      "TRACE_EQUIVALENCE": 1
+    }
+  },
+  "event_id": "E000182",
+  "created_at": "2026-12-30T23:19:41.008700+00:00",
+  "previous": "04811c06ee0283c40773ea2247d6ac9ad231d0724bbd658344c995fa48995ff6",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "88a0f77e71825c14851bbc0cbc6e0077d23607042c48c3446454fe4b44d80495"
+}

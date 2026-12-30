@@ -1,0 +1,50 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "PIN_WIDTH",
+    "kind": "proof",
+    "requires": [
+      "E000079",
+      "E000135"
+    ],
+    "summary": "Trace determining pins through bindings and reindex the certificate suffix via a list with at most a+1 slots.",
+    "artifacts": [
+      {
+        "path": "PNP/PureHostileSupport.lean",
+        "sha256": "71052fab3e3066cb433f0d16a5dcb70d4799617ccba5b853ce7b7da9b86f2fac"
+      },
+      {
+        "path": "PNP/PureHostileWidth.lean",
+        "sha256": "497f7a497251276b0001c958009bd45603e73d982eb44b271bf0697eda960de4"
+      },
+      {
+        "path": "research/proofs/projected-verifiers.md",
+        "sha256": "83537b11ca6b91f3e34e87cea3ef4f653b5b27fdb1986cd810401ac4d0d48604"
+      },
+      {
+        "path": "verification/phase8.json",
+        "sha256": "aae571237eb951eb13e0b18d944efde53dc1d6785a83506f900ff405fbd02206"
+      },
+      {
+        "path": "verification/phase8-report.json",
+        "sha256": "dbacd4ee0814c973088fd317389b8dc617bc79b2bfec466f3e7b0ba805f9e2c6"
+      },
+      {
+        "path": "verification/phase8-all.json",
+        "sha256": "af3ea6e2b21f8649989aa8591113331b8be494a80690d0bb29bac4fe90e410f4"
+      }
+    ],
+    "snapshot": {
+      "CUT": 1,
+      "PIN_WIDTH": 1,
+      "PROGRAM_LIFT": 1,
+      "TEST_MODEL": 1
+    }
+  },
+  "event_id": "E000180",
+  "created_at": "2026-12-30T23:19:40.972840+00:00",
+  "previous": "a19431ffbbd74763dcbbd32cfd560671676ae3a052c3840a85c31166d50084ae",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3eb322e088e349f68e867f9562db175c42ffa04572e2144439aebc1cc15fe44a"
+}

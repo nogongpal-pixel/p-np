@@ -1,0 +1,60 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "ANY_OVERLAP",
+    "kind": "proof",
+    "requires": [
+      "E000177",
+      "E000178"
+    ],
+    "summary": "Combine all assignments as one block. Split the positives and reuse a common half of the negatives to refute unqualified gap addition.",
+    "artifacts": [
+      {
+        "path": "PNP/PureBalanceUnrestricted.lean",
+        "sha256": "7a690b000a805a896a8fdd5b2fee9583cccdad9d225870b462b817616ef8bde2"
+      },
+      {
+        "path": "research/proofs/projected-verifiers.md",
+        "sha256": "83537b11ca6b91f3e34e87cea3ef4f653b5b27fdb1986cd810401ac4d0d48604"
+      },
+      {
+        "path": "verification/phase8.json",
+        "sha256": "aae571237eb951eb13e0b18d944efde53dc1d6785a83506f900ff405fbd02206"
+      },
+      {
+        "path": "verification/phase8-report.json",
+        "sha256": "dbacd4ee0814c973088fd317389b8dc617bc79b2bfec466f3e7b0ba805f9e2c6"
+      },
+      {
+        "path": "verification/phase8-all.json",
+        "sha256": "af3ea6e2b21f8649989aa8591113331b8be494a80690d0bb29bac4fe90e410f4"
+      }
+    ],
+    "snapshot": {
+      "ANY_OVERLAP": 1,
+      "COSTED_BANDS": 1,
+      "COVER_COST": 1,
+      "CUBIC_LIST": 1,
+      "CUT": 1,
+      "FAMILY_BOUND": 1,
+      "FINITE_REVERSE": 1,
+      "INTEGER_PAIRS": 1,
+      "INTERVAL": 1,
+      "LAYER_ACCURACY": 1,
+      "LAYER_PAIRS": 1,
+      "LONG_EXAMPLE": 1,
+      "MACHINE_SIM": 1,
+      "ONE_SIDE": 1,
+      "PROGRAM_LIFT": 1,
+      "RANK_OR_PAIR": 1,
+      "TEST_MODEL": 1,
+      "TRACE_EQUIVALENCE": 1
+    }
+  },
+  "event_id": "E000179",
+  "created_at": "2026-12-30T23:19:40.967170+00:00",
+  "previous": "cbf65dcf01f64944915d10c58d5abc5e138bca27ce3470575be891b5e53ff782",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "a19431ffbbd74763dcbbd32cfd560671676ae3a052c3840a85c31166d50084ae"
+}
