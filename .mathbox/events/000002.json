@@ -1,0 +1,21 @@
+{
+  "type": "route",
+  "actor": "codex",
+  "payload": {
+    "id": "PIVOT",
+    "claim": "P_NE_NP",
+    "mechanism": "Restriction of the lexicographically ordered NOT-input transcripts at pivotal blocks",
+    "question": "Can the cost of separating a hard monotone inner function be accumulated across general monotone outer functions?",
+    "discriminator": "Compare a majority of three blocks with a disjunction, then test a monotone non-evasive function.",
+    "success": "An unconditional rank budget theorem with an explicit cost. To settle the goal also reach an unrestricted lower bound for an NP language.",
+    "failure": "A valid counterexample to the proposed composition rule or a matching barrier for that rule.",
+    "prerequisites": [],
+    "gain": 4,
+    "cost": 2
+  },
+  "event_id": "E000002",
+  "created_at": "2026-12-30T18:44:52.111365+00:00",
+  "previous": "421f5707533c7e2132a52a34ea8b507182933540c0c2b7a29bc6e668ecf72b22",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "04ca7292729f83554de875c6d741370aefee1fa47aa7e75f2ff77f2131a45df0"
+}

@@ -1,0 +1,17 @@
+# The local skill installation and its staging area are reproducible.
+/.agents/skills/
+/.work/
+/.research-cache/
+/.lake/
+*.olean
+*.olean.private
+*.ilean
+*.trace
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+/.mathbox/*.lock

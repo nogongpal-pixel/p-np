@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "projection": {
+    "semantics": "recorded-evidence-v2",
+    "legacy_head": {
+      "event_id": null,
+      "event_sha256": null
+    }
+  }
+}
