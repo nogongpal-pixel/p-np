@@ -1,0 +1,36 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "LIFT_01",
+    "outcome": "succeeded",
+    "reason": "The lifted machine has a polynomial clock, fixed-witness monotonicity and an exact embedding. The circuit pullback adds at most n gates. Both reductions passed the two-build kernel and module replays.",
+    "next_question": "Can an actual family meet the comparison hypotheses and which witness-cover limitations follow?",
+    "result_revision": "git:44db79d1aea1595a8627d33cbd3a7d37f6226872",
+    "artifacts": [
+      {
+        "path": "research/proofs/monotone-lift.md",
+        "sha256": "9b61e9f5913877abd6fdc92f25581bc14671c036794bc6ec072ba951c188311b"
+      },
+      {
+        "path": "research/records/2026-12-30-monotone-lift.md",
+        "sha256": "067bb76d522feb70d2c86bd6a215eb36758cd8e29bac89047272e595cfe58045"
+      },
+      {
+        "path": "verification/phase6-report.json",
+        "sha256": "167988966f4ae6969334bc112028d9f5eaed2040fd08696000de061f288a11e8"
+      }
+    ],
+    "evidence": [
+      "E000133",
+      "E000134",
+      "E000135",
+      "E000136"
+    ]
+  },
+  "event_id": "E000141",
+  "created_at": "2026-12-30T22:21:46.786987+00:00",
+  "previous": "cb282f4cdf8d7323e83348fb311100b88923be786dda819c7550d0eacb4f578b",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "b873a2b5ac0883ec112cbfec104a0500878f6e426032449d53b7c816ea2d5735"
+}

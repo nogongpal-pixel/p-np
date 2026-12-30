@@ -1,0 +1,22 @@
+{
+  "type": "route-reconcile",
+  "actor": "codex",
+  "payload": {
+    "route": "LIFT",
+    "results": [
+      "E000141"
+    ],
+    "base_event": "E000121",
+    "base_revision": "git:65072055adb56c06af9acf834bcbb8153cf3075b",
+    "current_revision": "git:44db79d1aea1595a8627d33cbd3a7d37f6226872",
+    "decision": "succeeded",
+    "reason": "The lifted machine has a polynomial clock, fixed-witness monotonicity and an exact embedding. The circuit pullback adds at most n gates. Both reductions passed the two-build kernel and module replays.",
+    "next_question": "Can an actual family meet the comparison hypotheses and which witness-cover limitations follow?",
+    "conflicts": []
+  },
+  "event_id": "E000142",
+  "created_at": "2026-12-30T22:21:46.787459+00:00",
+  "previous": "b873a2b5ac0883ec112cbfec104a0500878f6e426032449d53b7c816ea2d5735",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8f81d955005a516ece2d7121ab4c7851dd1cdfb93080f60714b50e52ad9530da"
+}
