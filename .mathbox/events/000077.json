@@ -1,0 +1,17 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "MACHINE_SIM",
+    "statement": "InP F implies Small F. For a machine with q states and g symbols counted by its lists, T steps use at most 2q + (4 + 4q(T+1)g)(q+(T+1)+(T+1)g)(T+1) gates.",
+    "hypotheses": [],
+    "regime": "Fixed deterministic one-tape machine, polynomial clock, binary input, shared nonuniform programs.",
+    "level": "Constructive simulation in PNP.Pure.Tape.p_subset_small",
+    "dependencies": []
+  },
+  "event_id": "E000077",
+  "created_at": "2026-12-30T20:32:17.884090+00:00",
+  "previous": "4dcdcbb5cf06af323ac118ac17078ebc642753f53c89f91a9065f7e2f37d4f4d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "1ceea104666fbcac664d745a1081c43e12ea64feaffe003f5406b92df6aa7305"
+}

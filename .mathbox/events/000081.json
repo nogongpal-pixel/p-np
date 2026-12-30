@@ -1,0 +1,43 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "CONDITIONAL",
+    "kind": "proof",
+    "requires": [
+      "E000080",
+      "E000069"
+    ],
+    "summary": "Use the hard-length theorem on the stipulated single monotone family and the deterministic machine simulation. Check certificate positions, unique split and empty certificates separately.",
+    "artifacts": [
+      {
+        "path": "research/proofs/machine-criterion.md",
+        "sha256": "553dee7aec483dcde38c77533bc1d8b1e7c3541b5ed735ea0d1f733dca6a7617"
+      },
+      {
+        "path": "PNP/PureVerifier.lean",
+        "sha256": "ca039f3b420e203678b9b32df66e0427fd966e5e06b9ada010874ae1e0bfdd93"
+      },
+      {
+        "path": "verification/phase3.json",
+        "sha256": "f54c924c72b9bc62e90b6f114be15c1da475fe2442559652e02e4f5e95c9bdfa"
+      },
+      {
+        "path": "verification/phase3-report.json",
+        "sha256": "41a0d0fa72c7ddd3c756c52b952d4c6e840099ef646b63b1226bee4b33556130"
+      }
+    ],
+    "snapshot": {
+      "CONDITIONAL": 1,
+      "COSTED_BANDS": 1,
+      "FAMILY_BOUND": 1,
+      "INTERVAL": 1,
+      "MACHINE_SIM": 1
+    }
+  },
+  "event_id": "E000081",
+  "created_at": "2026-12-30T20:32:18.001261+00:00",
+  "previous": "301c6e9cf623ef0f08b51827f0c4c97dcb4367fd562c46f5aabdcf0cffb3be3d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "0dc1cca393bcfa2f423c33331a5bca23192125f722e2e01160d73431bf9d4b4b"
+}

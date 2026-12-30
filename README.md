@@ -17,6 +17,9 @@ P ≠ NP가 따라옵니다. 단조 회로나 NOT 게이트가 제한된 회로�
 
 ## 확인한 내용
 
+- [기계와 검증기의 Lean 정리](PNP/PureVerifier.lean)에서
+  `PathWitness → ¬PeqNP`를 증명했습니다. [기계 모형과 가정](research/proofs/machine-criterion.md)을
+  먼저 읽으면 아직 증명되지 않은 `PathWitness`가 무엇인지 확인할 수 있습니다.
 - [조건부 하한과 역방향](research/proofs/intervals.md)에서 긴 비교 경로의 존재가
   왜 일반 회로 하한만큼 강한 조건인지 설명합니다.
 - [6변수 반례와 주소 함수](research/proofs/witnesses.md)는 두 계산법이
@@ -35,7 +38,7 @@ Python 3.11 이상과 Git을 사용합니다. Lean은 `lean-toolchain`에 고정
 ```sh
 python tools/skills.py restore
 python -B tools/verify.py --full
-python -B tools/kernel_check.py --targets verification/phase2.json --fresh
+python -B tools/kernel_check.py --targets verification/phase3.json --fresh
 python -B .agents/skills/research-state/scripts/research_state.py --root . handoff --goal P_NE_NP --check
 ```
 

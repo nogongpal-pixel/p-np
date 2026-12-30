@@ -1,0 +1,52 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "MACHINE_SIM",
+    "kind": "proof",
+    "requires": [],
+    "summary": "Charge shared one-hot flags once per frame. A head at time t lies between 0 and t, so every actual scan appears among the candidates. Verify the bound as a polynomial.",
+    "artifacts": [
+      {
+        "path": "research/proofs/machine-criterion.md",
+        "sha256": "553dee7aec483dcde38c77533bc1d8b1e7c3541b5ed735ea0d1f733dca6a7617"
+      },
+      {
+        "path": "PNP/PureCompiler.lean",
+        "sha256": "3e212f7e1d221750b39c1ae0ab5348956a08aa22b310e81edeed3201e6b1615e"
+      },
+      {
+        "path": "PNP/PureProgram.lean",
+        "sha256": "987609edc4917a5f54c571fc22a2a161672c4c4320e096520584843c9c936373"
+      },
+      {
+        "path": "PNP/PureMachine.lean",
+        "sha256": "50186ada3054f7e3a132baa246387e469c4257b9c17779b2e6d5f8052361ceb9"
+      },
+      {
+        "path": "PNP/PureTransition.lean",
+        "sha256": "06ffa97d1f3fb458737062362d2de97b02ac968eb6986c4d1573b52a1f22458c"
+      },
+      {
+        "path": "PNP/PureTime.lean",
+        "sha256": "1bf16453a1c78426f1d7923de6e23f1aa0054adc0c9b4d105f112a3b707c79ca"
+      },
+      {
+        "path": "verification/phase3.json",
+        "sha256": "f54c924c72b9bc62e90b6f114be15c1da475fe2442559652e02e4f5e95c9bdfa"
+      },
+      {
+        "path": "verification/phase3-report.json",
+        "sha256": "41a0d0fa72c7ddd3c756c52b952d4c6e840099ef646b63b1226bee4b33556130"
+      }
+    ],
+    "snapshot": {
+      "MACHINE_SIM": 1
+    }
+  },
+  "event_id": "E000080",
+  "created_at": "2026-12-30T20:32:17.922812+00:00",
+  "previous": "ead7f7af8b8614c3f3921dae54d6e54cb0f11c5bf8dbc214b16bdfef1f4f1aad",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "301c6e9cf623ef0f08b51827f0c4c97dcb4367fd562c46f5aabdcf0cffb3be3d"
+}

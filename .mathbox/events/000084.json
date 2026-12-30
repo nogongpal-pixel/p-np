@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000081",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked syntax of the fixed verifier, the input split and the unresolved antecedent. Model encodings are discussed separately.",
+    "artifact": {
+      "path": "research/records/2026-12-30-machine-simulation.md",
+      "sha256": "eb82d6ba7e3f089d85c6eedd2cd34185fffc8e86d5114490c95027652364a667"
+    }
+  },
+  "event_id": "E000084",
+  "created_at": "2026-12-30T20:32:58.478278+00:00",
+  "previous": "3235f8fd8711697d3b231d43b6d8981a7b6873f5c1dded558ccb89190cc2426a",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e5d689b5c69e12943372e3358cb28e41c89bfd0ae9964e00f6468206018548cc"
+}

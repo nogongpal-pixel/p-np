@@ -4,6 +4,19 @@
 정리의 가정은 그대로 남습니다. 정리가 언급하는 모든 대상이 존재한다는 주장이나
 P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
 
+## 3차 검증
+
+[검사 대상 52개](phase3.json) · [실제 결과](phase3-report.json) ·
+[검증한 소스 버전](https://github.com/nogongpal-pixel/p-np/tree/065c752e341b9d2fc4f1d90c323c3cc0a6145003)
+
+2차 대상에 23개 정리를 더했습니다. 공유 회로와 검사의 동치, 고정한
+튜링 기계의 회로 모사, 다항시간 검증기와 증인 연결까지 포함합니다.
+원본과 생성자 변환본에서 각각 선언 970개가 통과했고 공리 선언은 0개였습니다.
+빈 환경에서 임포트를 다시 검사했고 모듈 20개를 Lean4Lean으로 확인했습니다.
+[최종 함의](../PNP/PureVerifier.lean)는
+`PathWitness → ¬PeqNP`입니다. [가정과 모형](../research/proofs/machine-criterion.md)에서
+정의한 단조 NP 언어의 존재가 남은 과제입니다.
+
 ## 2차 검증
 
 [검사 대상 29개](phase2.json) · [실제 결과](phase2-report.json) ·
@@ -14,7 +27,6 @@ P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
 공리 0개를 확인했습니다. [핵심 정리](../PNP/PureFamily.lean)의 가정인
 `Long F`는 모든 다항식 검사 규모와 임의로 큰 입력 길이를 요구합니다.
 [수식과 증명 개요](../research/proofs/constructive-bands.md)에 각 비용이 있습니다.
-아래 재현 명령에서 `phase1.json`을 `phase2.json`으로 바꾸면 됩니다.
 
 ## 1차 검증
 
@@ -42,8 +54,8 @@ Lean 4.36.0, Git 및 Python 3.11 이상에서 저장소 루트에서 실행합�
 `PNP`의 임포트까지 빈 환경에서 다시 확인합니다.
 
 ```sh
-python -B tools/kernel_check.py --targets verification/phase1.json
-python -B tools/kernel_check.py --targets verification/phase1.json --fresh
+python -B tools/kernel_check.py --targets verification/phase3.json
+python -B tools/kernel_check.py --targets verification/phase3.json --fresh
 ```
 
 [검사 스크립트](../tools/kernel_check.py)는 `.work/kernel-…` 아래 빈
@@ -82,7 +94,7 @@ Windows에 동봉된 `lean4lean`은 이 환경에서 객체 파일 헤더를 읽
 git clone https://github.com/digama0/lean4lean.git .work/lean4lean-4.36
 git -C .work/lean4lean-4.36 checkout --detach d0d21c1f65677ea6b6cbf302e3c5f4b5d55c1436
 lake -d .work/lean4lean-4.36 build lean4lean
-python -B tools/kernel_check.py --targets verification/phase1.json --fresh --lean4lean .work/lean4lean-4.36/.lake/build/bin/lean4lean.exe
+python -B tools/kernel_check.py --targets verification/phase3.json --fresh --lean4lean .work/lean4lean-4.36/.lake/build/bin/lean4lean.exe
 ```
 
 Unix에서는 마지막 실행 파일의 `.exe` 확장자를 생략합니다.

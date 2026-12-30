@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000079",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Rechecked the cost and semantics of sharing, relabelling and the zero-inversion converse.",
+    "artifact": {
+      "path": "research/records/2026-12-30-machine-simulation.md",
+      "sha256": "eb82d6ba7e3f089d85c6eedd2cd34185fffc8e86d5114490c95027652364a667"
+    }
+  },
+  "event_id": "E000082",
+  "created_at": "2026-12-30T20:32:58.394982+00:00",
+  "previous": "0dc1cca393bcfa2f423c33331a5bca23192125f722e2e01160d73431bf9d4b4b",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ecd15b495e75854f0eda13fe369fbf7d7de64467f54203f648fce92e63982262"
+}

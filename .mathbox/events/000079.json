@@ -1,0 +1,39 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "TEST_MODEL",
+    "kind": "proof",
+    "requires": [
+      "E000027"
+    ],
+    "summary": "Compile semantic tests by wire splicing. Conversely, apply the size-preserving cut at rank zero to a program with no inversions.",
+    "artifacts": [
+      {
+        "path": "research/proofs/machine-criterion.md",
+        "sha256": "553dee7aec483dcde38c77533bc1d8b1e7c3541b5ed735ea0d1f733dca6a7617"
+      },
+      {
+        "path": "PNP/PureCompiler.lean",
+        "sha256": "3e212f7e1d221750b39c1ae0ab5348956a08aa22b310e81edeed3201e6b1615e"
+      },
+      {
+        "path": "verification/phase3.json",
+        "sha256": "f54c924c72b9bc62e90b6f114be15c1da475fe2442559652e02e4f5e95c9bdfa"
+      },
+      {
+        "path": "verification/phase3-report.json",
+        "sha256": "41a0d0fa72c7ddd3c756c52b952d4c6e840099ef646b63b1226bee4b33556130"
+      }
+    ],
+    "snapshot": {
+      "CUT": 1,
+      "TEST_MODEL": 1
+    }
+  },
+  "event_id": "E000079",
+  "created_at": "2026-12-30T20:32:17.903193+00:00",
+  "previous": "3775c1172ab50a5cc2333efb547cfeb563c9492efd7b8e0753946f3d51a8b90c",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ead7f7af8b8614c3f3921dae54d6e54cb0f11c5bf8dbc214b16bdfef1f4f1aad"
+}

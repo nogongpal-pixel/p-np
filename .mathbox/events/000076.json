@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "TEST_MODEL",
+    "statement": "Fits k g holds exactly when a shared program of size at most k with no NOT gates computes g.",
+    "hypotheses": [],
+    "regime": "AND, OR and NOT cost one. Constants, outputs and wiring are free.",
+    "level": "Constructive equality of models in PNP.Pure.Test.exact_model",
+    "dependencies": [
+      "CUT"
+    ]
+  },
+  "event_id": "E000076",
+  "created_at": "2026-12-30T20:32:17.883955+00:00",
+  "previous": "85edf267dcfe891556b2f5095b5db5c82ec2462b96843b50bcc6cd8ce14cdc96",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "4dcdcbb5cf06af323ac118ac17078ebc642753f53c89f91a9065f7e2f37d4f4d"
+}
