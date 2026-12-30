@@ -104,3 +104,43 @@ class SmallExamples(TestCase):
                 outputs, cost = invert_ordered(bits)
                 self.assertEqual(outputs, tuple(not x for x in bits))
                 self.assertEqual(cost, p)
+
+    def test_pair_extension_and_clamping(self):
+        n = 4
+        words = range(1 << n)
+        for g in f.monotones(n):
+            for a in range(n + 1):
+                # Start with no more than the declared layer guarantee.
+                pairs = {}
+                for i in range(a, n + 1):
+                    old = [f.bit(g, x) if x.bit_count() == i else x.bit_count() > i
+                           for x in words]
+                    pairs[i, i] = old
+                    for j in range(i + 1, n + 1):
+                        old = [sum(old[x & ~(1 << h)] for h in range(n)) >= n-i
+                               for x in words]
+                        pairs[i, j] = old
+                for b in range(a, n + 1):
+                    for x in words:
+                        w = x.bit_count()
+                        got = w > b or any(
+                            w >= i and all(pairs[i, j][x] for j in range(i, b + 1))
+                            for i in range(a, b + 1))
+                        self.assertEqual(got, w > b or (w >= a and bool(f.bit(g, x))))
+
+    def test_anchor_switch_on_positive_and_negative_supports(self):
+        n = 3
+        words = range(1 << n)
+        for g in f.monotones(n):
+            for a, d in product(words, range(n + 1)):
+                witnesses = [u for u in words if a & ~u == 0 and f.bit(g, u)
+                             and (u ^ a).bit_count() <= d]
+                for x in words:
+                    cert = any(u & ~x == 0 for u in witnesses)
+                    height = x.bit_count()
+                    if a & ~x == 0:
+                        height = max(height, a.bit_count() + d + 1)
+                    if f.bit(g, x):
+                        self.assertTrue(height <= x.bit_count() or cert)
+                    else:
+                        self.assertFalse(cert)
