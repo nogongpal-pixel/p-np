@@ -4,6 +4,18 @@
 정리의 가정은 그대로 남습니다. 정리가 언급하는 모든 대상이 존재한다는 주장이나
 P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
 
+## 2차 검증
+
+[검사 대상 29개](phase2.json) · [실제 결과](phase2-report.json) ·
+[검증한 소스 버전](https://github.com/nogongpal-pixel/p-np/tree/123bb522fca935e29ae9a40442e67bd198554cfe)
+
+1차의 12개 정리에 회로 공유, 개수 세기, 무게 층과 구간, 다항식
+크기 하한에 관한 정리 17개를 더했습니다. 두 검증본에서 각각 선언 764개,
+공리 0개를 확인했습니다. [핵심 정리](../PNP/PureFamily.lean)의 가정인
+`Long F`는 모든 다항식 검사 규모와 임의로 큰 입력 길이를 요구합니다.
+[수식과 증명 개요](../research/proofs/constructive-bands.md)에 각 비용이 있습니다.
+아래 재현 명령에서 `phase1.json`을 `phase2.json`으로 바꾸면 됩니다.
+
 ## 1차 검증
 
 [검사 대상 12개](phase1.json) · [실제 결과](phase1-report.json) ·

@@ -1,0 +1,40 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "FAMILY_BOUND",
+    "kind": "proof",
+    "requires": [
+      "E000068"
+    ],
+    "summary": "On an enumerated Fin n, the probe cost of a fixed-span band with a polynomial program bound is eventually at most n^A. Relax the trace at that budget, apply finite exclusion, and quantify over lengths.",
+    "artifacts": [
+      {
+        "path": "research/proofs/constructive-bands.md",
+        "sha256": "23ff8239371ac4330e47dd219202af7fa14856483f10269c2e31fecb6c00572d"
+      },
+      {
+        "path": "PNP/PureFamily.lean",
+        "sha256": "1b50eba63bd230ab97702caf018cc4e5acc080a8c3b9af2e7b312b98898678a9"
+      },
+      {
+        "path": "verification/phase2.json",
+        "sha256": "c90dafb85eb3c7fc6dd653bc6c0c14cdc401868004783fa5c99e3b8caef92376"
+      },
+      {
+        "path": "verification/phase2-report.json",
+        "sha256": "08634df254df6c2f4fde066ecbc6365544da9321dc289f9f82a88ff5077bc5f6"
+      }
+    ],
+    "snapshot": {
+      "COSTED_BANDS": 1,
+      "FAMILY_BOUND": 1,
+      "INTERVAL": 1
+    }
+  },
+  "event_id": "E000069",
+  "created_at": "2026-12-30T20:16:24.973053+00:00",
+  "previous": "58e661b40aae6e2dde944b90829ad5f1b7f2233b146b4e05463f3114fa655063",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "7223e01efb0b1dab8a74ed41186cb3073c589eec21abc678aa0e603b96aa154d"
+}

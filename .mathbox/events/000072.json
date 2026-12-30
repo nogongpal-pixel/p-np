@@ -1,0 +1,21 @@
+{
+  "type": "route",
+  "actor": "codex",
+  "payload": {
+    "id": "MACHINE",
+    "claim": "P_NE_NP",
+    "mechanism": "Simulate a uniformly fixed finite deterministic tape machine by ordinary shared programs, with explicit polynomial costs.",
+    "question": "Does the constructive path criterion imply a uniform separation in a concrete decision and verifier model?",
+    "discriminator": "Check the transition at the left end, zero-length input, last reachable cell and preservation of all prior wires.",
+    "success": "Derive a conditional separation from one monotone language with a polynomial verifier and the stated trace property, preserving its missing premise.",
+    "failure": "Any unbounded alphabet, uncharged advice, input-dependent transition, missing compiler or incorrect time bound invalidates the transfer.",
+    "prerequisites": [],
+    "gain": 4,
+    "cost": 3
+  },
+  "event_id": "E000072",
+  "created_at": "2026-12-30T20:17:19.032518+00:00",
+  "previous": "8ded48203ebc423c83239ac30c9c6afec0d6e5e988bb87d71bcb9a56c05380c2",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "f4f42a78260b4b5ed945f0c57197ac5de5f380f13fb059a681447c3a92c20b83"
+}

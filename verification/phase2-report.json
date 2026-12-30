@@ -1,0 +1,125 @@
+{
+  "roots": [
+    "PNP.Pure.Test.increasing",
+    "PNP.Pure.rank_bound",
+    "PNP.Pure.rank_increasing",
+    "PNP.Pure.code_bound",
+    "PNP.Pure.output_parity",
+    "PNP.Pure.cut_test",
+    "PNP.Pure.reach",
+    "PNP.Pure.lower_bound",
+    "PNP.Pure.extract",
+    "PNP.Pure.capacity",
+    "PNP.Pure.short_bands",
+    "PNP.Pure.sparse_simulation",
+    "PNP.Pure.Test.rewire",
+    "PNP.Pure.Real.bind",
+    "PNP.Pure.Real.list",
+    "PNP.Pure.simulate",
+    "PNP.Pure.simulate_on",
+    "PNP.Pure.Real.table",
+    "PNP.Pure.Real.threshold",
+    "PNP.Pure.clear_count",
+    "PNP.Pure.complement",
+    "PNP.Pure.on_layer",
+    "PNP.Pure.extend_easy",
+    "PNP.Pure.narrow",
+    "PNP.Pure.general_bound",
+    "PNP.Pure.Poly.probe",
+    "PNP.Pure.finite_exclusion",
+    "PNP.Pure.hard_lengths",
+    "PNP.Pure.no_polynomial_family"
+  ],
+  "sources": {
+    "PNP/Sparse.lean": "f8a7873839a96d72ae3a3ade4e69c8488c6ffcf8911ec6ae903fa2c83e2746fe",
+    "PNP/Transcript.lean": "0e38a1a6c0171b229b3e49fcdb6c9f6c06a23fbbd2f8cc2b129b7a6dd58b94d5",
+    "PNP/Path.lean": "774d2157d69dead53dd6b353b954e9c326c49414cc5cd82e5ad99fed4c1106a3",
+    "PNP/Bands.lean": "390b87b8b36a901205224a2593bd6fc04f66660e831f72026fbe2ed5e835b530",
+    "PNP/PureCircuit.lean": "7282630db6b52f140245ebd5a5ffa886d7cf9e3f1125986fc3dda0f851b65062",
+    "PNP/PurePath.lean": "ac941b268655db5c33f8a68490e0a77f8f70fe3eaf4e9cd8cb1684b9211a703c",
+    "PNP/PureBands.lean": "2df191ff2ecbef8f63dfdac2cd7c2a34930bdc895edf56853f9198272748bfb6",
+    "PNP/PureSparse.lean": "46707b490ef348bccb27da9ac445795c07f8295aefbefa2937e482b63eb4ad17",
+    "PNP/PureSharing.lean": "6ffaa800b3a4d85b0e5a3bb7a1c4b1794405c36f23616ddc76635c95fb637e9e",
+    "PNP/PureRails.lean": "e24bb67a7c1a09efa4414205b8197f07a6d857e8b57062560f5a40f1c4f6188b",
+    "PNP/PureCounting.lean": "b8df37dba67179b0aaa195caad3acf00eb716f0b32fba1f8e436c32078461f1f",
+    "PNP/PureLayer.lean": "483b6a410626242a8940339ad0a911abed5548b13f887b92bdb6b8f82eb3fa03",
+    "PNP/PureSeparation.lean": "cf42196f8b8519502c252382b0f7d549e2457607a5f380a20c3b5acbd6fe7a82",
+    "PNP/PureFamily.lean": "1b50eba63bd230ab97702caf018cc4e5acc080a8c3b9af2e7b312b98898678a9",
+    "PNP.lean": "8aa9b567ae09969c420b3f2782857851e0a362869f1b06e5e1b36894e79e1d3d"
+  },
+  "trust_level": 0,
+  "permitted_axioms": [],
+  "direct": {
+    "sha256": "6cd054806e07f4b1834d29603378d1e0c223ccf864b11b6dd4cb6d1ac95dfee0",
+    "declarations": 764,
+    "meta": {
+      "exporter": {
+        "name": "lean4export",
+        "version": "3.1.0"
+      },
+      "format": {
+        "version": "3.1.0"
+      },
+      "lean": {
+        "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "version": "4.36.0"
+      }
+    },
+    "natural_literals": [
+      0,
+      1,
+      2
+    ],
+    "axiom_declarations": 0,
+    "leanchecker": "Lean default kernel accepts the solution",
+    "leanchecker-paranoid": "Lean default kernel accepts the solution",
+    "nanoda": "Checked 764 declarations with no errors"
+  },
+  "rewrite": {
+    "expressions_before": 36194,
+    "expressions_after": 36193,
+    "largest_constructor_numeral": 2
+  },
+  "constructors": {
+    "sha256": "8ab9191916c1dec380a884f7a0da0744e88d8d231d9fb45fce3eed3be2139483",
+    "declarations": 764,
+    "meta": {
+      "exporter": {
+        "name": "lean4export",
+        "version": "3.1.0"
+      },
+      "format": {
+        "version": "3.1.0"
+      },
+      "lean": {
+        "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "version": "4.36.0"
+      }
+    },
+    "natural_literals": [],
+    "axiom_declarations": 0,
+    "leanchecker": "Lean default kernel accepts the solution",
+    "leanchecker-paranoid": "Lean default kernel accepts the solution",
+    "nanoda": "Checked 764 declarations with no errors"
+  },
+  "all_imports": {
+    "command": "leanchecker --fresh --verbose PNP",
+    "exit": 0
+  },
+  "lean4lean": {
+    "PNP.Sparse": "checked 30 declarations",
+    "PNP.Transcript": "checked 106 declarations",
+    "PNP.Path": "checked 28 declarations",
+    "PNP.Bands": "checked 46 declarations",
+    "PNP.PureCircuit": "checked 69 declarations",
+    "PNP.PurePath": "checked 29 declarations",
+    "PNP.PureBands": "checked 36 declarations",
+    "PNP.PureSparse": "checked 10 declarations",
+    "PNP.PureSharing": "checked 29 declarations",
+    "PNP.PureRails": "checked 15 declarations",
+    "PNP.PureCounting": "checked 18 declarations",
+    "PNP.PureLayer": "checked 40 declarations",
+    "PNP.PureSeparation": "checked 31 declarations",
+    "PNP.PureFamily": "checked 38 declarations"
+  }
+}

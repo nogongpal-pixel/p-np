@@ -35,7 +35,7 @@ Python 3.11 이상과 Git을 사용합니다. Lean은 `lean-toolchain`에 고정
 ```sh
 python tools/skills.py restore
 python -B tools/verify.py --full
-python -B tools/kernel_check.py --fresh
+python -B tools/kernel_check.py --targets verification/phase2.json --fresh
 python -B .agents/skills/research-state/scripts/research_state.py --root . handoff --goal P_NE_NP --check
 ```
 

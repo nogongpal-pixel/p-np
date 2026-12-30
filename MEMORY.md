@@ -7,11 +7,12 @@
   선형 길이의 하강 경로를 단조 NP 언어 하나에서 보이는 조건은
   [NP ⊄ P/poly와 동치](research/proofs/intervals.md)다.
   [1차 종합](research/records/2026-12-30-first-circuit-phase.md)에 반례와 한계를 기록했다.
-- **검증**  [무공리 정리 12개](verification/README.md)를 두 형식으로 검사했다.
-  동치 전체는 수학적 자체 검토를 거쳤다. 본문제를 입증한 증거는 없다.
+- **검증**  [무공리 정리 29개](verification/README.md)를 두 형식으로 검사했다.
+  [일반 회로 하한의 충분조건](research/proofs/constructive-bands.md)은 Lean에서
+  확인했다. 역방향은 수학적 자체 검토를 거쳤다. 본문제를 입증한 증거는 없다.
 - **막힌 지점**  하강 경로를 실제로 갖는 고정된 NP 언어가 필요하다.
   [지지집합이 고정 다항식 크기인 방법](research/proofs/concentration.md)은 한계가 있다.
-- **다음 검사**  BANDS의 일반 회로 크기 상한과 짧은 구간 정리를 연결해
-  충분조건 방향의 게이트 수 계산까지 공리 없이 검사한다.
+- **다음 검사**  MACHINE 경로에서 고정된 결정론적 기계의 다항시간 계산을
+  회로로 옮겨, 조건부 하한이 균일한 P 대 NP 문제에 미치는 함의를 증명한다.
 
 [기록 색인](research/INDEX.md) · [재현 명령](README.md) · [작업 규칙](AGENTS.md)

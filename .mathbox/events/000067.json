@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "FAMILY_BOUND",
+    "statement": "For any fixed coordinatewise increasing family F on Fin n, Long F implies hard_lengths against each natural-coefficient polynomial and therefore not Small F.",
+    "hypotheses": [
+      "The existence of a monotone NP family satisfying Long is not proved."
+    ],
+    "regime": "Long has a fixed d before all exponents and starting lengths. The family is single-output and nonuniform programs have unbounded depth and NOT count.",
+    "level": "Constructive family criterion: PNP.Pure.no_polynomial_family",
+    "dependencies": [
+      "COSTED_BANDS"
+    ]
+  },
+  "event_id": "E000067",
+  "created_at": "2026-12-30T20:16:24.891437+00:00",
+  "previous": "99fd2dd57b867564aa2a04199baf3138d23da02e6fd46a5e557ac34cf5e4cbfa",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ad00f7655a2145d93315a9025a29e464d5652d6bc9e68ff2f7d96058b3132f1d"
+}
