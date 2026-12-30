@@ -1,0 +1,52 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "TRACE_EQUIVALENCE",
+    "kind": "proof",
+    "requires": [
+      "E000110",
+      "E000069",
+      "E000080"
+    ],
+    "summary": "Apply the finite alternative to a hard length for its polynomial budget, repeat one pair n+1 times in the reverse direction and apply hard_lengths.",
+    "artifacts": [
+      {
+        "path": "PNP/PureEquivalence.lean",
+        "sha256": "90c5bce4aa12be47d2e8e0c3b6e744cb6d3d5ee3363f5a49a1a59a70e5240786"
+      },
+      {
+        "path": "PNP/PureWords.lean",
+        "sha256": "8dc73f322b625fb86763a8f9b3af111e92193fec0b1d5f5d037dc3f70f8c8d60"
+      },
+      {
+        "path": "research/proofs/constructive-converse.md",
+        "sha256": "8adf5254a1a6703ed05e95922048e180006a07e3a019026904d12364e8db8a06"
+      },
+      {
+        "path": "verification/phase5.json",
+        "sha256": "75ec7ea76636949267cf41215eb1d61d57dd00e4decca7e257ddbc9f24223a24"
+      },
+      {
+        "path": "verification/phase5-report.json",
+        "sha256": "fa41474f60f4dca2d505bb6aa5c4714d78f3b8a06f3e8d3d40b246457ff3bf1d"
+      }
+    ],
+    "snapshot": {
+      "COSTED_BANDS": 1,
+      "CUT": 1,
+      "FAMILY_BOUND": 1,
+      "FINITE_REVERSE": 1,
+      "INTERVAL": 1,
+      "MACHINE_SIM": 1,
+      "RANK_OR_PAIR": 1,
+      "TEST_MODEL": 1,
+      "TRACE_EQUIVALENCE": 1
+    }
+  },
+  "event_id": "E000111",
+  "created_at": "2026-12-30T21:33:25.430543+00:00",
+  "previous": "f719dcba60f242b179cf1278b1defd18d0b3fb56165980fe068e625a471a921d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "34a45e35467ac33ca0d1da50cbd722a1b5daf5e30b6a9cdddeb36f2cb61c5802"
+}

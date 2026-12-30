@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "TRACE_EQUIVALENCE",
+    "statement": "For an increasing, Boolean-labelled family F, Long F, Escapes F and Repeated F are equivalent. Each NP family in the machine model has Boolean labels.",
+    "hypotheses": [],
+    "regime": "All natural-coefficient polynomial budgets, unbounded hard lengths with actual length witnesses. Repeated permits any requested polynomial number of repetitions plus one.",
+    "level": "Constructive equivalences PNP.Pure.Cycle.long_iff, pairs_iff and path_iff",
+    "dependencies": [
+      "FINITE_REVERSE",
+      "FAMILY_BOUND",
+      "MACHINE_SIM"
+    ]
+  },
+  "event_id": "E000106",
+  "created_at": "2026-12-30T21:33:25.253790+00:00",
+  "previous": "dcd0437c396ef9fc1977bd6877d9edd8c4596aa751e373ee9030ee32b902bf78",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "b18df9dea8f80d5cb063fad70b57deee44f21eeff22ddb402f32abe61480afd5"
+}

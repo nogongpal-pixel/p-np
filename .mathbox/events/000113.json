@@ -1,0 +1,51 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "SINGLE",
+    "kind": "proof",
+    "requires": [
+      "E000095"
+    ],
+    "summary": "Take the product of both color classes. A violation at error W-1 would exactly separate the two classes. A size-s test computing the label defeats every live comparison.",
+    "artifacts": [
+      {
+        "path": "PNP/PureSingle.lean",
+        "sha256": "7b50babdefcaded61742694b562452022c3d9c7de32f1dcbed596b9fc983aef7"
+      },
+      {
+        "path": "PNP/PureWords.lean",
+        "sha256": "8dc73f322b625fb86763a8f9b3af111e92193fec0b1d5f5d037dc3f70f8c8d60"
+      },
+      {
+        "path": "PNP/PureLayerChoice.lean",
+        "sha256": "68a9306b5d79e36471ea4db9b5848241b9da2a3fbf85842705c6a70c9fddc1cd"
+      },
+      {
+        "path": "PNP/PureBallot.lean",
+        "sha256": "383d8c04d6b25f96f564c6ea964bb3117a871217ceb4aa2aa8f8f7cf647a54ba"
+      },
+      {
+        "path": "research/proofs/constructive-converse.md",
+        "sha256": "8adf5254a1a6703ed05e95922048e180006a07e3a019026904d12364e8db8a06"
+      },
+      {
+        "path": "verification/phase5.json",
+        "sha256": "75ec7ea76636949267cf41215eb1d61d57dd00e4decca7e257ddbc9f24223a24"
+      },
+      {
+        "path": "verification/phase5-report.json",
+        "sha256": "fa41474f60f4dca2d505bb6aa5c4714d78f3b8a06f3e8d3d40b246457ff3bf1d"
+      }
+    ],
+    "snapshot": {
+      "LOCAL_MASS": 1,
+      "SINGLE": 1
+    }
+  },
+  "event_id": "E000113",
+  "created_at": "2026-12-30T21:33:25.475466+00:00",
+  "previous": "99878d94dd159447648f6618ae969a64f96bad15c5cabb55072adeeb89224cea",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e9bc5de0841a95825531efa919d800f89d1c22050bd13df474ec1268ca55e00a"
+}

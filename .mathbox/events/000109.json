@@ -1,0 +1,56 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "RANK_OR_PAIR",
+    "kind": "proof",
+    "requires": [
+      "E000079"
+    ],
+    "summary": "Represent each affordable test in a finite list. Update integer multiplicities on the full product. Either extract the marginals or use strict vote ordering and a threshold.",
+    "artifacts": [
+      {
+        "path": "PNP/PureCatalogue.lean",
+        "sha256": "68bb12b999ef18b81b3cc49117e689da86dc76c864ee85f3a380469e8fd7d2da"
+      },
+      {
+        "path": "PNP/PureProduct.lean",
+        "sha256": "72306f50d931b250786668ae439cfb35a73de726fd8334868f6a5edcc60c1b54"
+      },
+      {
+        "path": "PNP/PureWeights.lean",
+        "sha256": "9b5bd80e44158582d32f81a7520d0c971801923f356ade4ed9470313afe3c0de"
+      },
+      {
+        "path": "PNP/PureGame.lean",
+        "sha256": "8aea3c0b703741be363ee9595306d5c9cdc8045270f61dc806190922c5d4b0b2"
+      },
+      {
+        "path": "PNP/PureBallot.lean",
+        "sha256": "383d8c04d6b25f96f564c6ea964bb3117a871217ceb4aa2aa8f8f7cf647a54ba"
+      },
+      {
+        "path": "research/proofs/constructive-converse.md",
+        "sha256": "8adf5254a1a6703ed05e95922048e180006a07e3a019026904d12364e8db8a06"
+      },
+      {
+        "path": "verification/phase5.json",
+        "sha256": "75ec7ea76636949267cf41215eb1d61d57dd00e4decca7e257ddbc9f24223a24"
+      },
+      {
+        "path": "verification/phase5-report.json",
+        "sha256": "fa41474f60f4dca2d505bb6aa5c4714d78f3b8a06f3e8d3d40b246457ff3bf1d"
+      }
+    ],
+    "snapshot": {
+      "CUT": 1,
+      "RANK_OR_PAIR": 1,
+      "TEST_MODEL": 1
+    }
+  },
+  "event_id": "E000109",
+  "created_at": "2026-12-30T21:33:25.293543+00:00",
+  "previous": "ca1a6b44fed0300020fcd3d3279524fea7c563294e93887a8f6e81d387144775",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8beda0172f229cc4f6c335f05f6ccc8d4113f6df4dba997eb5d9e3616b897b34"
+}

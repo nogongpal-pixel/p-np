@@ -4,6 +4,19 @@
 정리의 가정은 그대로 남습니다. 정리가 언급하는 모든 대상이 존재한다는 주장이나
 P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
 
+## 5차 검증
+
+[검사 대상 389개](phase5.json) · [실제 결과](phase5-report.json) ·
+[검증한 소스 버전](https://github.com/nogongpal-pixel/p-np/tree/31d6f6d05838299970f4fb9b68ad1cc25d5768b7)
+
+[정수 가중치와 역방향 증명](../research/proofs/constructive-converse.md)을 포함합니다.
+두 빌드에서 각각 공개 정리 389개가 참조하는 선언 1,403개를 확인했습니다.
+두 표현 모두 공리 0개입니다. `Init` 분리 빌드에서 프로젝트 선언 1,042개도
+전수 검사했습니다. 임포트 재검사와 Lean4Lean 검사도 기본 빌드 34개 모듈과
+분리 빌드 32개 모듈에 대해 통과했습니다.
+[자체 검토](../research/records/2026-12-30-constructive-converse.md)에
+존재 명제와 이중 부정의 차이를 기록했습니다.
+
 ## 4차 검증
 
 [검사 대상 271개](phase4.json) · [실제 결과](phase4-report.json) ·

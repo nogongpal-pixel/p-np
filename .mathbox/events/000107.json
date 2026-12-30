@@ -1,0 +1,24 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "NO_BLOCKER",
+    "statement": "For an increasing, Boolean-labelled family F, Small F iff Blocks F and not Small F iff NoBlocker F. A monotone NP family with NoBlocker suffices for the separation in the machine model.",
+    "hypotheses": [
+      "No existence of a hard NP language is asserted."
+    ],
+    "regime": "All polynomial test budgets S and repetition parameters K. The arbitrary-length existential in NoBlocker stays under double negation.",
+    "level": "Constructive equivalences and conditional implication PNP.Pure.Cycle.no_blocker_iff, negative_iff and sufficient",
+    "dependencies": [
+      "FINITE_REVERSE",
+      "FAMILY_BOUND",
+      "MACHINE_SIM",
+      "LOCAL_MASS"
+    ]
+  },
+  "event_id": "E000107",
+  "created_at": "2026-12-30T21:33:25.253874+00:00",
+  "previous": "b18df9dea8f80d5cb063fad70b57deee44f21eeff22ddb402f32abe61480afd5",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "b70708c44fee3bd065d1b3062269784b6dbbf9232bc7138b428940c56f5c7996"
+}

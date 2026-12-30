@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "SINGLE",
+    "statement": "At one length with an increasing Boolean label, a live directed comparison is possible exactly when no size-s monotone test computes the label. The same equivalence holds with the local cover requirements.",
+    "hypotheses": [],
+    "regime": "Arbitrary multiplicities and integer loss less than initial length. Equal lengths and loss W-1 suffice.",
+    "level": "Constructive equivalences PNP.Pure.Cone.single_iff and obstruction_iff",
+    "dependencies": [
+      "LOCAL_MASS"
+    ]
+  },
+  "event_id": "E000108",
+  "created_at": "2026-12-30T21:33:25.253949+00:00",
+  "previous": "b70708c44fee3bd065d1b3062269784b6dbbf9232bc7138b428940c56f5c7996",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ca1a6b44fed0300020fcd3d3279524fea7c563294e93887a8f6e81d387144775"
+}

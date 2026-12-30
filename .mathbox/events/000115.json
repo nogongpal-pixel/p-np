@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000110",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked the two-way comparison after paying the complementary layer cost. Tracked the cost of the final threshold and all n+1 masks.",
+    "artifact": {
+      "path": "research/records/2026-12-30-constructive-converse.md",
+      "sha256": "876f292effe15b9a66ec63e434739faf1701882b3c795a8b2e46a0713fe21d66"
+    }
+  },
+  "event_id": "E000115",
+  "created_at": "2026-12-30T21:34:41.505709+00:00",
+  "previous": "a0dde68978bad85132320e6429ecc4103f13a63e8f7aeec4e22070bb60d7d8d2",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "663667b9849ed17e57a0754e994b116a73973bafc74139da01da57aa275d20fc"
+}

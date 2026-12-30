@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "FINITE_REVERSE",
+    "statement": "At any length, an increasing Boolean label is computed by a general shared program of size at most budget n s k or admits a same-weight pair with two-way error e and 2ke strictly below the common sample size.",
+    "hypotheses": [],
+    "regime": "Positive k. The upper bound is polynomial in n, s and k. The sample size is unrestricted.",
+    "level": "Constructive alternative PNP.Pure.Cycle.combine and poly_budget",
+    "dependencies": [
+      "RANK_OR_PAIR",
+      "COSTED_BANDS"
+    ]
+  },
+  "event_id": "E000105",
+  "created_at": "2026-12-30T21:33:25.253692+00:00",
+  "previous": "7f106c276dfe1c68d24eb78f52ee732e9ef76f6c2adbd1c6256b5d9855ce6250",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "dcd0437c396ef9fc1977bd6877d9edd8c4596aa751e373ee9030ee32b902bf78"
+}

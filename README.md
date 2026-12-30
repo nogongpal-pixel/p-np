@@ -22,6 +22,10 @@ P ≠ NP가 따라옵니다. 단조 회로나 NOT 게이트가 제한된 회로�
   먼저 읽으면 아직 증명되지 않은 `PathWitness`가 무엇인지 확인할 수 있습니다.
 - [조건부 하한과 역방향](research/proofs/intervals.md)에서 긴 비교 경로의 존재가
   왜 일반 회로 하한만큼 강한 조건인지 설명합니다.
+- [정수 가중치를 쓴 역방향 증명](research/proofs/constructive-converse.md)에서는
+  하나의 단조 NP 언어에 대해 어려운 길이와 반복 가능한 표본 쌍의 동치를
+  Lean으로 검증했습니다. [한 번의 비교](PNP/PureSingle.lean)로 얻는 하한의
+  범위도 따로 확인했습니다.
 - [6변수 반례와 주소 함수](research/proofs/witnesses.md)는 두 계산법이
   언제 달라지는지 작은 예로 보여 줍니다.
 - [단조성과 표본 하한](research/proofs/marked-steps.md)에서는 선형시간 기계로
