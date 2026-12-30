@@ -202,7 +202,10 @@ nanoda_bin graphs/isolated/constructors.nanoda.json
 
 [검사 스크립트](../tools/kernel_check.py)는 `.work/kernel-…` 아래 빈
 폴더에 `lean -t 0`으로 의존 순서대로 컴파일합니다. 현재 프로젝트의
-기존 `.olean`을 재사용하지 않습니다. `leanexport`가 출력한 원본에는
+기존 `.olean`을 재사용하지 않습니다. 9차부터는 [내보내기 도구](../tools/ExportRoots.lean)가
+정리 이름을 파일로 읽어 Lean의 `LeanExport.dumpEnv`에 전달합니다.
+8차의 정리 914개 전체와 순서를 바꾼 4개 표본을 두 빌드에서 각각 내보내
+기존 `leanexport` 출력과 바이트 단위로 일치하는지 확인했습니다. 내보낸 원본에는
 지정한 정리의 본문이 전부 있어야 합니다. 공리, 불투명 선언, 안전하지 않은
 선언, 미지원 레코드, 누락된 대상은 거부합니다. 검사 결과는 매번 새 폴더에
 남으며 이전 결과를 덮어쓰지 않습니다.

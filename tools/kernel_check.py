@@ -21,6 +21,12 @@ else:
     from verify import ROOT, scan, setup_lean
 
 
+SCRIPTS = {"tools/" + name for name in (
+    "kernel_check.py", "verify.py", "pure_sources.py", "unary_export.py",
+    "PureAudit.lean", "ExportRoots.lean"
+)}
+
+
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -151,10 +157,24 @@ def check_graph(path, roots, version, env, unary=False):
     return result
 
 
-def graph_pair(stage, roots, version, env):
-    original, unary = stage / "direct.jsonl", stage / "constructors.jsonl"
+def export_roots(stage, roots, env):
+    """Keep theorem selection independent of the host command-line limit."""
+    selected = stage / "roots.txt"
+    names = "\n".join(check_roots(roots)).encode("ascii")
+    with selected.open("xb") as out:
+        out.write(names)
+    original = stage / "direct.jsonl"
     with original.open("xb") as out:
-        invoke("leanexport", "PNP", "--", *roots, env=env, stdout=out)
+        invoke("lean", "-t", "0", "--run", "tools/ExportRoots.lean", selected,
+               env=env, stdout=out)
+    if selected.read_bytes() != names:
+        raise ValueError("Theorem selection changed during export")
+    return original
+
+
+def graph_pair(stage, roots, version, env):
+    original = export_roots(stage, roots, env)
+    unary = stage / "constructors.jsonl"
     data = {"direct": check_graph(original, roots, version, env)}
     data["rewrite"] = translate(original, unary)
     data["constructors"] = check_graph(unary, roots, version, env, unary=True)
@@ -221,8 +241,7 @@ def main():
     print("Output", stage.relative_to(ROOT), flush=True)
     order = source_order()
     before = {src.as_posix(): digest(src) for _, src in order}
-    scripts = {f"tools/{name}": digest(Path("tools") / name) for name in
-               ("verify.py", "kernel_check.py", "PureAudit.lean", "pure_sources.py", "unary_export.py")}
+    scripts = {file: digest(ROOT / file) for file in sorted(SCRIPTS)}
     isolated = None
     if args.complete or roots is None:
         prefix = stage / "isolated"

@@ -1,0 +1,21 @@
+{
+  "type": "route",
+  "actor": "codex",
+  "payload": {
+    "id": "ARITY",
+    "claim": "P_NE_NP",
+    "mechanism": "Jointly track the cost of active ordinary pins, projected certificate pins and negation gates in shared Boolean circuits.",
+    "question": "Can an NP verifier lower bound follow from essential arity and the alternation or rank of an increasing sequence?",
+    "discriminator": "Test sharp finite inequalities with explicit small circuit and uniform easy examples, keeping the certificate biases and the possibility of shared wires.",
+    "success": "Derive a verified joint lower bound and check the possibility of forcing nonpolynomial size.",
+    "failure": "Locate the step at which the cost can be paid inside a polynomial bound.",
+    "prerequisites": [],
+    "gain": 4,
+    "cost": 3
+  },
+  "event_id": "E000195",
+  "created_at": "2026-12-30T23:21:19.583932+00:00",
+  "previous": "9c7723514664a0be3bf85125fc4946e96e661f5368a042e909e6a6a32ad0e259",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "f76b0b77436a2dba7d9828f10da4dc6fc0c70861e39d81a5e55b4b0a55ae022a"
+}

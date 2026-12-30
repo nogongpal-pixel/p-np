@@ -21,9 +21,7 @@ else:
     import kernel_check as kc
 
 ROOT = kc.ROOT
-SCRIPTS = {"tools/" + name for name in (
-    "kernel_check.py", "verify.py", "pure_sources.py", "unary_export.py", "PureAudit.lean"
-)}
+SCRIPTS = kc.SCRIPTS
 BUILD_PATHS = ("full", "isolated")
 FORMATS = ("direct", "constructors")
 NOTES = """# Lean proof terms and isolated sources

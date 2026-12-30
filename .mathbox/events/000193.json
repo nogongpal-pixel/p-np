@@ -1,0 +1,44 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "CERTIFY_01",
+    "outcome": "succeeded",
+    "reason": "Cubic volume for sound covers, a two-sided prediction obstruction for a variant, and the one-NOT projection equivalence were replayed on six graphs. The original prediction premise remains open.",
+    "next_question": "What survives when one measures total support, active guesses and negations together?",
+    "result_revision": "git:97bb5a4716ba685deaf5f9b35632d243405f19d3",
+    "artifacts": [
+      {
+        "path": "research/proofs/projected-verifiers.md",
+        "sha256": "83537b11ca6b91f3e34e87cea3ef4f653b5b27fdb1986cd810401ac4d0d48604"
+      },
+      {
+        "path": "research/records/2026-12-30-projected-verifiers.md",
+        "sha256": "15690b4f08263ec63a2b8a100430171f29c27dcbdc2597b22e7426d3e07d2608"
+      },
+      {
+        "path": "verification/phase8-report.json",
+        "sha256": "dbacd4ee0814c973088fd317389b8dc617bc79b2bfec466f3e7b0ba805f9e2c6"
+      },
+      {
+        "path": "verification/phase8-all.json",
+        "sha256": "af3ea6e2b21f8649989aa8591113331b8be494a80690d0bb29bac4fe90e410f4"
+      }
+    ],
+    "evidence": [
+      "E000177",
+      "E000178",
+      "E000179",
+      "E000180",
+      "E000181",
+      "E000182",
+      "E000183",
+      "E000184"
+    ]
+  },
+  "event_id": "E000193",
+  "created_at": "2026-12-30T23:20:56.502190+00:00",
+  "previous": "e428d86af5ccbb255322871f3dc1e322beaae81ee8779a8b176e606368f51d79",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "53e3f16de107ddfe96ec2ecd79442e1c73d05fdb67966127324e14af7720db53"
+}

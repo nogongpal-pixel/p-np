@@ -1,0 +1,22 @@
+{
+  "type": "route-reconcile",
+  "actor": "codex",
+  "payload": {
+    "route": "CERTIFY",
+    "results": [
+      "E000193"
+    ],
+    "base_event": "E000163",
+    "base_revision": "git:c0aa661ab4946ceb1cc80805d82e19305a6b96a9",
+    "current_revision": "git:97bb5a4716ba685deaf5f9b35632d243405f19d3",
+    "decision": "succeeded",
+    "reason": "Cubic volume for sound covers, a two-sided prediction obstruction for a variant, and the one-NOT projection equivalence were replayed on six graphs. The original prediction premise remains open.",
+    "next_question": "What survives when one measures total support, active guesses and negations together?",
+    "conflicts": []
+  },
+  "event_id": "E000194",
+  "created_at": "2026-12-30T23:20:56.502435+00:00",
+  "previous": "53e3f16de107ddfe96ec2ecd79442e1c73d05fdb67966127324e14af7720db53",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "9c7723514664a0be3bf85125fc4946e96e661f5368a042e909e6a6a32ad0e259"
+}
