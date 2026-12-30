@@ -9,6 +9,10 @@ control phase. Simulation carries one state of the original machine.
 
 namespace PNP.Pure.Tape.Lift
 
+-- Use the same generation of helper names in both builds. The derived
+-- equality for State exports a global match auxiliary with a hygiene index.
+set_option genInjectivity false
+
 abbrev Tag := Bool × Bool × Bool
 
 inductive State (Q : Type)
