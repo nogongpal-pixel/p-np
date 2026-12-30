@@ -5,3 +5,5 @@
 *.py text eol=lf
 *.toml text eol=lf
 *.txt text eol=lf
+research/runs/** -text
+research/runs/**/*.txt whitespace=cr-at-eol,blank-at-eol,blank-at-eof,space-before-tab
