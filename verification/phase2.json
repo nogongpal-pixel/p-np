@@ -1,0 +1,33 @@
+{
+  "roots": [
+    "PNP.Pure.Test.increasing",
+    "PNP.Pure.rank_bound",
+    "PNP.Pure.rank_increasing",
+    "PNP.Pure.code_bound",
+    "PNP.Pure.output_parity",
+    "PNP.Pure.cut_test",
+    "PNP.Pure.reach",
+    "PNP.Pure.lower_bound",
+    "PNP.Pure.extract",
+    "PNP.Pure.capacity",
+    "PNP.Pure.short_bands",
+    "PNP.Pure.sparse_simulation",
+    "PNP.Pure.Test.rewire",
+    "PNP.Pure.Real.bind",
+    "PNP.Pure.Real.list",
+    "PNP.Pure.simulate",
+    "PNP.Pure.simulate_on",
+    "PNP.Pure.Real.table",
+    "PNP.Pure.Real.threshold",
+    "PNP.Pure.clear_count",
+    "PNP.Pure.complement",
+    "PNP.Pure.on_layer",
+    "PNP.Pure.extend_easy",
+    "PNP.Pure.narrow",
+    "PNP.Pure.general_bound",
+    "PNP.Pure.Poly.probe",
+    "PNP.Pure.finite_exclusion",
+    "PNP.Pure.hard_lengths",
+    "PNP.Pure.no_polynomial_family"
+  ]
+}
