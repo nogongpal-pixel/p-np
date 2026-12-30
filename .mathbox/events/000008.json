@@ -1,0 +1,20 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "PACK_01",
+    "program": "LOWER_01",
+    "route": "PACK",
+    "base_event": "E000004",
+    "base_revision": "git:197db7f5f3ee8ee0886b78ff69107b3c86eb72d6",
+    "executor": "codex",
+    "work_scope": [
+      "Prove or refute a width obstruction for reused coordinates, including non-coordinate-aligned restrictions."
+    ]
+  },
+  "event_id": "E000008",
+  "created_at": "2026-12-30T18:46:20.614350+00:00",
+  "previous": "1a3de71970d428f31b6415ce21cd50f68af57f0706658e92cfce489b9f49e036",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "6d5d4d87ee3c2b24c34edd3208ff5769cebaf4d82e2f824526ef0045fae0a83d"
+}

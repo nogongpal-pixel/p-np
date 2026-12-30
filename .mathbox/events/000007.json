@@ -1,0 +1,20 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "BANDS_01",
+    "program": "LOWER_01",
+    "route": "BANDS",
+    "base_event": "E000004",
+    "base_revision": "git:197db7f5f3ee8ee0886b78ff69107b3c86eb72d6",
+    "executor": "codex",
+    "work_scope": [
+      "Test thin weight bands at the fixed-deficit threshold and quantify compression limits."
+    ]
+  },
+  "event_id": "E000007",
+  "created_at": "2026-12-30T18:46:20.614263+00:00",
+  "previous": "5938ad878203baf2f8dc4a1bee26013a6533d71f9475cdae6e0235e6c4ba73cc",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "1a3de71970d428f31b6415ce21cd50f68af57f0706658e92cfce489b9f49e036"
+}

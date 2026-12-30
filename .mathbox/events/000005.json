@@ -1,0 +1,16 @@
+{
+  "type": "program",
+  "actor": "codex",
+  "payload": {
+    "id": "LOWER_01",
+    "goal": "P_NE_NP",
+    "objective": "Derive usable lower bounds, identify the obstruction at the unrestricted circuit threshold, and check the exact surviving theorems.",
+    "base_event": "E000004",
+    "base_revision": "git:197db7f5f3ee8ee0886b78ff69107b3c86eb72d6"
+  },
+  "event_id": "E000005",
+  "created_at": "2026-12-30T18:46:20.614008+00:00",
+  "previous": "5d86b5b1775316771a8991a6f0246ad4ee898ecaed5107cda0e7a31e8373100b",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8afc5c20c9bc24dbcb3bafe398f671c40a67a2b1faaa3283746168c18f363390"
+}

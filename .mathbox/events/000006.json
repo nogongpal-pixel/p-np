@@ -1,0 +1,21 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "PIVOT_01",
+    "program": "LOWER_01",
+    "route": "PIVOT",
+    "base_event": "E000004",
+    "base_revision": "git:197db7f5f3ee8ee0886b78ff69107b3c86eb72d6",
+    "executor": "codex",
+    "work_scope": [
+      "Derive a pivotal decomposition and compare it with arbitrary monotone outer functions.",
+      "Check the statement and stress-test the quantifiers."
+    ]
+  },
+  "event_id": "E000006",
+  "created_at": "2026-12-30T18:46:20.614136+00:00",
+  "previous": "8afc5c20c9bc24dbcb3bafe398f671c40a67a2b1faaa3283746168c18f363390",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "5938ad878203baf2f8dc4a1bee26013a6533d71f9475cdae6e0235e6c4ba73cc"
+}
