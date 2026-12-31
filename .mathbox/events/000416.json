@@ -1,0 +1,68 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "REPORT_QUERY",
+    "kind": "proof",
+    "requires": [
+      "E000307",
+      "E000308"
+    ],
+    "summary": "Express a fitting report, derive the opposed answer and propagate required run facts.",
+    "artifacts": [
+      {
+        "path": "PNP/PureTraceAddress.lean",
+        "sha256": "900143d70e27457934fb910e17a82c8cb8b8eb38cb30cd5560be85155ceb6416"
+      },
+      {
+        "path": "PNP/PureTraceTest.lean",
+        "sha256": "daf618628490f33ef628c65218f9810c5a47a26280e1f2707efecf545bf59168"
+      },
+      {
+        "path": "PNP/PureTraceQuestion.lean",
+        "sha256": "f16f37ea85b07956056eae119b9e6606d7e956f8a2065293c828b256fd2390f5"
+      },
+      {
+        "path": "PNP/PureTraceCone.lean",
+        "sha256": "7230dffc720be2dbf3538e80b7de60ac63c1e249a37462e5f3dbd87583007c96"
+      },
+      {
+        "path": "PNP/PureTraceForced.lean",
+        "sha256": "e0fb8c3e0659eb4b98a801e7f0de051f2a4d8a3a0aa30eb4b67fe7379e2ed6bf"
+      },
+      {
+        "path": "PNP/PureTracePair.lean",
+        "sha256": "1e3993dd6e2191f0d6127014cbf5b3ce51350275228332c494395f13ae8aa217"
+      },
+      {
+        "path": "research/proofs/trace-hardness.md",
+        "sha256": "1e43dfc10d66a6f83cf661778fc93ad51f95154559a1e6eef7369c32a5e03e56"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "REPORT_QUERY": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1
+    }
+  },
+  "event_id": "E000416",
+  "created_at": "2026-12-31T03:48:08.735522+00:00",
+  "previous": "652a4dded11ef9169c4c4e27384afe269583ab51af91abb16171511e4f1d5fb0",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "116f36119f4f5c702218baf2bec7cedbc226810199f9f21f894f533ea047c004"
+}

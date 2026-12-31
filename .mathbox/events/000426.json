@@ -1,0 +1,116 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "MISSING_RECORD",
+    "kind": "proof",
+    "requires": [
+      "E000425",
+      "E000419",
+      "E000421"
+    ],
+    "summary": "Certify absence of the selected mark while forcing all actual facts up to the queried time. Pull back the decider for the padded language.",
+    "artifacts": [
+      {
+        "path": "PNP/PureEBit.lean",
+        "sha256": "15149494b4d7c85cc4ae3ba4e7c8c7029f739718ee9d411ba15a0031e40900fa"
+      },
+      {
+        "path": "PNP/PureAbsentData.lean",
+        "sha256": "3bccc9a0ef2e65d0ad51f99d491dc996238b32c03a2257a16328a5653644299f"
+      },
+      {
+        "path": "PNP/PureAbsentInitial.lean",
+        "sha256": "77f6556d40ce37a383c939c5215365e7102699172fffe94b7541a69ac2146ebd"
+      },
+      {
+        "path": "PNP/PureAbsent.lean",
+        "sha256": "9381a92a92380f8e5f49a9d471255c855d4c7b43b894cdb1deb83c486dfe93c8"
+      },
+      {
+        "path": "PNP/PureActualRun.lean",
+        "sha256": "98bd227560643b4f6b4726561e6ffb5c32324bf093be11ac87b71b0411fdb0e5"
+      },
+      {
+        "path": "PNP/PureActualTags.lean",
+        "sha256": "a7a51c2c72bed8df1a8c1f66a49b0c9cbdb84f22045736ce068a9b3d6c14a3e4"
+      },
+      {
+        "path": "PNP/PureActualFill.lean",
+        "sha256": "41d9cd91993364555dbc897e357a91c65a956e97393a3db278ca6b3ee5508c1d"
+      },
+      {
+        "path": "PNP/PureActualEquivalence.lean",
+        "sha256": "26724eb6ed23de6d862ff48bfa298519fe858239597a737b09c17963146aab0a"
+      },
+      {
+        "path": "PNP/PureActual.lean",
+        "sha256": "e4f58e22fa6db61aee312b902eedb3f67785b7031b3f559949664a0ff327c507"
+      },
+      {
+        "path": "PNP/PureAbsentTest.lean",
+        "sha256": "666b2704a21481511a6b8d55e3fd24da70de185bf14df8dd1a6661ff4d0c9720"
+      },
+      {
+        "path": "PNP/PureAbsentRead.lean",
+        "sha256": "d233a3a47690a2b3e1f22c6410f41e249c243b7f575c3b66715f7398b81aae02"
+      },
+      {
+        "path": "research/proofs/trace-hardness.md",
+        "sha256": "1e43dfc10d66a6f83cf661778fc93ad51f95154559a1e6eef7369c32a5e03e56"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_TOTAL": 1,
+      "COMPACT_TRACE": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "CUT": 1,
+      "DIGIT_SHEET": 1,
+      "EXP_PAD": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "GAP_WITNESS": 1,
+      "LIFT_MACHINE": 1,
+      "LOCAL_REPORT": 1,
+      "MACHINE_SIM": 1,
+      "MISSING_RECORD": 1,
+      "ONE_LANGUAGE": 1,
+      "POLY_CONE": 1,
+      "PREPARE": 1,
+      "PROGRAM_BITS": 1,
+      "PROGRAM_LIFT": 1,
+      "REPORT_QUERY": 1,
+      "ROWS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TAGGED": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1,
+      "TRUE_RECORD": 1,
+      "UNIFORM_LIFT": 1,
+      "UNIVERSAL_TARGET": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1,
+      "WINDOW_TAILS": 1
+    }
+  },
+  "event_id": "E000426",
+  "created_at": "2026-12-31T03:48:09.127712+00:00",
+  "previous": "2fb40a38bcf35c792a1fa85d265242377587797f49aec076396ab7f007ddeec4",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3b673f0bf951fca89cf7c2fae474cb6b5c5fd6c9cbda01ac670f3a306199fb85"
+}

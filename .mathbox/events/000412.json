@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "LOCAL_REJECT",
+    "statement": "The fixed family checking brief inductive rejection tables belongs to NP. On each own-header word correct halting excludes acceptance and the existence of a brief table.",
+    "hypotheses": [],
+    "regime": "Table horizon 2n, with 2n+1 modes per state and clipped head. The rejection inference has no running-time limit.",
+    "level": "Anti.fixed_np, fixed_lower, all_suffixes",
+    "dependencies": [
+      "CLOCK_LAYOUT",
+      "TABLEAU_TEST",
+      "REPORT_QUERY"
+    ]
+  },
+  "event_id": "E000412",
+  "created_at": "2026-12-31T03:48:08.654442+00:00",
+  "previous": "003557d0500553318ad01b3e68900d94b7dbe7d8eac246474ebe4cad466916b0",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "560e12a3878267514ba8cdffbacdf351656853e35b65cb5afe7ffb6db4650257"
+}

@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "MASK_COVER",
+    "statement": "The fixed NP family lacks HasCover. The assertion that every P family has such an implementation implies separation. A polynomial-time implementation of the empty language is Coverable but not Local.",
+    "hypotheses": [],
+    "regime": "Existence of some implementing decider in the language property. Strictness only asserted on a single implementation.",
+    "level": "Anti.restricted_cover, conditional_cover, strict_implementation",
+    "dependencies": [
+      "HIDDEN_PROBE",
+      "LOCAL_REJECT",
+      "GAP_WITNESS"
+    ]
+  },
+  "event_id": "E000415",
+  "created_at": "2026-12-31T03:48:08.654504+00:00",
+  "previous": "260da77cefce4a4fedabe97f44737e836bacc05299362ade211405be4b3beb55",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "652a4dded11ef9169c4c4e27384afe269583ab51af91abb16171511e4f1d5fb0"
+}

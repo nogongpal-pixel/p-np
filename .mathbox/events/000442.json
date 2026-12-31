@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000418",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked eligibility of both input selectors, the unused second NOT input, padded gates and final uncharged readout.",
+    "artifact": {
+      "path": "research/records/2026-12-31-trace-hardness.md",
+      "sha256": "90ce3b9dd9156e66a1579ed38089dc7dd241b44779bb44eda2eefaff649fc876"
+    }
+  },
+  "event_id": "E000442",
+  "created_at": "2026-12-31T03:48:30.892154+00:00",
+  "previous": "1ded1f5c82e8fa622261f6f509951a5530fb6ea68c3a3ec0bacbb425bbaed9b9",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8d9bf2da487f88b13b5c52261f985e3a7fa91e78c4aaa1e861e569af8b9ee677"
+}

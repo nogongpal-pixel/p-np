@@ -1,0 +1,92 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "HIDDEN_PROBE",
+    "kind": "proof",
+    "requires": [
+      "E000437",
+      "E000436"
+    ],
+    "summary": "Convert absence of an escape into a closed finite region. Attach real steps at the start. Wrap arbitrary fast deciders and compare actual trajectories.",
+    "artifacts": [
+      {
+        "path": "PNP/PureAntiWrap.lean",
+        "sha256": "3293995b185b528f8573b6a060cf9c65ab2ddf63ff2c380a9aa72fdb158d5129"
+      },
+      {
+        "path": "PNP/PureAntiDamage.lean",
+        "sha256": "3e901e73e97f392c9b725418be189be16a9dd5b75e73afb6e7902cc72770c7df"
+      },
+      {
+        "path": "PNP/PureAntiLaunch.lean",
+        "sha256": "be07a072b24b1103aaf94b435d3e753100ca51877137ccb116a658af2c68a03a"
+      },
+      {
+        "path": "PNP/PureAntiSegment.lean",
+        "sha256": "a245ad4067a8d3dcd4b7b8393390addbb42d4c639790a32b967eb5a695169107"
+      },
+      {
+        "path": "PNP/PureAntiBarrier.lean",
+        "sha256": "898088f7390e57a365968f9be9b27c28a01ac418b1bbec04505dcf6d13879145"
+      },
+      {
+        "path": "PNP/PureAntiControl.lean",
+        "sha256": "c0bd8764f74abc03d88cd37f2ce1b0b25bff9552b1b133694427ac4849693477"
+      },
+      {
+        "path": "PNP/PureAntiAfter.lean",
+        "sha256": "1aa21254ae3aedcacbb66763aecd79384db1dc41a01fba210a41f8b2cd40af7d"
+      },
+      {
+        "path": "PNP/PureAntiShield.lean",
+        "sha256": "0fd2415ab90c94dcc92d9d9a2cc03e54c5d4f7170a168d2552f329372a6b02a6"
+      },
+      {
+        "path": "PNP/PureAntiTwin.lean",
+        "sha256": "a0cbf0d7fcf0da72ea8501217ec81c3bea541d81f4518f7386a73e994a06b2f3"
+      },
+      {
+        "path": "PNP/PureAnti.lean",
+        "sha256": "7fff1b7558a4d0ec7753981c9d03fe3791536bb5843fc08518868d1325618e2a"
+      },
+      {
+        "path": "research/proofs/local-invariants.md",
+        "sha256": "a814ff76ca40bb6e87659ef6c276c2943d2be66c0891cc26e38daec7e3e00353"
+      },
+      {
+        "path": "research/proofs/invariant-implementations.md",
+        "sha256": "a7c344315df5f01a4419902b28525342550fc58cdd03499c1256f36a10176f65"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_LAYOUT": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "HIDDEN_PROBE": 1,
+      "LOCAL_REJECT": 1,
+      "MACHINE_SIM": 1,
+      "PROBE_CLOCK": 1,
+      "REPORT_QUERY": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1
+    }
+  },
+  "event_id": "E000438",
+  "created_at": "2026-12-31T03:48:09.454463+00:00",
+  "previous": "01888c740cdd08e012ac9776d80207603f660f46242c4b29cbe1990a9517f9de",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "0114b9e03cc3f131526fdd8b4a12334d93d6ff05126a1380031f231a311c41ba"
+}

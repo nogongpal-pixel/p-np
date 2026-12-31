@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "SCAN_LOWER",
+    "statement": "On the five-state sweep, every valid positive record needs at least 2n+4+2w+floor(log2(w+1)) gates for w=floor(log2(2n)).",
+    "hypotheses": [],
+    "regime": "Machine input x followed by n zeroes, x of length n with the required cap-five prefix, n≥5.",
+    "level": "Sharp.Scan.lower_at, sweep_cone",
+    "dependencies": [
+      "ORIGIN_PINS",
+      "HEAD_FLAGS"
+    ]
+  },
+  "event_id": "E000410",
+  "created_at": "2026-12-31T03:48:08.654399+00:00",
+  "previous": "9275ed4610a69e11bb1c0e39648a5424bd2b59956c0b8dc744d01cd96bd22053",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "964e537d4cdb29b5c1bb6ae552810d78f37538efc7f4bcdcbcecf4114bc63449"
+}

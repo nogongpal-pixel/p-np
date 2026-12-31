@@ -1,0 +1,99 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "PROGRAM_BITS",
+    "kind": "proof",
+    "requires": [
+      "E000416",
+      "E000304"
+    ],
+    "summary": "Encode preceding-wire indices, recover the program and compare each written prefix.",
+    "artifacts": [
+      {
+        "path": "PNP/PureGateRecord.lean",
+        "sha256": "b7369966ddff5a2b0153674f537b328f04f35ec13b12b2e70321e3e1b7c61061"
+      },
+      {
+        "path": "PNP/PureGateBounds.lean",
+        "sha256": "a08a1375fb560d0c7b2493d11daec7d96209bdcef8439e0eccd153749c81eaa5"
+      },
+      {
+        "path": "PNP/PureGateLocal.lean",
+        "sha256": "19fe6b51cb06e14394b67271fc6a42054fef86a7c270dd4317c9b7e3d4847cac"
+      },
+      {
+        "path": "PNP/PureGatePlan.lean",
+        "sha256": "9a43ef6a30f05f277fcf7405068a7cd3988a81323543bf582fd54257189d76c9"
+      },
+      {
+        "path": "PNP/PureGateTable.lean",
+        "sha256": "cc85277c788ea7af6c8b236c4fe077b279b7327e2c9c0dbaf0bb72401279383e"
+      },
+      {
+        "path": "PNP/PureGateTest.lean",
+        "sha256": "6cca83c31a78b4ac65e6aaa2d2bf3765d6a82ba68b9cbd3c98a199c80d652e38"
+      },
+      {
+        "path": "PNP/PureGateValues.lean",
+        "sha256": "8eacefb441b46197cd7d28aae04a16977c4dffb7d059166a12b0ad1e4aa8fdaa"
+      },
+      {
+        "path": "PNP/PureGateWire.lean",
+        "sha256": "d4ca9194d60595d7a754cdec8a4a068f9cfa4387149290422caa9e538af79ae0"
+      },
+      {
+        "path": "PNP/PureGateWrites.lean",
+        "sha256": "fe4c7e54c11f9db050090e12234e6f94322326b12f7e6c72ed5f9846fef2508f"
+      },
+      {
+        "path": "PNP/PureGateDecode.lean",
+        "sha256": "6e86c434493fd6e93b92200d30b73b34e5bedc9e8966eaab4968fe48df7686b3"
+      },
+      {
+        "path": "PNP/PureGateEncode.lean",
+        "sha256": "14c68b303a7d439e8a5aae77a5c063c710ad3e84c53de80951420791c801c8f1"
+      },
+      {
+        "path": "PNP/PureGate.lean",
+        "sha256": "d79f14659077b3e798454cb9a8968a4811ace7d1f18140b08d1dcf9b08adaae1"
+      },
+      {
+        "path": "research/proofs/trace-query.md",
+        "sha256": "bf16135792d8a042a6d4065ce813ad4a723652d0e76df775ce897290487a09b7"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "MACHINE_SIM": 1,
+      "PROGRAM_BITS": 1,
+      "REPORT_QUERY": 1,
+      "ROWS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TERMINAL": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000418",
+  "created_at": "2026-12-31T03:48:08.823481+00:00",
+  "previous": "b34b16e6526bec3d582630077613066c1eed6a53afcf1bdd5a656c6d33a457d8",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "efe50a9872aaf1df33574ea006e57baecd79f0fb9669fad0f72ed5add3800b30"
+}

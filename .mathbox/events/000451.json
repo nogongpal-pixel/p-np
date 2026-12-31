@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000427",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked all large lengths and individual circuits. The hard E language in the implication falls outside NP under its own premise.",
+    "artifact": {
+      "path": "research/records/2026-12-31-trace-hardness.md",
+      "sha256": "90ce3b9dd9156e66a1579ed38089dc7dd241b44779bb44eda2eefaff649fc876"
+    }
+  },
+  "event_id": "E000451",
+  "created_at": "2026-12-31T03:48:31.133292+00:00",
+  "previous": "7f6a39958c1004ffccf81861c8a0295e0f1d1be6484ddb1d1db5d99c3b260cfc",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "a3be775bf6e5eb045d196c6ea4b787fb96cbe0d8fca235d3a17be2ceea1086fe"
+}

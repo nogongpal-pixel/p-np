@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000437",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked that packing occurs on one run in one state and head position, including n=8 and the necessary bound on R.",
+    "artifact": {
+      "path": "research/records/2026-12-31-trace-hardness.md",
+      "sha256": "90ce3b9dd9156e66a1579ed38089dc7dd241b44779bb44eda2eefaff649fc876"
+    }
+  },
+  "event_id": "E000461",
+  "created_at": "2026-12-31T03:48:31.346319+00:00",
+  "previous": "5c782965bde887a380e5963a84992edaf24bbeb95cb806fc22b0be9709e6da81",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "0bff167007847abce9befeea8afe9a8310e81a35bfad6b23697db6b5f1980cde"
+}

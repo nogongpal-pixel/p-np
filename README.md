@@ -17,6 +17,11 @@ P ≠ NP가 따라옵니다. 단조 회로나 NOT 게이트가 제한된 회로�
 
 ## 확인한 내용
 
+- [계산 기록의 회로 하한과 단일 지수시간](research/records/2026-12-31-trace-hardness.md)에서
+  `PeqNP`라면 단일 지수시간의 한 언어가 모든 큰 길이에서 지수 크기 회로를
+  필요로 한다는 [조건부 정리](research/proofs/trace-hardness.md)를 증명했습니다.
+  한 검증기로 입력을 바꾸지 않고 [모든 NP 언어](research/proofs/witness-length-code.md)를 표현했습니다.
+
 - [증인 길이의 문턱과 시간 하한의 양화 순서](research/records/2026-12-31-certificate-width.md)에서
   하나의 검증기로 각 시간 제한에 맞춘 하한을 증명했습니다. 언어도 고정하면
   [모든 다항식 증인 길이에서의 분류](research/proofs/width-threshold.md)에 분리 문제 자체가 남습니다.

@@ -1,0 +1,90 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "ONE_VERIFIER",
+    "kind": "proof",
+    "requires": [
+      "E000417",
+      "E000352",
+      "E000308"
+    ],
+    "summary": "Recover five natural parameters from the total length. Preserve the entire original witness at the start of the new witness and fill the remaining sheets.",
+    "artifacts": [
+      {
+        "path": "PNP/PureLengthPair.lean",
+        "sha256": "224030f4ad491790fb95cd18df46fabc34a3d08f14c5c2fa2968916b969a4fa4"
+      },
+      {
+        "path": "PNP/PureLengthSize.lean",
+        "sha256": "0a97e2d4e18f1885eeb3c9327f28d1da9b1217f130a5c723c1e9a2b7b7a249f1"
+      },
+      {
+        "path": "PNP/PureLengthData.lean",
+        "sha256": "38f315847eb07b3eeb4612c28df5288b21e49aa8db4f89d29d35a7a0dd500ae2"
+      },
+      {
+        "path": "PNP/PureLengthRead.lean",
+        "sha256": "57c86652f13228ee751ab3604ec3ef06604e0e55fea0c32dcc1fcbd950c1a178"
+      },
+      {
+        "path": "PNP/PureLengthVerifier.lean",
+        "sha256": "cb8f06951e7d61547c89a0ca965da2e3131790eaa9fac2fcd9842ff28a34c642"
+      },
+      {
+        "path": "PNP/PureLengthBlocks.lean",
+        "sha256": "74b625bb6e2983af03f80be0c3a7f0a2de5a3921b3a8fdd83ed5f8a30a0d4c26"
+      },
+      {
+        "path": "PNP/PureLengthTransfer.lean",
+        "sha256": "c7b0f4bcbcf0252deb1890d68409db92faa8efe9ad8a0a2e85babbe6bfdbb60a"
+      },
+      {
+        "path": "PNP/PureLengthClock.lean",
+        "sha256": "7999cc377e2d7c1e1b2b6c9ee90aa4ef8cf869a89da92a731b4dfa440357d770"
+      },
+      {
+        "path": "PNP/PureLengthCode.lean",
+        "sha256": "9ab8bc85d84f863a818cc83ff3b69fa4b6157965f1ac3f25d9cdfe578345e8a9"
+      },
+      {
+        "path": "research/proofs/witness-length-code.md",
+        "sha256": "07adc76026a447355863973584bbb5cc0dbc9574500e29fa614f970b263aa4fc"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_LAYOUT": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "DIGIT_SHEET": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "MACHINE_SIM": 1,
+      "ONE_VERIFIER": 1,
+      "REPORT_QUERY": 1,
+      "ROWS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TERMINAL": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000428",
+  "created_at": "2026-12-31T03:48:09.181069+00:00",
+  "previous": "8647d0c50516bd90347054a4f118d6bfe78baee90b1cb134a96e83b119b8a972",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "70342452c547eafde7fcbcb1f15e92681e1d3ed86ced2aa16b3d2d1aa2e3975c"
+}

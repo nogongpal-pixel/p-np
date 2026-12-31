@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "PROGRAM_BITS",
+    "statement": "The bounded gate design and the circuit representation agree. A valid design determines the output of each row.",
+    "hypotheses": [],
+    "regime": "Six input fields, constants and a final uncharged selection. Fan-in at most two.",
+    "level": "Design.complete, Design.unique_output, record_iff, Valid.read",
+    "dependencies": [
+      "REPORT_QUERY",
+      "FRAME_LOGIC"
+    ]
+  },
+  "event_id": "E000394",
+  "created_at": "2026-12-31T03:48:08.654018+00:00",
+  "previous": "28f6af4d2b3c2dbfe8e7763acfb950dfa85f55c621cc345f9ec3519bd6271acb",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "7770faea83a8a8d2027f6610c73d16adc007bb8b2a286b37ea34313da2fc18f0"
+}

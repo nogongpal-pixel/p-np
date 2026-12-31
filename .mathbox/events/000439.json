@@ -1,0 +1,82 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "MASK_COVER",
+    "kind": "proof",
+    "requires": [
+      "E000438",
+      "E000436",
+      "E000266"
+    ],
+    "summary": "Compile a protected checkpoint into a table. Use a fresh absent symbol to force one-mode closure while alternative paths still succeed.",
+    "artifacts": [
+      {
+        "path": "PNP/PureAntiCover.lean",
+        "sha256": "49a663f70d05a295e83723c787b73b780865c3e0104b80b5c6196b87a15b0693"
+      },
+      {
+        "path": "PNP/PureAntiMask.lean",
+        "sha256": "e1e7e5760fcd9b829a6306d76be766ab685648d90aea9667ba574330889378f8"
+      },
+      {
+        "path": "PNP/PureAntiMaskPath.lean",
+        "sha256": "5092996dc8f186c6c697fd48e1a4bea3a7d289f69332a435a2f519248da7a4cc"
+      },
+      {
+        "path": "PNP/PureAntiStrict.lean",
+        "sha256": "e6d05b287b311b1573708cc9f840c6950dfd5083d30cd6c73aa128f56c8629f0"
+      },
+      {
+        "path": "research/proofs/invariant-implementations.md",
+        "sha256": "a7c344315df5f01a4419902b28525342550fc58cdd03499c1256f36a10176f65"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_LAYOUT": 1,
+      "CLOCK_TOTAL": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "CUT": 1,
+      "GAP_WITNESS": 1,
+      "HIDDEN_PROBE": 1,
+      "LIFT_MACHINE": 1,
+      "LOCAL_REJECT": 1,
+      "MACHINE_SIM": 1,
+      "MASK_COVER": 1,
+      "ONE_LANGUAGE": 1,
+      "PREPARE": 1,
+      "PROBE_CLOCK": 1,
+      "PROGRAM_LIFT": 1,
+      "REPORT_QUERY": 1,
+      "ROWS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TAGGED": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1,
+      "UNIFORM_LIFT": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1,
+      "WINDOW_TAILS": 1
+    }
+  },
+  "event_id": "E000439",
+  "created_at": "2026-12-31T03:48:09.475940+00:00",
+  "previous": "0114b9e03cc3f131526fdd8b4a12334d93d6ff05126a1380031f231a311c41ba",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ae8b33d771e0bc870166a8c584f9492519991352944c0dad6c44ce6b31d448c6"
+}

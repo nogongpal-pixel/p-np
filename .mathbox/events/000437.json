@@ -1,0 +1,86 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "PROBE_CLOCK",
+    "kind": "proof",
+    "requires": [
+      "E000436"
+    ],
+    "summary": "Force distinct modes at 3(n-2) checkpoints through a mixed pair of adjacent markers that would lead to acceptance.",
+    "artifacts": [
+      {
+        "path": "PNP/PureAntiProbe.lean",
+        "sha256": "7f41f88b205ee583d04273776b82c3ac8c8f82dc7d8ef36e1c8a613e086d512e"
+      },
+      {
+        "path": "PNP/PureAntiRegion.lean",
+        "sha256": "62dc273c69c85164dc4ee2e9d5a1f386c6a53e0e753dc69d05f172c3b5743280"
+      },
+      {
+        "path": "PNP/PureAntiEdition.lean",
+        "sha256": "428662443f5d3a3083bc70f8c01b6300f77695aed260265bf7ffb5c43d5fa8a8"
+      },
+      {
+        "path": "PNP/PureAntiMotion.lean",
+        "sha256": "648ff6cf825c313f26d76e772351218991fbddb07d1c91fe044f9204e252cfbb"
+      },
+      {
+        "path": "PNP/PureAntiRounds.lean",
+        "sha256": "9e96cd81b05ed9423cfb958ae9e66d7b7464ee3adf6a97ab92dd794ccfe83374"
+      },
+      {
+        "path": "PNP/PureAntiTracker.lean",
+        "sha256": "665d0f791b93d84452e1c1c8b370eade041547b2d6d7bd91ad98814b5206745c"
+      },
+      {
+        "path": "PNP/PureAntiClock.lean",
+        "sha256": "80e17e688653183f0cb7a4432650bbc495da064367777c2e75f45c40255b488d"
+      },
+      {
+        "path": "PNP/PureAntiMemory.lean",
+        "sha256": "e91e1f3e4bad3d494759bdd2e321d02d6e409599c77bb7989a7bdcbac3eecc35"
+      },
+      {
+        "path": "PNP/PureAntiSeparation.lean",
+        "sha256": "2356b9ccd079250069ecaed261f224eb0bdeacafdd26a20b6c64ec0ee1475028"
+      },
+      {
+        "path": "research/proofs/local-invariants.md",
+        "sha256": "a814ff76ca40bb6e87659ef6c276c2943d2be66c0891cc26e38daec7e3e00353"
+      },
+      {
+        "path": "research/proofs/invariant-implementations.md",
+        "sha256": "a7c344315df5f01a4419902b28525342550fc58cdd03499c1256f36a10176f65"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_LAYOUT": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "LOCAL_REJECT": 1,
+      "MACHINE_SIM": 1,
+      "PROBE_CLOCK": 1,
+      "REPORT_QUERY": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1
+    }
+  },
+  "event_id": "E000437",
+  "created_at": "2026-12-31T03:48:09.427943+00:00",
+  "previous": "b922ba0401b1b7f69b3eef7071b11c03b917a182ad055af51763b77958636dfe",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "01888c740cdd08e012ac9776d80207603f660f46242c4b29cbe1990a9517f9de"
+}

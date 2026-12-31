@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "DIGIT_SHEET",
+    "statement": "A polynomial sheet of digit rows, including carries, can be checked by fixed bounded formulas.",
+    "hypotheses": [],
+    "regime": "Binary numbers for the finite positions of a word. Least significant digit first.",
+    "level": "Binary.good_holds, next_iff, exists_upTo",
+    "dependencies": [
+      "REPORT_QUERY",
+      "FRAME_LOGIC"
+    ]
+  },
+  "event_id": "E000393",
+  "created_at": "2026-12-31T03:48:08.653984+00:00",
+  "previous": "9792b2c3cfe0c1664651a0acc62bf362225bf43b0336d0f1f937e6c08ef81d0d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "28f6af4d2b3c2dbfe8e7763acfb950dfa85f55c621cc345f9ec3519bd6271acb"
+}

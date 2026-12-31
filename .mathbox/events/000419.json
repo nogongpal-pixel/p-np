@@ -1,0 +1,128 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "LOCAL_REPORT",
+    "kind": "proof",
+    "requires": [
+      "E000417",
+      "E000418",
+      "E000416",
+      "E000309"
+    ],
+    "summary": "Bind a circuit and an address sheet, then challenge the local clauses through checked evaluations.",
+    "artifacts": [
+      {
+        "path": "PNP/PureTraceObligation.lean",
+        "sha256": "05c6986226ceb180f4fbf404e12b4e69ad33957dd4378f418d46645be82096ac"
+      },
+      {
+        "path": "PNP/PureTraceTrialData.lean",
+        "sha256": "5f2d5a4528552e33391cb6e300199c5dd8349b38e827f06f76b874eee150dd42"
+      },
+      {
+        "path": "PNP/PureTraceTrialPins.lean",
+        "sha256": "763a2e9f5d3599fb72ff8af0e7c260a164288d07c333c2d164c9cb7ae2be90d7"
+      },
+      {
+        "path": "PNP/PureTraceTrialProof.lean",
+        "sha256": "7b706db766e0b5feb8d7665a7f8c524aa028d271f8318b755ec3e899df33de7f"
+      },
+      {
+        "path": "PNP/PureTraceTrialForm.lean",
+        "sha256": "0f0a824f7585b2b1207b7a6dc0bee84901eab5f4dddda4a861f85dd77ae0d46c"
+      },
+      {
+        "path": "PNP/PureTraceTrialReads.lean",
+        "sha256": "7786efe0ab9630c8c9414a73f6d679c5d8cf7a24fc2636dbeb965106bfe0b9f1"
+      },
+      {
+        "path": "PNP/PureTraceTrialRule.lean",
+        "sha256": "5ba820c653baaee41056c3549e5d7451fdf723aeabefd5163206f51b98be546c"
+      },
+      {
+        "path": "PNP/PureTraceTrial.lean",
+        "sha256": "73c7cccd7b671005a330f6393d55771546021aeb82e53c4bc485c00ff8a5f4dd"
+      },
+      {
+        "path": "PNP/PureTraceReplies.lean",
+        "sha256": "8d16854144de690a681fb1ed9527d569d397c4cb981853e5750f9d458c42f01f"
+      },
+      {
+        "path": "PNP/PureTestLayout.lean",
+        "sha256": "c1334b00894a936dd1ebea273ed84c68123054cb8b5950135511b14f85c2d979"
+      },
+      {
+        "path": "PNP/PureTestForm.lean",
+        "sha256": "df64fbc59676a657b529f0b4a566ab365327b14c1309b5e3aeda6896fdc4a050"
+      },
+      {
+        "path": "PNP/PureTestBoundary.lean",
+        "sha256": "9f14abbf49d07ebf16373139f0adb9e442a494fa277583cff8d884155fc26b25"
+      },
+      {
+        "path": "PNP/PureTestOuter.lean",
+        "sha256": "e5727e256bbd8735a6755f36234921a7d438029fade18ecfb97bf2ef9f8cbac2"
+      },
+      {
+        "path": "PNP/PureTest.lean",
+        "sha256": "cd5ad42001f476d5ede6c79e5b37d305faf1a454b36ea8de63a88e1c3ec1ae05"
+      },
+      {
+        "path": "research/proofs/trace-hardness.md",
+        "sha256": "1e43dfc10d66a6f83cf661778fc93ad51f95154559a1e6eef7369c32a5e03e56"
+      },
+      {
+        "path": "research/proofs/trace-query.md",
+        "sha256": "bf16135792d8a042a6d4065ce813ad4a723652d0e76df775ce897290487a09b7"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_TOTAL": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "CUT": 1,
+      "DIGIT_SHEET": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "GAP_WITNESS": 1,
+      "LIFT_MACHINE": 1,
+      "LOCAL_REPORT": 1,
+      "MACHINE_SIM": 1,
+      "ONE_LANGUAGE": 1,
+      "PREPARE": 1,
+      "PROGRAM_BITS": 1,
+      "PROGRAM_LIFT": 1,
+      "REPORT_QUERY": 1,
+      "ROWS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TAGGED": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1,
+      "UNIFORM_LIFT": 1,
+      "UNIVERSAL_TARGET": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1,
+      "WINDOW_TAILS": 1
+    }
+  },
+  "event_id": "E000419",
+  "created_at": "2026-12-31T03:48:08.991396+00:00",
+  "previous": "efe50a9872aaf1df33574ea006e57baecd79f0fb9669fad0f72ed5add3800b30",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "4a73cb70d86fb8dab648884fc9cad9e6221bd0915fdc386ea9a06a41a00cab2a"
+}

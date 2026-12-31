@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "WIDTH_ORDER",
+    "statement": "For each time budget a width with a P projection meets the suffix collision test. For a fixed P projection the collision conclusion fails at all sufficiently large budgets.",
+    "hypotheses": [],
+    "regime": "The width can be selected after the budget in the first statement. Separation requires one fixed width outside P.",
+    "level": "LengthCode.varying_width, fixed_width, fixed_gap",
+    "dependencies": [
+      "ONE_VERIFIER",
+      "CONSTANT_POOL",
+      "SAME_ERRORS"
+    ]
+  },
+  "event_id": "E000405",
+  "created_at": "2026-12-31T03:48:08.654284+00:00",
+  "previous": "15d82307c355fe97e42ba40ade1c01586c794c46929a80585a521c03cab1662e",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "a4f024f011c90518362148112463a85d863e075529b130c2836401ee20bf1fb7"
+}

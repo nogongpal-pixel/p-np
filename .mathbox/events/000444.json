@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000420",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked correct halt and the order in which the budget, machine and header are fixed. The result is per budget.",
+    "artifact": {
+      "path": "research/records/2026-12-31-trace-hardness.md",
+      "sha256": "90ce3b9dd9156e66a1579ed38089dc7dd241b44779bb44eda2eefaff649fc876"
+    }
+  },
+  "event_id": "E000444",
+  "created_at": "2026-12-31T03:48:31.049338+00:00",
+  "previous": "a6c85b62abea4b7006497c8f8236cc4a59f2054a91780f975672bb95885dca5e",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3d542b272e4cde6c3c398ebccf3c57678671d586f1ed4492aaad255f32345442"
+}

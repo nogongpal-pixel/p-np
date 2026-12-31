@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "EXP_PAD",
+    "statement": "The triple encoding can be realized with 2^(u/d rounded down) padding triples and quadratic preparation overhead. Pullback of a P language is in E for fixed positive d.",
+    "hypotheses": [],
+    "regime": "Finite deterministic machines on all input lengths, including lengths below d.",
+    "level": "ExPad.quadratic_decides, uniform, in_e_of_scaled_padding",
+    "dependencies": [
+      "PROGRAM_LIFT"
+    ]
+  },
+  "event_id": "E000397",
+  "created_at": "2026-12-31T03:48:08.654098+00:00",
+  "previous": "7170cba94325efb8dfdb81ac016dcd22fed536455349906a946ffea1a2498530",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "08636145bf857425c26e833d7b0639dae82d240c023d93c2205c1ac2e577ed35"
+}

@@ -1,0 +1,70 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "TRUE_RECORD",
+    "kind": "proof",
+    "requires": [
+      "E000423",
+      "E000421"
+    ],
+    "summary": "Fill a fixed header with zeros, then project a circuit to all legal record addresses. Track the quotient and remainder.",
+    "artifacts": [
+      {
+        "path": "PNP/PureTruthRaw.lean",
+        "sha256": "8650f8d5c55fa94046d7b4888987536373fb45eb983411069fd63487c650bec9"
+      },
+      {
+        "path": "PNP/PureTruthTransfer.lean",
+        "sha256": "45d0ca1ea26ee3eb69d2ec452a7fc9e4f24b061ad5ff5b4f42082bf1ea092090"
+      },
+      {
+        "path": "PNP/PureTruth.lean",
+        "sha256": "80e0dc481bd2120386a23f2f57126c73c7d5a460c4e9b5d542287b91a40fd089"
+      },
+      {
+        "path": "research/proofs/trace-hardness.md",
+        "sha256": "1e43dfc10d66a6f83cf661778fc93ad51f95154559a1e6eef7369c32a5e03e56"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "COMPACT_TRACE": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "CUT": 1,
+      "DIGIT_SHEET": 1,
+      "EXP_PAD": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "MACHINE_SIM": 1,
+      "POLY_CONE": 1,
+      "PROGRAM_LIFT": 1,
+      "REPORT_QUERY": 1,
+      "ROWS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TRUE_RECORD": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000425",
+  "created_at": "2026-12-31T03:48:09.084587+00:00",
+  "previous": "e2b5dad2b066b6d7336b2740fd91aba810444ec95e8fae2ea94d07fbde48e9ac",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "2fb40a38bcf35c792a1fa85d265242377587797f49aec076396ab7f007ddeec4"
+}

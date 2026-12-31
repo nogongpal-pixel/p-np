@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000419",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked that the existential design is fixed before the universal challenge. Absence of a bad challenge handles the whole domain.",
+    "artifact": {
+      "path": "research/records/2026-12-31-trace-hardness.md",
+      "sha256": "90ce3b9dd9156e66a1579ed38089dc7dd241b44779bb44eda2eefaff649fc876"
+    }
+  },
+  "event_id": "E000443",
+  "created_at": "2026-12-31T03:48:31.038235+00:00",
+  "previous": "8d9bf2da487f88b13b5c52261f985e3a7fa91e78c4aaa1e861e569af8b9ee677",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "a6c85b62abea4b7006497c8f8236cc4a59f2054a91780f975672bb95885dca5e"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "LOCAL_REPORT",
+    "statement": "The fixed record question has a polynomial existential block followed by a universal block over a P predicate. Equality puts it in P.",
+    "hypotheses": [],
+    "regime": "All words, including malformed inputs. No exponential run is consulted by the predicate.",
+    "level": "TraceBound.Test.question_iff, second, quick",
+    "dependencies": [
+      "DIGIT_SHEET",
+      "PROGRAM_BITS",
+      "REPORT_QUERY",
+      "UNIVERSAL_TARGET"
+    ]
+  },
+  "event_id": "E000395",
+  "created_at": "2026-12-31T03:48:08.654046+00:00",
+  "previous": "7770faea83a8a8d2027f6610c73d16adc007bb8b2a286b37ea34313da2fc18f0",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "32f1baa2bc19bbc60309b62061baea71f6ab7cfce86ee2e4fdcb3f573fbdb500"
+}

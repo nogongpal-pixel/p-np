@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "SCAN_UPPER",
+    "statement": "A single circuit of size at most 2n+517(w+3)+2 suffices on the whole sweep cone at that length. The resulting logarithmic surplus cannot supply the stronger rate hypotheses.",
+    "hypotheses": [],
+    "regime": "A common valid record on the specified words at each eligible length. Exact runs need not coincide.",
+    "level": "Sharp.Scan.sandwich, Sharp.strict_gap",
+    "dependencies": [
+      "SCAN_LOWER",
+      "RESIDUAL_RATE",
+      "SATURATE_MANY"
+    ]
+  },
+  "event_id": "E000411",
+  "created_at": "2026-12-31T03:48:08.654421+00:00",
+  "previous": "964e537d4cdb29b5c1bb6ae552810d78f37538efc7f4bcdcbcecf4114bc63449",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "003557d0500553318ad01b3e68900d94b7dbe7d8eac246474ebe4cad466916b0"
+}

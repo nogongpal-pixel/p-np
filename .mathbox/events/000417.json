@@ -1,0 +1,79 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "DIGIT_SHEET",
+    "kind": "proof",
+    "requires": [
+      "E000416",
+      "E000304"
+    ],
+    "summary": "Check the first row and successor equations. Track the top bit explicitly.",
+    "artifacts": [
+      {
+        "path": "PNP/PureBinaryData.lean",
+        "sha256": "d836759f97e5f455a3026259ee4c5cd46b905e2aaff30bfdd98d2bb28323cbe4"
+      },
+      {
+        "path": "PNP/PureBinaryDigits.lean",
+        "sha256": "f8a44286a7ce41ab355cb30bc15a015ebbb07a0bf6d8a6d18a1245fad632f596"
+      },
+      {
+        "path": "PNP/PureBinarySheet.lean",
+        "sha256": "c03ee203792431d2c664fab83b487a45c811d589ae4201f2110a03edb1b1a043"
+      },
+      {
+        "path": "PNP/PureBinaryTop.lean",
+        "sha256": "b036a3a54f4bf7291aad9f762f537ed9d3c9dab253f3b7b69f81b8675f7fac50"
+      },
+      {
+        "path": "PNP/PureBinaryCarry.lean",
+        "sha256": "d6b01c090b27b694e998b0297790b73b9c3412ef56b4a11d1a9ff6d417c44188"
+      },
+      {
+        "path": "PNP/PureBinaryChecks.lean",
+        "sha256": "eed57258af8f08e310913f810254eebc46ed226807ce4d700e5a05f907ad0c15"
+      },
+      {
+        "path": "PNP/PureBinary.lean",
+        "sha256": "0d9e6047792e09e960d6dbeb28266e3f3cfed46a0e4565479ee6f59eb3309149"
+      },
+      {
+        "path": "research/proofs/trace-query.md",
+        "sha256": "bf16135792d8a042a6d4065ce813ad4a723652d0e76df775ce897290487a09b7"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "DIGIT_SHEET": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "MACHINE_SIM": 1,
+      "REPORT_QUERY": 1,
+      "ROWS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TERMINAL": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000417",
+  "created_at": "2026-12-31T03:48:08.805103+00:00",
+  "previous": "116f36119f4f5c702218baf2bec7cedbc226810199f9f21f894f533ea047c004",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "b34b16e6526bec3d582630077613066c1eed6a53afcf1bdd5a656c6d33a457d8"
+}

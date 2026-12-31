@@ -1,0 +1,104 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "SCAN_UPPER",
+    "kind": "proof",
+    "requires": [
+      "E000434",
+      "E000433",
+      "E000431"
+    ],
+    "summary": "Join compatible facts, use a small address reader, then expand with the two flags. Compare the bound to the proposed asymptotic thresholds.",
+    "artifacts": [
+      {
+        "path": "PNP/PureSharpJoined.lean",
+        "sha256": "c62306b359c94fdf648073d4162c11fff2a3467f8a7b263f32daa5b845173dc2"
+      },
+      {
+        "path": "PNP/PureSharpCompare.lean",
+        "sha256": "d71c102ee0846d269d5d415cb6748c43a9c760095b136e1e9e28a1d090e4503a"
+      },
+      {
+        "path": "PNP/PureSharpSized.lean",
+        "sha256": "7d417e43abb91997470f92cef08130e64a28a62b54d9d39cb3a1e58521b8991a"
+      },
+      {
+        "path": "PNP/PureSharpView.lean",
+        "sha256": "f90d3fc80db70ea68019b69a1910dc6ae8c189b8c36d29983b42c70ff6bb6b08"
+      },
+      {
+        "path": "PNP/PureSharpShared.lean",
+        "sha256": "08beec131fd3690e209a8364a014ea85638d2b09569ff2bcc030fe2f02e82d71"
+      },
+      {
+        "path": "PNP/PureSharpExpand.lean",
+        "sha256": "206bf05e1c3cc7cf904a691a2e783620c97211d5f00d5a23705d8f77598aa07d"
+      },
+      {
+        "path": "PNP/PureSharpLimit.lean",
+        "sha256": "ae2c3d461efa953ea78bad4419ced19177235510562754b0be916d3caf22fb05"
+      },
+      {
+        "path": "PNP/PureSharpBarrier.lean",
+        "sha256": "1425ea369c8a21d7be512fec6b8d33807d624be3328ad88d55579272e2682bd8"
+      },
+      {
+        "path": "PNP/PureSharp.lean",
+        "sha256": "e0bb70ee99478df3343d28e131da0d8947c1e893533d9e1525cc90a5e73e3a62"
+      },
+      {
+        "path": "research/proofs/record-costs.md",
+        "sha256": "84e851d2b7e0c095589f752054a1ceb6d7d50d6691ce729a5096942a4d433b18"
+      },
+      {
+        "path": "research/proofs/scan-precision.md",
+        "sha256": "238ec52e9a3aba4bc5eda2343fc824c374bc150a3a6269a550e2d7871fe280a0"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "COMPACT_TRACE": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "CUT": 1,
+      "DIGIT_SHEET": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "HEAD_FLAGS": 1,
+      "MACHINE_SIM": 1,
+      "ORIGIN_PINS": 1,
+      "POLY_CONE": 1,
+      "PROGRAM_LIFT": 1,
+      "REPORT_QUERY": 1,
+      "RESIDUAL_RATE": 1,
+      "ROWS": 1,
+      "SATURATE_MANY": 1,
+      "SCAN_LOWER": 1,
+      "SCAN_UPPER": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TWO_FOLD": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000435",
+  "created_at": "2026-12-31T03:48:09.391972+00:00",
+  "previous": "ebcb1845fbf60954a670c3391077c102b64f0e72a8b447bf8514c42a325457c1",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "b92be4513847767012d4020f0a3fbadb738124d58138636fd3091ec75b629826"
+}

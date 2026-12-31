@@ -1,0 +1,89 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "EXP_PAD",
+    "kind": "proof",
+    "requires": [
+      "E000135"
+    ],
+    "summary": "Produce the markers and count visits. Bound the polynomial clock on the expanded word.",
+    "artifacts": [
+      {
+        "path": "PNP/PureExPadCost.lean",
+        "sha256": "457df286cbd299c01fdbe1087cff3d80a9750ceaf66dc44e39e539cd039d79f8"
+      },
+      {
+        "path": "PNP/PureExPadDivision.lean",
+        "sha256": "d634d2ed4790589b5a6725b3bcb1904cfaaa435725b67a74b9a8380d27a1bb7f"
+      },
+      {
+        "path": "PNP/PureExPadMachine.lean",
+        "sha256": "bd7a92aeb74eafca89499458efd74c448da2ab245f8aa1638fa135dda55d4ede"
+      },
+      {
+        "path": "PNP/PureExPadStart.lean",
+        "sha256": "959f07f62bac4884745a7efd1b3f0ede9f949f375ad6d4426001096cfe6c7c87"
+      },
+      {
+        "path": "PNP/PureExPadVisit.lean",
+        "sha256": "909351c2fd3e3a4986905ca5eab759023c6708313ab48335e58b9acb771f65d4"
+      },
+      {
+        "path": "PNP/PureETimeBounds.lean",
+        "sha256": "608e6eb6f427bc5575f6ab7dd9303c4cd6053b57daae2172e63394dbd183cb45"
+      },
+      {
+        "path": "PNP/PureExPadReset.lean",
+        "sha256": "5e09396ec3b25ceaa23c3197d1d6940a1b0f438f82c143625e13a45f39defba1"
+      },
+      {
+        "path": "PNP/PureETimeBase.lean",
+        "sha256": "251e39cefd093fd3cb59d9449ddf7d33ccefe8f1782207ee0bed5c4d1ae094fe"
+      },
+      {
+        "path": "PNP/PureExPadDouble.lean",
+        "sha256": "62e8b019d571eff3c1882d7d0c9b2278547e48d66f4f7309396d48e18e0f7db7"
+      },
+      {
+        "path": "PNP/PureExPadProcess.lean",
+        "sha256": "879df1a2b6cb1b51ffbf7a4d31011b572c8cac0e1f561cd840bfc0cdd6dd4ffa"
+      },
+      {
+        "path": "PNP/PureExPad.lean",
+        "sha256": "8dd2b7caf683da77bf70d9b287be5369234cd82fd31109c538f6c19bf37212b6"
+      },
+      {
+        "path": "PNP/PureETime.lean",
+        "sha256": "38972534696cc9d08127f7bdbad5fbf14bc250c22ec931f235dfa0b643dc8695"
+      },
+      {
+        "path": "research/proofs/trace-hardness.md",
+        "sha256": "1e43dfc10d66a6f83cf661778fc93ad51f95154559a1e6eef7369c32a5e03e56"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "CUT": 1,
+      "EXP_PAD": 1,
+      "PROGRAM_LIFT": 1,
+      "TEST_MODEL": 1
+    }
+  },
+  "event_id": "E000421",
+  "created_at": "2026-12-31T03:48:09.019217+00:00",
+  "previous": "8b28cd60735e9fafef09f6ac21dcece1505958a9edb36593ba1861bee9d133b8",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "d1dbf1c0a3ef0cc434d985a843335623d37c0cfb2fa4180e740fa784e06844a5"
+}

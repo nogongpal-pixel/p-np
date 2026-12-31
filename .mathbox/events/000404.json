@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "ONE_VERIFIER",
+    "statement": "There is a single P verifier such that the projections obtained by varying just the polynomial witness width are exactly the NP languages.",
+    "hypotheses": [],
+    "regime": "Unchanged prefix, no separator. Both coefficients and degrees of the chosen polynomial may vary.",
+    "level": "LengthCode.all_np, equality_iff, outside_iff",
+    "dependencies": [
+      "DIGIT_SHEET",
+      "CLOCK_LAYOUT",
+      "TABLEAU_TEST"
+    ]
+  },
+  "event_id": "E000404",
+  "created_at": "2026-12-31T03:48:08.654260+00:00",
+  "previous": "8d90154dadd5b400a49e888aba770dd2c350e8af998f9ecfd658c7adf21ffbbc",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "15d82307c355fe97e42ba40ade1c01586c794c46929a80585a521c03cab1662e"
+}

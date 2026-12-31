@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "COMPACT_TRACE",
+    "statement": "A polynomially timed cone hard for n+12(n+1) gates yields one exact address language with an exponential lower bound.",
+    "hypotheses": [],
+    "regime": "All sufficiently large address lengths. This implication alone does not give a time bound for the address reader.",
+    "level": "TraceBound.hard_if_linear, excludes_quick",
+    "dependencies": [
+      "POLY_CONE",
+      "DIGIT_SHEET"
+    ]
+  },
+  "event_id": "E000399",
+  "created_at": "2026-12-31T03:48:08.654144+00:00",
+  "previous": "02fb8a1b2ec3085ad8dc4bb32db3d6ede93d84a8b42d622adbcc5444711e9475",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "c1bad7cae7cad069ed4ec844dab00ed20f858fe6cc4fbd9fed5887fa7b89113a"
+}

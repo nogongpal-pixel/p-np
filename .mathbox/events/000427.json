@@ -1,0 +1,83 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "ASSERTION_A",
+    "kind": "proof",
+    "requires": [
+      "E000422",
+      "E000425",
+      "E000426",
+      "E000080"
+    ],
+    "summary": "Apply the second-level test under equality. Fix d and one header before constructing the address language, then trim finitely many lengths.",
+    "artifacts": [
+      {
+        "path": "PNP/PureAssertion.lean",
+        "sha256": "427955c15d5f02be3bea2f4530b7d99a1355a749147d9bea3bca802da6a138c3"
+      },
+      {
+        "path": "research/proofs/trace-hardness.md",
+        "sha256": "1e43dfc10d66a6f83cf661778fc93ad51f95154559a1e6eef7369c32a5e03e56"
+      },
+      {
+        "path": "research/proofs/trace-sources.md",
+        "sha256": "0c1434d2e21f57d94cf6e05e9bb3c4924f43332767568f42745ffd67f6e3cd51"
+      },
+      {
+        "path": "verification/phase13.json",
+        "sha256": "33360623992a4ece1eba2d1a17d83043c0241e22eda4587104344068a9546aa9"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "snapshot": {
+      "ASSERTION_A": 1,
+      "CLOCK_TOTAL": 1,
+      "COMPACT_TRACE": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "CUT": 1,
+      "DIGIT_SHEET": 1,
+      "EXP_CONE": 1,
+      "EXP_PAD": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "GAP_WITNESS": 1,
+      "LIFT_MACHINE": 1,
+      "LOCAL_REPORT": 1,
+      "MACHINE_SIM": 1,
+      "MISSING_RECORD": 1,
+      "ONE_LANGUAGE": 1,
+      "POLY_CONE": 1,
+      "PREPARE": 1,
+      "PROGRAM_BITS": 1,
+      "PROGRAM_LIFT": 1,
+      "REPORT_QUERY": 1,
+      "ROWS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TAGGED": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1,
+      "TRUE_RECORD": 1,
+      "UNIFORM_LIFT": 1,
+      "UNIVERSAL_TARGET": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1,
+      "WINDOW_TAILS": 1
+    }
+  },
+  "event_id": "E000427",
+  "created_at": "2026-12-31T03:48:09.156030+00:00",
+  "previous": "3b673f0bf951fca89cf7c2fae474cb6b5c5fd6c9cbda01ac670f3a306199fb85",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8647d0c50516bd90347054a4f118d6bfe78baee90b1cb134a96e83b119b8a972"
+}

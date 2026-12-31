@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000433",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked the sign of the additive cost in the contradiction and that length rounding preserves the claimed rate.",
+    "artifact": {
+      "path": "research/records/2026-12-31-trace-hardness.md",
+      "sha256": "90ce3b9dd9156e66a1579ed38089dc7dd241b44779bb44eda2eefaff649fc876"
+    }
+  },
+  "event_id": "E000457",
+  "created_at": "2026-12-31T03:48:31.280325+00:00",
+  "previous": "090d51d2802db2c5a474be4b0122a7162667968464bf59249d6fd3989a33f3d7",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "30035daa5aed5390971298195af5058a4b25b1488c5c2e2204244503e0dcd048"
+}
