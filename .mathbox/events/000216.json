@@ -1,0 +1,66 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "WINDOW_CRITERION",
+    "kind": "proof",
+    "requires": [
+      "E000214",
+      "E000212"
+    ],
+    "summary": "Pool the bounds under double negation for the finite set of candidate codes. Invalid codes can only contribute on earlier windows.",
+    "artifacts": [
+      {
+        "path": "PNP/PureLookup.lean",
+        "sha256": "055529bb433a4e00da3af7d14465e31d4b724916fc4b44782bcf2fa5c70b4ca3"
+      },
+      {
+        "path": "PNP/PureWindow.lean",
+        "sha256": "66b9bdd3247f8812d8c86e63bc7604d5cd673939eb8105585ef04fdf81f257bd"
+      },
+      {
+        "path": "PNP/PureWindowCode.lean",
+        "sha256": "adfb8b4baa2054ebe7ec3c91f9ae7867352604fb2d18cd360f8d0169eb204e2a"
+      },
+      {
+        "path": "PNP/PureWindowFixed.lean",
+        "sha256": "5a33074b6e9b5c52b43f6cf44aeee4e20cd3c5de263f375b4909c9ec92aa8510"
+      },
+      {
+        "path": "PNP/PureWindowPool.lean",
+        "sha256": "87182dd0846dc416fdd3be93ab01c6f09c1c3aa0aed8dd5aab774a5c3222121a"
+      },
+      {
+        "path": "PNP/PureWindowGap.lean",
+        "sha256": "358cbbf16fe8dabe93ca9deb9894ea14a382e40d20c294395b19e7bf1a3e6eea"
+      },
+      {
+        "path": "research/proofs/finite-windows.md",
+        "sha256": "f10475411c40b0e9ec63278bde2ee4f3b27de273dd9818d29a42fefdb190652c"
+      },
+      {
+        "path": "verification/phase9.json",
+        "sha256": "057b729c58db3928420659b9b2a70021568353b6a17a8491c819167770c1d18c"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "snapshot": {
+      "MACHINE_SIM": 1,
+      "ROWS": 1,
+      "TERMINAL": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000216",
+  "created_at": "2026-12-31T00:06:11.712656+00:00",
+  "previous": "8cb850f1dc0359c2a4f7e1986da6bb68869f877ab4599eb3ec402a8e466e84be",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e2816f95d2334678db7cd100fd65dae650cfdd1128ec9e8906bb9030b1a026fc"
+}

@@ -4,6 +4,18 @@
 정리의 가정은 그대로 남습니다. 정리가 언급하는 모든 대상이 존재한다는 주장이나
 P 대 NP 문제의 해결 여부를 검사하는 절차는 아닙니다.
 
+## 9차 검증
+
+[공개 정리 1,555개](phase9.json) · [두 빌드](phase9-report.json) · [확장 검사](phase9-all.json) ·
+[검증한 Lean 소스](https://github.com/nogongpal-pixel/p-np/tree/53add5d8bdec5057861cdfddcaa87e56da3dc93c)
+
+[유한 구간과 자원](../research/records/2026-12-31-finite-windows.md)을 추가했다.
+일반 빌드와 `Init` 격리 빌드에서 각각 3,861개 선언을 확인했다.
+두 빌드의 `--fresh` 검사를 통과했고 Lean4Lean으로 일반 145개, 격리 143개 모듈을 확인했다.
+격리 프로젝트의 선언 3,493개에 공리 의존성이 없었다. 실행용 보조 정의 69개를 제외한
+안전한 선언 3,424개를 기초 라이브러리와 함께 검사한 확장 그래프의 선언 수는 4,105개다.
+세 그래프와 각각의 생성자 버전을 ZIP에서 다시 검사하고 재컴파일했다.
+
 ## 8차 검증
 
 [공개 정리 914개](phase8.json) · [두 빌드](phase8-report.json) · [확장 검사](phase8-all.json) ·

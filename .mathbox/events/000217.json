@@ -1,0 +1,55 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "WINDOW_BITS",
+    "kind": "proof",
+    "requires": [
+      "E000216",
+      "E000214"
+    ],
+    "summary": "Evaluate words and rosters, prove both Boolean cases, majorize clocks, and encode the witness polynomial without rounding.",
+    "artifacts": [
+      {
+        "path": "PNP/PureWindowTest.lean",
+        "sha256": "f309c9e444931c71ec082ae96098d7305e271a2df7d7957b3bb71f281a2e019b"
+      },
+      {
+        "path": "PNP/PureWindowBit.lean",
+        "sha256": "baaf5e895219a198dcb200f7cf6f15ea13166fb667190b040116e37910d3248f"
+      },
+      {
+        "path": "PNP/PureWindowBudget.lean",
+        "sha256": "1d72e32b6da2cda537691a6a803e9b5ee6f199be05c9bc1f8c93e1102c0c7ef4"
+      },
+      {
+        "path": "research/proofs/finite-windows.md",
+        "sha256": "f10475411c40b0e9ec63278bde2ee4f3b27de273dd9818d29a42fefdb190652c"
+      },
+      {
+        "path": "verification/phase9.json",
+        "sha256": "057b729c58db3928420659b9b2a70021568353b6a17a8491c819167770c1d18c"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "snapshot": {
+      "MACHINE_SIM": 1,
+      "ROWS": 1,
+      "TERMINAL": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000217",
+  "created_at": "2026-12-31T00:06:11.727310+00:00",
+  "previous": "e2816f95d2334678db7cd100fd65dae650cfdd1128ec9e8906bb9030b1a026fc",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "53f6f3f8678c541b2aedeb9e18eb4b2b591c9e92518f6af519c6e0f67cbb63c9"
+}

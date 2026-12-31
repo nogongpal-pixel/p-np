@@ -1,0 +1,75 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "ROWS",
+    "kind": "proof",
+    "requires": [
+      "E000080"
+    ],
+    "summary": "Encode natural polynomial expressions and finite control tables. Copy transitions via first addresses, preserving halting and output.",
+    "artifacts": [
+      {
+        "path": "PNP/PureIndexClock.lean",
+        "sha256": "8fe85da6af3ce60d7148550778080ac8f71d100bab34307c2ab3e3e36b8d7522"
+      },
+      {
+        "path": "PNP/PureIndexTable.lean",
+        "sha256": "d763d7a402c9fbd44951abc8da55a3b04b44d49ac3b65845691144e144f50cd1"
+      },
+      {
+        "path": "PNP/PureIndexRun.lean",
+        "sha256": "5efd3c3cd74f9d6f162ba1fcb1fe292cfaa5f06bb3484849750814cb27e74a34"
+      },
+      {
+        "path": "PNP/PureIndex.lean",
+        "sha256": "080a9fb667529dd8c725b3a9bc30fb7af5cb6ad947bf76b9da86c0ef2b155baa"
+      },
+      {
+        "path": "PNP/PureIndexBound.lean",
+        "sha256": "74274e90611eb01e2ff392e17978c69cc3f8bb3aac56f1709a46568292743e99"
+      },
+      {
+        "path": "PNP/PureRosterTable.lean",
+        "sha256": "8408c608c2dfebad5a82d931f58ea5e6dce60d435c5d788fb6ac56ab0fcc8e71"
+      },
+      {
+        "path": "PNP/PureRosterAddresses.lean",
+        "sha256": "c8725bce34358a9cdd634edd1815bf091b30ca77fdb73db961800375c233fe52"
+      },
+      {
+        "path": "PNP/PureRosterRun.lean",
+        "sha256": "048cfcc93c95d1de00d76f64c90727b1d805b70ed6a5a666023df7402cbe429f"
+      },
+      {
+        "path": "PNP/PureRoster.lean",
+        "sha256": "5c1ad018943ff378af2133b885148ebb5acff1ee53c36a57bdf3a8a6fd2fd716"
+      },
+      {
+        "path": "research/proofs/clocked-diagonals.md",
+        "sha256": "c0667a4e59f120d117d8ec4da812f28f51ac6cf1fa84a7ff03a8912984749bea"
+      },
+      {
+        "path": "verification/phase9.json",
+        "sha256": "057b729c58db3928420659b9b2a70021568353b6a17a8491c819167770c1d18c"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "snapshot": {
+      "MACHINE_SIM": 1,
+      "ROWS": 1
+    }
+  },
+  "event_id": "E000214",
+  "created_at": "2026-12-31T00:06:11.679022+00:00",
+  "previous": "ec993330a3f7ab6730e206c2362d7a9ba9978b06bdf8d73a4ccf03f1cb8ebd52",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8619d6631d2e7dedc20c4690b5e9114bbae4f5bfba5f4ecf1f8b6bdc8a4e9445"
+}

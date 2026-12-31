@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "LOOSE_SPANS",
+    "statement": "A nondecreasing unbounded sublinear cap allows one length-only language and its complement outside NP to pass on arbitrarily late intervals [a,a+f(a)] and fail on arbitrarily late intervals [a,(j+1)a] for each j.",
+    "hypotheses": [],
+    "regime": "Clock n+1 and no certificate. First fix the cap and f. Includes every fixed positive iterate of the logarithm with an additive four.",
+    "level": "Window.Loose.alternating_intervals and logarithmic_intervals",
+    "dependencies": [
+      "LOOSE_READER"
+    ]
+  },
+  "event_id": "E000208",
+  "created_at": "2026-12-31T00:06:11.587504+00:00",
+  "previous": "cc41d159e5ebe958b62afca0c72cdc93f26034cf2dc12aec01447941ac18c23b",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "c64000653c055253d47b311782ef103cae80e4b915e75aab933c7066ace9dc69"
+}

@@ -1,0 +1,69 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "LOOSE_READER",
+    "kind": "proof",
+    "requires": [
+      "E000214",
+      "E000215",
+      "E000216"
+    ],
+    "summary": "Convert the short-clock machine to a reader of size at most twice the states plus three. Extend agreeing adjacent readers by the sum bound.",
+    "artifacts": [
+      {
+        "path": "PNP/PurePrefix.lean",
+        "sha256": "33c20731ebc7ec4bf0b5f1fe6fd039ef3e59ec192a0c910bd358c8a802dc5f22"
+      },
+      {
+        "path": "PNP/PureWindowLoose.lean",
+        "sha256": "b662733e79d1c0f68e0c0c9db57db863076b2f21086d8ba90e8a871257085993"
+      },
+      {
+        "path": "PNP/PureWindowLooseReader.lean",
+        "sha256": "732d7e316d0fa8872400f40d6951dbc289f62dfe1eb3947e583abb5aafde053e"
+      },
+      {
+        "path": "PNP/PureWindowLooseClock.lean",
+        "sha256": "b576cb975a5a90c0cfa6bbc889a8e985a7cd581dc0a238aaea61b33adab33cc5"
+      },
+      {
+        "path": "PNP/PureWindowLooseCuts.lean",
+        "sha256": "5192a8737452ebdf9f54f6e11502992cdc5726590b47814ec14ff806990ca68a"
+      },
+      {
+        "path": "PNP/PureWindowLooseBound.lean",
+        "sha256": "45497da2e715041c2a097014d26e3d62a64d9bd7ae2cd71a1be60c8d097130c3"
+      },
+      {
+        "path": "research/proofs/finite-windows.md",
+        "sha256": "f10475411c40b0e9ec63278bde2ee4f3b27de273dd9818d29a42fefdb190652c"
+      },
+      {
+        "path": "verification/phase9.json",
+        "sha256": "057b729c58db3928420659b9b2a70021568353b6a17a8491c819167770c1d18c"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "snapshot": {
+      "LOOSE_READER": 1,
+      "MACHINE_SIM": 1,
+      "ORDER_LIMIT": 1,
+      "ROWS": 1,
+      "TERMINAL": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000219",
+  "created_at": "2026-12-31T00:06:11.755960+00:00",
+  "previous": "1ef4995ea693d2b7d1ba3d6329b4376111ba9c2e7c32a65ce548708234957336",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "bffdafc8782b0a07d193478f526800847e961e0816650e0f2044c326ee425b1f"
+}

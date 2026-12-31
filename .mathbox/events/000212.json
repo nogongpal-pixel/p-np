@@ -1,0 +1,51 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "TERMINAL",
+    "kind": "proof",
+    "requires": [
+      "E000080"
+    ],
+    "summary": "Relabel finitely many states. For adaptive thresholds compare tuples of states at zero words of distinct lengths.",
+    "artifacts": [
+      {
+        "path": "PNP/PureUniform.lean",
+        "sha256": "afe6ed52bb657343a746027b749626f0a0172d3868edcb2efff52360b965732c"
+      },
+      {
+        "path": "PNP/PurePrefix.lean",
+        "sha256": "33c20731ebc7ec4bf0b5f1fe6fd039ef3e59ec192a0c910bd358c8a802dc5f22"
+      },
+      {
+        "path": "PNP/PureUniformPins.lean",
+        "sha256": "da3820c62ada9622bd332241b7ddc102ef150618fa9792189ab721fc5de63511"
+      },
+      {
+        "path": "research/proofs/clocked-diagonals.md",
+        "sha256": "c0667a4e59f120d117d8ec4da812f28f51ac6cf1fa84a7ff03a8912984749bea"
+      },
+      {
+        "path": "verification/phase9.json",
+        "sha256": "057b729c58db3928420659b9b2a70021568353b6a17a8491c819167770c1d18c"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "snapshot": {
+      "MACHINE_SIM": 1,
+      "TERMINAL": 1
+    }
+  },
+  "event_id": "E000212",
+  "created_at": "2026-12-31T00:06:11.661770+00:00",
+  "previous": "424a8cfea8868d38af30cb878a580f52a87dcb2e808e493a087fadd2375f8712",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "755e81c5ac825f01a6b9ad57d313ec98e9a4acb57048daa054b14f25571bdf22"
+}

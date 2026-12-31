@@ -1,0 +1,50 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "SHARED",
+    "kind": "proof",
+    "requires": [
+      "E000080",
+      "E000079"
+    ],
+    "summary": "Fix common certificates in the simulation and check the predicate first bit or all remaining bits.",
+    "artifacts": [
+      {
+        "path": "PNP/PureUniform.lean",
+        "sha256": "afe6ed52bb657343a746027b749626f0a0172d3868edcb2efff52360b965732c"
+      },
+      {
+        "path": "PNP/PureUniformRare.lean",
+        "sha256": "ba8601764a000857ceb7455b89380556ab3cf9ea332d683a096bb57b89762fc1"
+      },
+      {
+        "path": "research/proofs/clocked-diagonals.md",
+        "sha256": "c0667a4e59f120d117d8ec4da812f28f51ac6cf1fa84a7ff03a8912984749bea"
+      },
+      {
+        "path": "verification/phase9.json",
+        "sha256": "057b729c58db3928420659b9b2a70021568353b6a17a8491c819167770c1d18c"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "snapshot": {
+      "CUT": 1,
+      "MACHINE_SIM": 1,
+      "SHARED": 1,
+      "TEST_MODEL": 1
+    }
+  },
+  "event_id": "E000213",
+  "created_at": "2026-12-31T00:06:11.667241+00:00",
+  "previous": "755e81c5ac825f01a6b9ad57d313ec98e9a4acb57048daa054b14f25571bdf22",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ec993330a3f7ab6730e206c2362d7a9ba9978b06bdf8d73a4ccf03f1cb8ebd52"
+}

@@ -1,0 +1,47 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "PROFILE_LIMIT",
+    "kind": "proof",
+    "requires": [
+      "E000080"
+    ],
+    "summary": "Count weight increases between successive true-to-false changes and use complementary prefix parity.",
+    "artifacts": [
+      {
+        "path": "PNP/PureArityCeiling.lean",
+        "sha256": "4ba93b7fd510092754b2064bca90193961e43e27f2cd4bb969ff8363ee851d81"
+      },
+      {
+        "path": "PNP/PureArityBarrier.lean",
+        "sha256": "1e94f925185df7f9ee7f831af05e73681cec54a04d5f17183d90d72a3d3818a0"
+      },
+      {
+        "path": "research/proofs/negations-and-support.md",
+        "sha256": "70da6efc5a91c95bfab27540fed6380a81869793f28bacd57840e48a841d4b4b"
+      },
+      {
+        "path": "verification/phase9.json",
+        "sha256": "057b729c58db3928420659b9b2a70021568353b6a17a8491c819167770c1d18c"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "snapshot": {
+      "MACHINE_SIM": 1,
+      "PROFILE_LIMIT": 1
+    }
+  },
+  "event_id": "E000211",
+  "created_at": "2026-12-31T00:06:11.655118+00:00",
+  "previous": "9d67e06f7c28843910a014afa5eea55cdf0f2ede3024dd9903ae0f547500a355",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "424a8cfea8868d38af30cb878a580f52a87dcb2e808e493a087fadd2375f8712"
+}

@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "SHARED",
+    "statement": "P is contained in Shared, which entails NP and small circuits. One linear-time language has a verifier with exactly one common assignment at each positive length and any width, each other assignment missing a single positive.",
+    "hypotheses": [],
+    "regime": "A common certificate is sound on all words at the given length.",
+    "level": "Tape.Uniform.shared_split and rare_in_p",
+    "dependencies": [
+      "MACHINE_SIM",
+      "TEST_MODEL"
+    ]
+  },
+  "event_id": "E000201",
+  "created_at": "2026-12-31T00:06:11.587338+00:00",
+  "previous": "a39db83e6adb5fada0e81219851ddd6ff5d0d37f6691dba9c3215db724f341d2",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "74923c7ac8ed44f225899c261f3bdfc0746094d8fa454a457db38fe95d9eec12"
+}

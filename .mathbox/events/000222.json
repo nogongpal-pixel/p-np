@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000210",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked positivity convention, equality at saturation, the support bound in both directions and absence of a global size estimate.",
+    "artifact": {
+      "path": "research/records/2026-12-31-finite-windows.md",
+      "sha256": "15a449ea3732e435f3514be3121ecd6d504c76618f381697b6fe9ace6acb3e48"
+    }
+  },
+  "event_id": "E000222",
+  "created_at": "2026-12-31T00:06:26.707976+00:00",
+  "previous": "58330307bb2c0b7796b0468ed8ddbf751c66d381158c6bcaa65baccb75b9be57",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "a93b0684aaf4cee0cf87cc47ea77175868c18e79c2866ede9d4379fdcdc059f4"
+}

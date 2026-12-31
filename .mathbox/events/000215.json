@@ -1,0 +1,56 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "ORDER_LIMIT",
+    "kind": "proof",
+    "requires": [
+      "E000214"
+    ],
+    "summary": "Use redundant rows and disjoint pairs of constant outputs. Assign both signs against each NP row.",
+    "artifacts": [
+      {
+        "path": "PNP/PureOrder.lean",
+        "sha256": "a4f479cefe2462c772397dca4ea075a42c4b9d4fc238318b8792ae0d50fb38c5"
+      },
+      {
+        "path": "PNP/PureDiagonal.lean",
+        "sha256": "29cf4a0fd279e658c0a870e85773dceb978070837169f3f16961f5386b4e218f"
+      },
+      {
+        "path": "PNP/PurePadding.lean",
+        "sha256": "33ec888187009df311acfbfede250286c4dfe63476cbd3f263b7af738172f4b1"
+      },
+      {
+        "path": "PNP/PureZeroOrder.lean",
+        "sha256": "14602bdd6c725165364425f63d0c828316eefbdee01907c005b14c65793919e1"
+      },
+      {
+        "path": "research/proofs/clocked-diagonals.md",
+        "sha256": "c0667a4e59f120d117d8ec4da812f28f51ac6cf1fa84a7ff03a8912984749bea"
+      },
+      {
+        "path": "verification/phase9.json",
+        "sha256": "057b729c58db3928420659b9b2a70021568353b6a17a8491c819167770c1d18c"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "snapshot": {
+      "MACHINE_SIM": 1,
+      "ORDER_LIMIT": 1,
+      "ROWS": 1
+    }
+  },
+  "event_id": "E000215",
+  "created_at": "2026-12-31T00:06:11.697682+00:00",
+  "previous": "8619d6631d2e7dedc20c4690b5e9114bbae4f5bfba5f4ecf1f8b6bdc8a4e9445",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8cb850f1dc0359c2a4f7e1986da6bb68869f877ab4599eb3ec402a8e466e84be"
+}

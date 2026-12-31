@@ -1,0 +1,22 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "WINDOW_CRITERION",
+    "statement": "A fixed NP witness implies a fixed verifier frame and width with double-negated finite challenges against each decider frame. Such a gap implies failure of PeqNP, and the double negations of gap and witness are equivalent.",
+    "hypotheses": [
+      "Natural polynomial time and certificate lengths."
+    ],
+    "regime": "Uniform decision over binary words. Validity at b requires verifier halting on all words through b+q(b).",
+    "level": "Tape.Window.separation_of_windows and finite_iff",
+    "dependencies": [
+      "ROWS",
+      "TERMINAL"
+    ]
+  },
+  "event_id": "E000204",
+  "created_at": "2026-12-31T00:06:11.587412+00:00",
+  "previous": "efa979589c0e0332e753e028d174f5f5cf46a574cdfe3d86ef5adc151a4f957c",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "d44896c87e828a684680d625ebb2872bdd7d0afe2b1788ea6db3ecaf0f900d6f"
+}

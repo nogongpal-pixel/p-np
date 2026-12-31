@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "TERMINAL",
+    "statement": "For an NP language, exclusion from P is equivalent to terminal collisions for every clocked halting machine and to common cutoffs for finite lists, with existence under double negation. An adaptive P threshold can defeat any given finite list.",
+    "hypotheses": [],
+    "regime": "Uniform one-tape deterministic machines. Threshold may depend on the list.",
+    "level": "Tape.Uniform.finite_iff and changing_language",
+    "dependencies": [
+      "MACHINE_SIM"
+    ]
+  },
+  "event_id": "E000200",
+  "created_at": "2026-12-31T00:06:11.587310+00:00",
+  "previous": "25ccefae2cb619b4f6791c9d63627dce67a7314651a8fedfb901ac9197ce3585",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "a39db83e6adb5fada0e81219851ddd6ff5d0d37f6691dba9c3215db724f341d2"
+}

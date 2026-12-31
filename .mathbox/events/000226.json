@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000214",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked repeated state entries, natural coefficient polynomials and the distinction between valid codes and time-limited bits.",
+    "artifact": {
+      "path": "research/records/2026-12-31-finite-windows.md",
+      "sha256": "15a449ea3732e435f3514be3121ecd6d504c76618f381697b6fe9ace6acb3e48"
+    }
+  },
+  "event_id": "E000226",
+  "created_at": "2026-12-31T00:06:26.747410+00:00",
+  "previous": "d411c934dd6c3e9b600c192499e91bb0da7782ffb0692fb1b5064291448bd7aa",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "5fb90b34256ae0af865d206c67310ca714f4b1aca1ce9ddc2cce975d82e1d7d7"
+}

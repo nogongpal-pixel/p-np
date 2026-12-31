@@ -1,0 +1,56 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "LOOSE_SPANS",
+    "kind": "proof",
+    "requires": [
+      "E000219"
+    ],
+    "summary": "Place changes at sparse lengths and force joint disagreements. Sublinear growth excludes a whole late multiplicative range of windows.",
+    "artifacts": [
+      {
+        "path": "PNP/PureWindowLooseSparse.lean",
+        "sha256": "a90cafc753e83e8d0f577a362d374aeb08c769dfcb954ba44a32de6d09f80bdd"
+      },
+      {
+        "path": "PNP/PureWindowLooseIntervals.lean",
+        "sha256": "c7764ba0235486c9395d3f6b9f3981ecc60756978f51b8f107c150ae618b4e86"
+      },
+      {
+        "path": "PNP/PureWindowLooseLog.lean",
+        "sha256": "22b5531a5153d673979c9139645d7dc2c410c8b89097e6bd2b3b88b7130131eb"
+      },
+      {
+        "path": "research/proofs/finite-windows.md",
+        "sha256": "f10475411c40b0e9ec63278bde2ee4f3b27de273dd9818d29a42fefdb190652c"
+      },
+      {
+        "path": "verification/phase9.json",
+        "sha256": "057b729c58db3928420659b9b2a70021568353b6a17a8491c819167770c1d18c"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "snapshot": {
+      "LOOSE_READER": 1,
+      "LOOSE_SPANS": 1,
+      "MACHINE_SIM": 1,
+      "ORDER_LIMIT": 1,
+      "ROWS": 1,
+      "TERMINAL": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000220",
+  "created_at": "2026-12-31T00:06:11.770073+00:00",
+  "previous": "bffdafc8782b0a07d193478f526800847e961e0816650e0f2044c326ee425b1f",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8e100288044e643864c485a2c2a79297ed9be93dae2d0874ce4f2b33b2fdc3a6"
+}

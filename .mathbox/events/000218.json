@@ -1,0 +1,55 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "WINDOW_TAILS",
+    "kind": "proof",
+    "requires": [
+      "E000217"
+    ],
+    "summary": "Implement small tables. Track the nonincreasing number of active verifiers. On finite spans reselect a hit only after a strict loss.",
+    "artifacts": [
+      {
+        "path": "PNP/PureWindowShort.lean",
+        "sha256": "c60ae9bb6ef6a01fd94b085a497f5b630c94e76082bc66c821038c61baedd668"
+      },
+      {
+        "path": "PNP/PureWindowReversal.lean",
+        "sha256": "dd80f17fdb9db04dd4ce1185d57696fb8fc92cf67d4a3d9d5295c2fe7f741400"
+      },
+      {
+        "path": "PNP/PureWindowSpan.lean",
+        "sha256": "56df4546de334b4b5ba13108dafbc036ed6dca361d3528e5c52ca701a0d79b23"
+      },
+      {
+        "path": "research/proofs/finite-windows.md",
+        "sha256": "f10475411c40b0e9ec63278bde2ee4f3b27de273dd9818d29a42fefdb190652c"
+      },
+      {
+        "path": "verification/phase9.json",
+        "sha256": "057b729c58db3928420659b9b2a70021568353b6a17a8491c819167770c1d18c"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "snapshot": {
+      "MACHINE_SIM": 1,
+      "ROWS": 1,
+      "TERMINAL": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1,
+      "WINDOW_TAILS": 1
+    }
+  },
+  "event_id": "E000218",
+  "created_at": "2026-12-31T00:06:11.740135+00:00",
+  "previous": "53f6f3f8678c541b2aedeb9e18eb4b2b591c9e92518f6af519c6e0f67cbb63c9",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "1ef4995ea693d2b7d1ba3d6329b4376111ba9c2e7c32a65ce548708234957336"
+}

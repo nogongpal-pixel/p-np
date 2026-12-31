@@ -1,0 +1,76 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "BLOCK_DROPS",
+    "kind": "proof",
+    "requires": [
+      "E000209"
+    ],
+    "summary": "Encode odd stops in blocks by reverse labels. Fold the nested levels with one negation at each bisection.",
+    "artifacts": [
+      {
+        "path": "PNP/PureArityAlternating.lean",
+        "sha256": "05247909ce876cdbae5559f548af5da1636db2d86c5b68fc6f36cfeb4517316e"
+      },
+      {
+        "path": "PNP/PureArityCodes.lean",
+        "sha256": "a4059fcc8716ce6d0b77678045aa1373b11eded892cfeebb10c0080aba95dbb5"
+      },
+      {
+        "path": "PNP/PureArityCones.lean",
+        "sha256": "f6d68043febd5194ec7d21693e829f726f89b353adb68b8cf2be1b6a20ed13cd"
+      },
+      {
+        "path": "PNP/PureArityIntervals.lean",
+        "sha256": "637651c98d14f855e8d2525b286155e2d38eb182a4741a082468931abfac842c"
+      },
+      {
+        "path": "PNP/PureArityFold.lean",
+        "sha256": "f28eef3e050e91d53b06bd05dbdd6d328bb504e164606f663c7a00f4cc6b9121"
+      },
+      {
+        "path": "PNP/PureArityBands.lean",
+        "sha256": "32b53517f6ca2515a11b4a8217382928469a4e489f4fa4907f6c6fa30ea0d2f5"
+      },
+      {
+        "path": "PNP/PureArityBlocks.lean",
+        "sha256": "c0988244dc94cea03480b6f7bcbb132759bad7bacbc64f64d83906950b66c475"
+      },
+      {
+        "path": "PNP/PureArityExact.lean",
+        "sha256": "f5a746e0393cc6fdda149e17e3d93d816b99393e95c00a8928fcc060d9ba455f"
+      },
+      {
+        "path": "research/proofs/negations-and-support.md",
+        "sha256": "70da6efc5a91c95bfab27540fed6380a81869793f28bacd57840e48a841d4b4b"
+      },
+      {
+        "path": "verification/phase9.json",
+        "sha256": "057b729c58db3928420659b9b2a70021568353b6a17a8491c819167770c1d18c"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "snapshot": {
+      "BLOCK_DROPS": 1,
+      "CUT": 1,
+      "PIN_WIDTH": 1,
+      "PROGRAM_LIFT": 1,
+      "RANK_OR_PAIR": 1,
+      "TEST_MODEL": 1,
+      "WIDTH_DROP": 1
+    }
+  },
+  "event_id": "E000210",
+  "created_at": "2026-12-31T00:06:11.641834+00:00",
+  "previous": "de4e443e4bda9234ddc17a5821b0e24d3b5dc4c5b9070952459458dac3d3c77c",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "9d67e06f7c28843910a014afa5eea55cdf0f2ede3024dd9903ae0f547500a355"
+}

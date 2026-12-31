@@ -1,0 +1,68 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "WIDTH_DROP",
+    "kind": "proof",
+    "requires": [
+      "E000180",
+      "E000109"
+    ],
+    "summary": "Sum ranks over completions, then use a smaller support or preferred polarities. Check an exact four-bit example.",
+    "artifacts": [
+      {
+        "path": "PNP/PureArityInputs.lean",
+        "sha256": "4750f4b8ae0afbed8df140aba36d3cf947b7ecfa6db75a21b05dbf4f976d0112"
+      },
+      {
+        "path": "PNP/PureArityPotential.lean",
+        "sha256": "b77619f8ffa9616885c081268c8e60abe306f2e08c2422b179d66999ca0550ba"
+      },
+      {
+        "path": "PNP/PureArity.lean",
+        "sha256": "28fb54cc6844b8be92463511ae323f96d668b19686336028705412cf44659baa"
+      },
+      {
+        "path": "PNP/PureArityShort.lean",
+        "sha256": "75b2f0602af2f8078d44da16c75430f121a35e6d7c669e71a8a927e1d6b3380c"
+      },
+      {
+        "path": "PNP/PureArityStrict.lean",
+        "sha256": "347f32bf2b05a28ed808e346071177ccfbdb265048e1c3caeb439f45e8343b8f"
+      },
+      {
+        "path": "PNP/PureAritySharp.lean",
+        "sha256": "defdcba4942a327e503dfb68d335991a84ab926a4fce1a23d4864347751c402b"
+      },
+      {
+        "path": "research/proofs/negations-and-support.md",
+        "sha256": "70da6efc5a91c95bfab27540fed6380a81869793f28bacd57840e48a841d4b4b"
+      },
+      {
+        "path": "verification/phase9.json",
+        "sha256": "057b729c58db3928420659b9b2a70021568353b6a17a8491c819167770c1d18c"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "snapshot": {
+      "CUT": 1,
+      "PIN_WIDTH": 1,
+      "PROGRAM_LIFT": 1,
+      "RANK_OR_PAIR": 1,
+      "TEST_MODEL": 1,
+      "WIDTH_DROP": 1
+    }
+  },
+  "event_id": "E000209",
+  "created_at": "2026-12-31T00:06:11.620988+00:00",
+  "previous": "c64000653c055253d47b311782ef103cae80e4b915e75aab933c7066ace9dc69",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "de4e443e4bda9234ddc17a5821b0e24d3b5dc4c5b9070952459458dac3d3c77c"
+}

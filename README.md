@@ -17,6 +17,11 @@ P ≠ NP가 따라옵니다. 단조 회로나 NOT 게이트가 제한된 회로�
 
 ## 확인한 내용
 
+- [유한 범위 검사의 분리 조건](research/records/2026-12-31-finite-windows.md)에서 검증기 자원과 증인 길이 함수를
+  고정한 채 모든 판정기 자원 한계에 대해 유한한 반례를 얻으면 P ≠ NP가 따라옴을 보였습니다.
+  [검사식](research/proofs/finite-windows.md)의 양화 순서가 중요합니다.
+  [부정 게이트와 증인 지지집합](research/proofs/negations-and-support.md)에 대한 하한도 검증했습니다.
+
 - [증인 길이와 예측의 한계](research/records/2026-12-30-projected-verifiers.md)에서
   원래 함수족의 정확한 검증에는 약 $3n/4$비트 이상의 증인이 필요함을 보였습니다.
   같은 회로 하한을 만족하면서 NP 언어의 예측까지 배제하는 두 번째 함수족을 만들었습니다.

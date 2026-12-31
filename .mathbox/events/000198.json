@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "BLOCK_DROPS",
+    "statement": "Initial run parity at length 2m has a projection using at most a negations and r certificate support bits iff m+2^r ≤ 2^(r+a).",
+    "hypotheses": [],
+    "regime": "Free circuit size. Positive parity of the initial run of ones.",
+    "level": "Arity.tradeoff_exact and Arity.deterministic_exact",
+    "dependencies": [
+      "WIDTH_DROP"
+    ]
+  },
+  "event_id": "E000198",
+  "created_at": "2026-12-31T00:06:11.587239+00:00",
+  "previous": "062a80f2204c8c6b23c249730d070d291073b76266fffee03651f84354482260",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "766e9d7d19929f52ca882173858c3a31778d51831305cc5eb574704be05ef0eb"
+}

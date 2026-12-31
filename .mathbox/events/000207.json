@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "LOOSE_READER",
+    "statement": "For a sublinear state and alphabet cap, agreement on every sufficiently large window implies P. With cap b+4 even both signs of a language outside NP can pass on every window.",
+    "hypotheses": [],
+    "regime": "Clock n+1, certificate width zero. Same language for all windows.",
+    "level": "Window.Loose.growing_cap and sublinear_tail",
+    "dependencies": [
+      "ROWS",
+      "ORDER_LIMIT",
+      "WINDOW_CRITERION"
+    ]
+  },
+  "event_id": "E000207",
+  "created_at": "2026-12-31T00:06:11.587482+00:00",
+  "previous": "2fbfe2cd9869f5415d6f48a37612e33b51192d6d6c4f126661837d41843b4a6d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "cc41d159e5ebe958b62afca0c72cdc93f26034cf2dc12aec01447941ac18c23b"
+}
