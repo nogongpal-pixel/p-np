@@ -1,0 +1,42 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "UNIVERSAL_01",
+    "outcome": "succeeded",
+    "reason": "The fixed tableau language gives both transfer properties, resolves the negation of equality constructively and yields a common verifier threshold for two widths.",
+    "next_question": "How does forbidding reads across the certificate boundary change the language and its completeness?",
+    "result_revision": "git:ce66245cc0b020db62a38581a7a35f480863057f",
+    "artifacts": [
+      {
+        "path": "research/proofs/universal-language.md",
+        "sha256": "d8a1d400023cf27bab915f39e8a86b5eb45fd1078bfe116c84bd83db51e5eed3"
+      },
+      {
+        "path": "research/records/2026-12-31-universal-language.md",
+        "sha256": "590b49397565fbbc7aa75aa0699895b74cd2ec0b053d4e2fa97896027408db6d"
+      },
+      {
+        "path": "verification/phase11-report.json",
+        "sha256": "ef7f18ebd57b0234deafd0554c5441c664d19efeaf4b76cc2032313259b8ae11"
+      },
+      {
+        "path": "verification/phase11-all.json",
+        "sha256": "c5da7d631329ae4153a8ea2ec6a7c2ed32ea06ef89e4681d00d23804f5f917d6"
+      }
+    ],
+    "evidence": [
+      "E000305",
+      "E000306",
+      "E000307",
+      "E000308",
+      "E000309",
+      "E000310"
+    ]
+  },
+  "event_id": "E000329",
+  "created_at": "2026-12-31T01:45:00.221689+00:00",
+  "previous": "4404cfa698f2769c6424ec80c27a0a608aa79bf099eab38cffa541cbc1fe6f69",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "bca7257d473f88e08bae737c9f5a1821ccb3239a95cf67a4fcd3786072040817"
+}

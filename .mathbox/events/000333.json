@@ -1,0 +1,21 @@
+{
+  "type": "route",
+  "actor": "codex",
+  "payload": {
+    "id": "HIERARCHY",
+    "claim": "P_NE_NP",
+    "mechanism": "Make the end time recoverable from the length of a positive tableau. Apply a fixed verifier to headers that reverse a proposed finite control.",
+    "question": "Can one verifier give an unconditional obstruction at each clock if the width is chosen later?",
+    "discriminator": "A separate test for the same-length and same-suffix quantifiers.",
+    "success": "Prove opposition to each clock across an entire cone of inputs and delineate the varying parameter.",
+    "failure": "Identify the point where the length loses the time horizon.",
+    "prerequisites": [],
+    "gain": 5,
+    "cost": 5
+  },
+  "event_id": "E000333",
+  "created_at": "2026-12-31T01:45:35.286891+00:00",
+  "previous": "6f497cf1f5639f4aea6ac6da21f410e252c646376174307ff8660377316a3a59",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "f6dbaeb08242febac2aef5401517138301eb3a21f2c5c4c2569e70b4aba41bbd"
+}

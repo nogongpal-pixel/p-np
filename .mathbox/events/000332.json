@@ -1,0 +1,22 @@
+{
+  "type": "route-reconcile",
+  "actor": "codex",
+  "payload": {
+    "route": "SLICE",
+    "results": [
+      "E000331"
+    ],
+    "base_event": "E000284",
+    "base_revision": "git:8f2a8ba46b7b9001648e68c2d28fbf2ee0108178",
+    "current_revision": "git:ce66245cc0b020db62a38581a7a35f480863057f",
+    "decision": "succeeded",
+    "reason": "Fixed labels allow exact finite failure and collision tests. A common pair for all smaller budgets suffices. Positive losses are not inferred from negative ones.",
+    "next_question": "Can we prove collisions of equal lengths or on each suffix if the width is chosen after the opponent budget?",
+    "conflicts": []
+  },
+  "event_id": "E000332",
+  "created_at": "2026-12-31T01:45:15.951712+00:00",
+  "previous": "84fca629fa6604fc3a41e986f1adadeeed95ebe9de718264226537050dd8cc6e",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "6f497cf1f5639f4aea6ac6da21f410e252c646376174307ff8660377316a3a59"
+}

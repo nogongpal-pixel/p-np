@@ -1,0 +1,40 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "SLICE_01",
+    "outcome": "succeeded",
+    "reason": "Fixed labels allow exact finite failure and collision tests. A common pair for all smaller budgets suffices. Positive losses are not inferred from negative ones.",
+    "next_question": "Can we prove collisions of equal lengths or on each suffix if the width is chosen after the opponent budget?",
+    "result_revision": "git:ce66245cc0b020db62a38581a7a35f480863057f",
+    "artifacts": [
+      {
+        "path": "research/proofs/single-language-tests.md",
+        "sha256": "c2533bc59c11f8b78649cf2ba3e8c683aa4d1be319561aafb95208f3d99f55a5"
+      },
+      {
+        "path": "research/records/2026-12-31-universal-language.md",
+        "sha256": "590b49397565fbbc7aa75aa0699895b74cd2ec0b053d4e2fa97896027408db6d"
+      },
+      {
+        "path": "verification/phase11-report.json",
+        "sha256": "ef7f18ebd57b0234deafd0554c5441c664d19efeaf4b76cc2032313259b8ae11"
+      },
+      {
+        "path": "verification/phase11-all.json",
+        "sha256": "c5da7d631329ae4153a8ea2ec6a7c2ed32ea06ef89e4681d00d23804f5f917d6"
+      }
+    ],
+    "evidence": [
+      "E000311",
+      "E000312",
+      "E000313",
+      "E000314"
+    ]
+  },
+  "event_id": "E000331",
+  "created_at": "2026-12-31T01:45:15.951486+00:00",
+  "previous": "43f662f7566455d5fc81d6eb6b0518824bed4ca52d3190f72560aa2a217539ba",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "84fca629fa6604fc3a41e986f1adadeeed95ebe9de718264226537050dd8cc6e"
+}
