@@ -1,0 +1,37 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "PROJECT_01",
+    "outcome": "succeeded",
+    "reason": "The exact finite tradeoff holds for total and effective support width. Both directions and the empty support case are recorded.",
+    "next_question": "What additional size control would exclude existential projection of a small verifier?",
+    "result_revision": "git:8f2a8ba46b7b9001648e68c2d28fbf2ee0108178",
+    "artifacts": [
+      {
+        "path": "research/proofs/existential-inversions.md",
+        "sha256": "90a513b70e333e51ff937d09910debb087655045c882c98f621aefde3edd32d9"
+      },
+      {
+        "path": "research/records/2026-12-31-window-witness.md",
+        "sha256": "077f95301dfdd9643a6d442d4124b8e53bd089e3251e19cbd6ab40ec69397d6f"
+      },
+      {
+        "path": "verification/phase10-report.json",
+        "sha256": "9cc3690e3e015175e8b2e4a6d69e3ac267bd7a1924485851790db89dddd02344"
+      },
+      {
+        "path": "verification/phase10-all.json",
+        "sha256": "aadb0109e1c3607ec6cee82249d482b585a363fad2fe6132f66b636f23625b22"
+      }
+    ],
+    "evidence": [
+      "E000255"
+    ]
+  },
+  "event_id": "E000279",
+  "created_at": "2026-12-31T00:51:42.873191+00:00",
+  "previous": "bc52821710848abb15a101f9db51a245f5ba6ebed6771eecc02da6bd0ba1b2ed",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "1f98e71ac69aac44e8708eb649dbeb99887718be67c8d3776a6a35cc36566353"
+}

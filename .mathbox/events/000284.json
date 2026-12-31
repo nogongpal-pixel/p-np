@@ -1,0 +1,22 @@
+{
+  "type": "route-reconcile",
+  "actor": "codex",
+  "payload": {
+    "route": "TRANSFER",
+    "results": [
+      "E000283"
+    ],
+    "base_event": "E000236",
+    "base_revision": "git:d8b2e5c6df60e6cad4d61b07b05c3752df3a3321",
+    "current_revision": "git:8f2a8ba46b7b9001648e68c2d28fbf2ee0108178",
+    "decision": "succeeded",
+    "reason": "Verified clocking, composition and uniform embeddings give the positive language witness equivalence. The width may be fixed at n. The obstruction itself remains unproved.",
+    "next_question": "Can a concrete complete language and exact coefficient threshold be obtained without a choice principle?",
+    "conflicts": []
+  },
+  "event_id": "E000284",
+  "created_at": "2026-12-31T00:52:01.371767+00:00",
+  "previous": "3aab909b8e98fe9eff29dabd1d88b813577bf9438fecef4504eb146637accb06",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3c1df36fca451f380eda6794d99942fba782982eba14a207b29b193675f98b4c"
+}

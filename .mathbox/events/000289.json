@@ -1,0 +1,21 @@
+{
+  "type": "route",
+  "actor": "codex",
+  "payload": {
+    "id": "SLICE",
+    "claim": "P_NE_NP",
+    "mechanism": "Compare a fixed verifier and witness length against one bounded frame, then combine the resulting tests with the complete target.",
+    "question": "Can the obstruction be expressed as a failure bit on one fixed language with evidence on a tail?",
+    "discriminator": "Keep both directions of each constructive implication and explicit bounds for positive misses.",
+    "success": "Derive exact single-target conditions and calibrate terminal tests.",
+    "failure": "Identify where positive misses require a stronger hypothesis.",
+    "prerequisites": [],
+    "gain": 5,
+    "cost": 4
+  },
+  "event_id": "E000289",
+  "created_at": "2026-12-31T00:52:37.724819+00:00",
+  "previous": "adeca29809af7fe8317f63eba58c999c436a583de9eff8415a62cbf35e000967",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "93615a77bf18cba4acfdf85316d01464385daee898f89d3161039b4e9cec8ceb"
+}

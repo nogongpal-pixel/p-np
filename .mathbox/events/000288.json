@@ -1,0 +1,23 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "UNIVERSAL_01",
+    "program": "UNIFORM_04",
+    "route": "UNIVERSAL",
+    "base_event": "E000284",
+    "base_revision": "git:8f2a8ba46b7b9001648e68c2d28fbf2ee0108178",
+    "executor": "codex",
+    "work_scope": [
+      "Counter commands and finite control",
+      "Arithmetic test compiler",
+      "Advice-free machine encoding",
+      "Two lower-bound equivalences"
+    ]
+  },
+  "event_id": "E000288",
+  "created_at": "2026-12-31T00:52:37.724753+00:00",
+  "previous": "2c0b82c3c250d6788a9afec9ff8d902e84491d00c6c34a22767bd9467f9dd372",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "adeca29809af7fe8317f63eba58c999c436a583de9eff8415a62cbf35e000967"
+}

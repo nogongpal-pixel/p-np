@@ -1,0 +1,22 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "SLICE_01",
+    "program": "UNIFORM_04",
+    "route": "SLICE",
+    "base_event": "E000284",
+    "base_revision": "git:8f2a8ba46b7b9001648e68c2d28fbf2ee0108178",
+    "executor": "codex",
+    "work_scope": [
+      "Fixed verifier and clock",
+      "Total prefixes",
+      "Positive and negative formulations"
+    ]
+  },
+  "event_id": "E000290",
+  "created_at": "2026-12-31T00:52:37.724850+00:00",
+  "previous": "93615a77bf18cba4acfdf85316d01464385daee898f89d3161039b4e9cec8ceb",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "970df82d9a9fb5972853d073b332073ea5a79a1cf03838f58c98a6d70a9aadd7"
+}

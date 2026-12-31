@@ -1,0 +1,22 @@
+{
+  "type": "route-reconcile",
+  "actor": "codex",
+  "payload": {
+    "route": "CROSS",
+    "results": [
+      "E000281"
+    ],
+    "base_event": "E000236",
+    "base_revision": "git:d8b2e5c6df60e6cad4d61b07b05c3752df3a3321",
+    "current_revision": "git:8f2a8ba46b7b9001648e68c2d28fbf2ee0108178",
+    "decision": "succeeded",
+    "reason": "A fixed target secures every subquadratic obstruction. A P target meets the same lower bound, excluding that inference to separation.",
+    "next_question": "Can the uniform gap be phrased at a fixed complete target with a single Boolean test?",
+    "conflicts": []
+  },
+  "event_id": "E000282",
+  "created_at": "2026-12-31T00:51:50.949918+00:00",
+  "previous": "626bbfa9cc16e7ee2ab703e1461b0e8cb3d8999f6739ac5b0c87f455e23c293a",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "bb65562d6cbae0a52765fb6fbe74a031c80bf5229e2843106b4780ed7b0f72b0"
+}

@@ -1,0 +1,42 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "TRANSFER_01",
+    "outcome": "succeeded",
+    "reason": "Verified clocking, composition and uniform embeddings give the positive language witness equivalence. The width may be fixed at n. The obstruction itself remains unproved.",
+    "next_question": "Can a concrete complete language and exact coefficient threshold be obtained without a choice principle?",
+    "result_revision": "git:8f2a8ba46b7b9001648e68c2d28fbf2ee0108178",
+    "artifacts": [
+      {
+        "path": "research/proofs/window-witness.md",
+        "sha256": "b8a8b6baf8e3f6908d771f2ed5d39e072bc59e023a089d809758d4a94c814b9b"
+      },
+      {
+        "path": "research/records/2026-12-31-window-witness.md",
+        "sha256": "077f95301dfdd9643a6d442d4124b8e53bd089e3251e19cbd6ab40ec69397d6f"
+      },
+      {
+        "path": "verification/phase10-report.json",
+        "sha256": "9cc3690e3e015175e8b2e4a6d69e3ac267bd7a1924485851790db89dddd02344"
+      },
+      {
+        "path": "verification/phase10-all.json",
+        "sha256": "aadb0109e1c3607ec6cee82249d482b585a363fad2fe6132f66b636f23625b22"
+      }
+    ],
+    "evidence": [
+      "E000260",
+      "E000261",
+      "E000263",
+      "E000264",
+      "E000265",
+      "E000266"
+    ]
+  },
+  "event_id": "E000283",
+  "created_at": "2026-12-31T00:52:01.371509+00:00",
+  "previous": "bb65562d6cbae0a52765fb6fbe74a031c80bf5229e2843106b4780ed7b0f72b0",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3aab909b8e98fe9eff29dabd1d88b813577bf9438fecef4504eb146637accb06"
+}

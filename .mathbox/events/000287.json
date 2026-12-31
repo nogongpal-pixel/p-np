@@ -1,0 +1,21 @@
+{
+  "type": "route",
+  "actor": "codex",
+  "payload": {
+    "id": "UNIVERSAL",
+    "claim": "P_NE_NP",
+    "mechanism": "Compile bounded arithmetic and Boolean tests to finite one-tape machines and use a fixed program-and-tableau language.",
+    "question": "Can one explicit NP target represent both the uniform and nonuniform lower bounds?",
+    "discriminator": "Prove soundness and completeness of a single verifier and both pullbacks for any source.",
+    "success": "Give a fixed language with both equivalences and budget thresholds.",
+    "failure": "Identify a defective encoding or an uncontrolled run time.",
+    "prerequisites": [],
+    "gain": 5,
+    "cost": 5
+  },
+  "event_id": "E000287",
+  "created_at": "2026-12-31T00:52:37.724718+00:00",
+  "previous": "936c1b8cd53ca4cece5e87667e5147bf38e9cf2ec10ebe8c31a462fafb373c5a",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "2c0b82c3c250d6788a9afec9ff8d902e84491d00c6c34a22767bd9467f9dd372"
+}
