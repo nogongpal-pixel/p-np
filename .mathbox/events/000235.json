@@ -1,0 +1,39 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "ARITY_01",
+    "outcome": "succeeded",
+    "reason": "A joint support and alternation lower bound is sharp at four bits. A fixed P language realizes the maximum ascending-chain profile across all lengths.",
+    "next_question": "Does a sharp criterion for certificate support and NOT gates hold for arbitrary truth tables at unbounded cost?",
+    "result_revision": "git:d8b2e5c6df60e6cad4d61b07b05c3752df3a3321",
+    "artifacts": [
+      {
+        "path": "research/proofs/negations-and-support.md",
+        "sha256": "70da6efc5a91c95bfab27540fed6380a81869793f28bacd57840e48a841d4b4b"
+      },
+      {
+        "path": "research/records/2026-12-31-finite-windows.md",
+        "sha256": "15a449ea3732e435f3514be3121ecd6d504c76618f381697b6fe9ace6acb3e48"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "evidence": [
+      "E000209",
+      "E000210",
+      "E000211"
+    ]
+  },
+  "event_id": "E000235",
+  "created_at": "2026-12-31T00:08:52.569653+00:00",
+  "previous": "01e7adb284c63ec5d9178147f51c0b518806dda5bbe2af64dffea210176ea72f",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "75467fa2475eba5997e837378ec8553dabc0403c7f03f707869f3ab9c190d151"
+}

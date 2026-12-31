@@ -1,0 +1,22 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "TRANSFER_01",
+    "program": "UNIFORM_04",
+    "route": "TRANSFER",
+    "base_event": "E000236",
+    "base_revision": "git:d8b2e5c6df60e6cad4d61b07b05c3752df3a3321",
+    "executor": "codex",
+    "work_scope": [
+      "Polynomial tape preparation and total clocks",
+      "Finite combinations and width normalization",
+      "Uniform lower bound implications"
+    ]
+  },
+  "event_id": "E000242",
+  "created_at": "2026-12-31T00:09:00.086586+00:00",
+  "previous": "cd1b0d30a46f75d3125cd1d278d50ef47aca8f2dbe8ad7df050b9ab329568c58",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "7538449cfbafc555acdb036a477c72cb5904115b84194fadb776604db12079db"
+}

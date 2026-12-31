@@ -1,0 +1,49 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "CLOCKS_01",
+    "outcome": "succeeded",
+    "reason": "Finite rosters give a uniform obstruction on fixed verifier resources. Diagonals avoid P but the NP upper bound is missing and can fail for a zero-clock reorder.",
+    "next_question": "Can actual bounded simulations and pooling recover one separating NP language without an outer double negation?",
+    "result_revision": "git:d8b2e5c6df60e6cad4d61b07b05c3752df3a3321",
+    "artifacts": [
+      {
+        "path": "research/proofs/finite-windows.md",
+        "sha256": "f10475411c40b0e9ec63278bde2ee4f3b27de273dd9818d29a42fefdb190652c"
+      },
+      {
+        "path": "research/proofs/clocked-diagonals.md",
+        "sha256": "c0667a4e59f120d117d8ec4da812f28f51ac6cf1fa84a7ff03a8912984749bea"
+      },
+      {
+        "path": "research/records/2026-12-31-finite-windows.md",
+        "sha256": "15a449ea3732e435f3514be3121ecd6d504c76618f381697b6fe9ace6acb3e48"
+      },
+      {
+        "path": "verification/phase9-report.json",
+        "sha256": "ad5c84b329ed0ab7a57fa502acc1deb51a2acd98dd7939979831a67e2e1c4d58"
+      },
+      {
+        "path": "verification/phase9-all.json",
+        "sha256": "0f4cafe13261b88658aa8d4e9db92a25cdb023fd9020eddf2dcec8b7c7ff782d"
+      }
+    ],
+    "evidence": [
+      "E000212",
+      "E000213",
+      "E000214",
+      "E000215",
+      "E000216",
+      "E000217",
+      "E000218",
+      "E000219",
+      "E000220"
+    ]
+  },
+  "event_id": "E000233",
+  "created_at": "2026-12-31T00:08:38.402209+00:00",
+  "previous": "ed5c8870812f95ed578869608de75b214342300ff746e3c4b38988abe062e7f0",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "2f483f3d181db6986b53ebe9e56997b91b9dfc1bbdba7f4abf143f292e405faf"
+}

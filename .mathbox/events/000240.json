@@ -1,0 +1,22 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "CROSS_01",
+    "program": "UNIFORM_04",
+    "route": "CROSS",
+    "base_event": "E000236",
+    "base_revision": "git:d8b2e5c6df60e6cad4d61b07b05c3752df3a3321",
+    "executor": "codex",
+    "work_scope": [
+      "Cuts and accepting runs",
+      "One increasing language",
+      "Self-domination and P counterexamples"
+    ]
+  },
+  "event_id": "E000240",
+  "created_at": "2026-12-31T00:09:00.086489+00:00",
+  "previous": "c0a9156bf109e29219eea4e08e1b745b5b5db2c7d83e194264d09a2a62d90d25",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "6b86b68a4bdf21660813d58fc181218863ee10294984efe4b2002f6897a68d90"
+}
