@@ -1,0 +1,74 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "CROSS_LIMIT",
+    "kind": "proof",
+    "requires": [
+      "E000259",
+      "E000260",
+      "E000256"
+    ],
+    "summary": "Fix the outer witness bits, preserve matrix answers and prove an input-length verifier can ignore every witness. Compare at the same zero-width budget.",
+    "artifacts": [
+      {
+        "path": "PNP/PureLimitFixed.lean",
+        "sha256": "a4db44af7178efe51630ed7cfd198f08d7c8b75c3583ad3e4d32761087353d2f"
+      },
+      {
+        "path": "PNP/PureLimitWidth.lean",
+        "sha256": "b66a65ac7da91ffcbcb9e5791f3e3c1ea94cde22ee738c27db70eaad419ba933"
+      },
+      {
+        "path": "PNP/PureLimit.lean",
+        "sha256": "be1a541e235d95b900363d9113d5345efb6103a3984999273c7e508950f29f2e"
+      },
+      {
+        "path": "PNP/PureTriples.lean",
+        "sha256": "57d7b2a0475a2b1646360df5b2a0333a0829b1b5ee8d1b67c24852b3dac049d4"
+      },
+      {
+        "path": "PNP/PurePadPullback.lean",
+        "sha256": "ffa2cf0bee1c256ac81f4615c8b402398e9e5465026a1134afb05118b3b9611f"
+      },
+      {
+        "path": "research/proofs/crossing-matrices.md",
+        "sha256": "8346d2687ae4bce7d1fe8f03db864244801af020886ebfd63542375fa4c36dd6"
+      },
+      {
+        "path": "verification/phase10.json",
+        "sha256": "94f9de9a5fa13b018968297b107e04a3f53209e5876679ec79fb3b7e6b439fb2"
+      },
+      {
+        "path": "verification/phase10-report.json",
+        "sha256": "9cc3690e3e015175e8b2e4a6d69e3ac267bd7a1924485851790db89dddd02344"
+      },
+      {
+        "path": "verification/phase10-all.json",
+        "sha256": "aadb0109e1c3607ec6cee82249d482b585a363fad2fe6132f66b636f23625b22"
+      }
+    ],
+    "snapshot": {
+      "CROSS_LIMIT": 1,
+      "CROSS_PASTE": 1,
+      "CROSS_TIME": 1,
+      "CUT": 1,
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "PREPARE": 1,
+      "PROGRAM_LIFT": 1,
+      "ROWS": 1,
+      "SUBQUADRATIC": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000262",
+  "created_at": "2026-12-31T00:47:17.019431+00:00",
+  "previous": "6fd34f362ae9d9a7f6763c2c740a0399e265e5de17ea5dd8bf08879c35f61c92",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ccde2cb8bf07fe6e45236262efa91e909b216d6a668f156e8130eb8c86177bee"
+}

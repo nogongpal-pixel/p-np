@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000257",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked starting side, clamped moves at zero, true crossing order, absorbing halts and the elapsed time of mixed runs.",
+    "artifact": {
+      "path": "research/records/2026-12-31-window-witness.md",
+      "sha256": "077f95301dfdd9643a6d442d4124b8e53bd089e3251e19cbd6ab40ec69397d6f"
+    }
+  },
+  "event_id": "E000269",
+  "created_at": "2026-12-31T00:47:25.262642+00:00",
+  "previous": "320058b045e80d7b5734bc8ea34b904bf036656ea7bad5fc653d65b3a4755267",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "22f93072451e09bf36029f8e02f9430b9ba134c9bab17ea868203ca266d6b68b"
+}

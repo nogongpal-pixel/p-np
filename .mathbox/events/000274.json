@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000262",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked a single budget and ignored suffix. The self-domination counterargument uses width zero.",
+    "artifact": {
+      "path": "research/records/2026-12-31-window-witness.md",
+      "sha256": "077f95301dfdd9643a6d442d4124b8e53bd089e3251e19cbd6ab40ec69397d6f"
+    }
+  },
+  "event_id": "E000274",
+  "created_at": "2026-12-31T00:47:25.346719+00:00",
+  "previous": "d4d8e5a3329e9fc75a9420fda3d24b283c546b0e5bcbe8d456d1ce0b56eccf8e",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "24970490665a0ceb1b981b87e534eb7482c74ab90eb791facf95786cdd62c61b"
+}

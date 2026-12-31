@@ -1,0 +1,67 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "TAGGED",
+    "kind": "proof",
+    "requires": [
+      "E000080"
+    ],
+    "summary": "Prepend a bit, simulate the chosen branch with a shifted origin and remove the last witness bit.",
+    "artifacts": [
+      {
+        "path": "PNP/PureBranchView.lean",
+        "sha256": "001ca6826869fdb847967893cd97f342977663ff2ed0ca95e87a3835417ff397"
+      },
+      {
+        "path": "PNP/PureBranchWords.lean",
+        "sha256": "b42dbc41eaf95657be9bb4db11274be259371f060b129d8a37f7f246c6bbeebb"
+      },
+      {
+        "path": "PNP/PureBranchEdit.lean",
+        "sha256": "1ffc076ebdb6fec1f254fc80e181b0875c6ca57627bc497dcd1b6b9c675eab0d"
+      },
+      {
+        "path": "PNP/PureBranchInsert.lean",
+        "sha256": "2b2b25d02a210548ab5619cf479c837009f2004b4f610bedfced17eda03bb360"
+      },
+      {
+        "path": "PNP/PureBranchTrim.lean",
+        "sha256": "0e39339835f2e39157320d2f7bc350b7f43a2e1789adcd5679e8a398fb3e5c90"
+      },
+      {
+        "path": "PNP/PureBranchSwitch.lean",
+        "sha256": "ab4d49baf643cf2c35dd8859e5b59d685b0dbd7af00e27a766f5f11c45f4d921"
+      },
+      {
+        "path": "PNP/PureBranch.lean",
+        "sha256": "d6fb227c136e132cd5bf4535365dc56b259c3bbe5b49f689f0a66550a5a940b3"
+      },
+      {
+        "path": "research/proofs/window-witness.md",
+        "sha256": "b8a8b6baf8e3f6908d771f2ed5d39e072bc59e023a089d809758d4a94c814b9b"
+      },
+      {
+        "path": "verification/phase10.json",
+        "sha256": "94f9de9a5fa13b018968297b107e04a3f53209e5876679ec79fb3b7e6b439fb2"
+      },
+      {
+        "path": "verification/phase10-report.json",
+        "sha256": "9cc3690e3e015175e8b2e4a6d69e3ac267bd7a1924485851790db89dddd02344"
+      },
+      {
+        "path": "verification/phase10-all.json",
+        "sha256": "aadb0109e1c3607ec6cee82249d482b585a363fad2fe6132f66b636f23625b22"
+      }
+    ],
+    "snapshot": {
+      "MACHINE_SIM": 1,
+      "TAGGED": 1
+    }
+  },
+  "event_id": "E000263",
+  "created_at": "2026-12-31T00:47:17.029285+00:00",
+  "previous": "ccde2cb8bf07fe6e45236262efa91e909b216d6a668f156e8130eb8c86177bee",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "4a04f88d187d2b383eff5661145e5b3c9ba8582add3d24933ef14714d5097c85"
+}

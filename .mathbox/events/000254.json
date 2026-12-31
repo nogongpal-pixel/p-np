@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "GAP_WITNESS",
+    "statement": "Witness is equivalent to NoDomination, FiniteGap, BitGap, Obstruction and Persistent, as defined. It is also equivalent to the obstruction with exactly input-length certificates. PeqNP gives a single deterministic budget for every fixed e,k.",
+    "hypotheses": [],
+    "regime": "Constructive implications. Double negations internal to the definitions are retained. No separating budget asserted.",
+    "level": "Transfer.witness_iff_obstruction, linear_iff, all_pass",
+    "dependencies": [
+      "ONE_LANGUAGE",
+      "WINDOW_TAILS"
+    ]
+  },
+  "event_id": "E000254",
+  "created_at": "2026-12-31T00:47:16.779225+00:00",
+  "previous": "611915203affedb8d65478f1c32a5bf9ee762588fad3485237f3f3a95dd8af61",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "f41939f3a4e63d01c84c1c913e73c8adfd51599db5fbbd172553698651f164f3"
+}

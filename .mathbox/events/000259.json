@@ -1,0 +1,63 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "SUBQUADRATIC",
+    "kind": "proof",
+    "requires": [
+      "E000258",
+      "E000217"
+    ],
+    "summary": "Cover the cap by a power of two and take one sufficiently large input length, then restrict every wider window to it.",
+    "artifacts": [
+      {
+        "path": "PNP/PureCrossQuadratic.lean",
+        "sha256": "5d50d2f1ebdfb81191342b1ab53b70f7b0c09b25f27ae12acbcfcc9ad68ef665"
+      },
+      {
+        "path": "PNP/PureCrossResistant.lean",
+        "sha256": "de33db9c1aa8e9714d5f68ad77dd106cd70120a40930da27d5e4cf165dff4554"
+      },
+      {
+        "path": "PNP/PureCrossVerify.lean",
+        "sha256": "ce028bbbbd974953f13f64f03243ab4d81c78c07256dacc2dc09f59755bccfc6"
+      },
+      {
+        "path": "research/proofs/crossing-matrices.md",
+        "sha256": "8346d2687ae4bce7d1fe8f03db864244801af020886ebfd63542375fa4c36dd6"
+      },
+      {
+        "path": "verification/phase10.json",
+        "sha256": "94f9de9a5fa13b018968297b107e04a3f53209e5876679ec79fb3b7e6b439fb2"
+      },
+      {
+        "path": "verification/phase10-report.json",
+        "sha256": "9cc3690e3e015175e8b2e4a6d69e3ac267bd7a1924485851790db89dddd02344"
+      },
+      {
+        "path": "verification/phase10-all.json",
+        "sha256": "aadb0109e1c3607ec6cee82249d482b585a363fad2fe6132f66b636f23625b22"
+      }
+    ],
+    "snapshot": {
+      "CROSS_PASTE": 1,
+      "CROSS_TIME": 1,
+      "CUT": 1,
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "PROGRAM_LIFT": 1,
+      "ROWS": 1,
+      "SUBQUADRATIC": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000259",
+  "created_at": "2026-12-31T00:47:16.972279+00:00",
+  "previous": "3939c691955b017b27ef99b0e2cf5ef642ccadf2f7cd3a98dd8c489a551ffbf6",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3110d94c96c5446c820feccdab2c2bbcd2ae19fcc87a0de2bc118cebfebc491d"
+}

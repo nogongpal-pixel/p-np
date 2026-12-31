@@ -1,0 +1,74 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "CROSS_TIME",
+    "kind": "proof",
+    "requires": [
+      "E000256",
+      "E000257"
+    ],
+    "summary": "Each cut injects diagonal words into histories. Sum the exceptions over 54(k+1) cuts, and charge every crossing. A right half retains its certificate.",
+    "artifacts": [
+      {
+        "path": "PNP/PureCrossCountWords.lean",
+        "sha256": "cf5aaec23b0cae31be0a336a5d74b2c11200faeb75ed272b36280d40dd354d48"
+      },
+      {
+        "path": "PNP/PureCrossCountUnion.lean",
+        "sha256": "71e1fc760b34a548c9c42cdb3cb917bc09e4e3047da43995d322cc8e144c5592"
+      },
+      {
+        "path": "PNP/PureCrossCountShort.lean",
+        "sha256": "fba47fb29873d66b139aac47a9f0de8d5a1479440fc26946be32409233ae7659"
+      },
+      {
+        "path": "PNP/PureCrossCount.lean",
+        "sha256": "9ef37c31f3c5add9f855709f35a44a496d02f5af9b64368044e21b3e1844b897"
+      },
+      {
+        "path": "PNP/PureCrossBound.lean",
+        "sha256": "c63077797710c592c0471c0c0d57230eda83a196f6cc3f7e857ffd8762fb4683"
+      },
+      {
+        "path": "PNP/PureCrossQuadratic.lean",
+        "sha256": "5d50d2f1ebdfb81191342b1ab53b70f7b0c09b25f27ae12acbcfcc9ad68ef665"
+      },
+      {
+        "path": "PNP/PureCrossVerify.lean",
+        "sha256": "ce028bbbbd974953f13f64f03243ab4d81c78c07256dacc2dc09f59755bccfc6"
+      },
+      {
+        "path": "research/proofs/crossing-matrices.md",
+        "sha256": "8346d2687ae4bce7d1fe8f03db864244801af020886ebfd63542375fa4c36dd6"
+      },
+      {
+        "path": "verification/phase10.json",
+        "sha256": "94f9de9a5fa13b018968297b107e04a3f53209e5876679ec79fb3b7e6b439fb2"
+      },
+      {
+        "path": "verification/phase10-report.json",
+        "sha256": "9cc3690e3e015175e8b2e4a6d69e3ac267bd7a1924485851790db89dddd02344"
+      },
+      {
+        "path": "verification/phase10-all.json",
+        "sha256": "aadb0109e1c3607ec6cee82249d482b585a363fad2fe6132f66b636f23625b22"
+      }
+    ],
+    "snapshot": {
+      "CROSS_PASTE": 1,
+      "CROSS_TIME": 1,
+      "CUT": 1,
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "PROGRAM_LIFT": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1
+    }
+  },
+  "event_id": "E000258",
+  "created_at": "2026-12-31T00:47:16.924549+00:00",
+  "previous": "743661a58ea3031ee65014275757fe9eff308ed3836baff94b8144cf155a5ff1",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3939c691955b017b27ef99b0e2cf5ef642ccadf2f7cd3a98dd8c489a551ffbf6"
+}

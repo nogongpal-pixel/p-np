@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "PREPARE",
+    "statement": "Any polynomial-time test on an input followed by a polynomial-length block of one fixed tape symbol admits a polynomial-time decision on the ordinary input.",
+    "hypotheses": [],
+    "regime": "Charged preparation, left-clamped tape, empty words allowed.",
+    "level": "Pad.pullback",
+    "dependencies": [
+      "MACHINE_SIM"
+    ]
+  },
+  "event_id": "E000248",
+  "created_at": "2026-12-31T00:47:16.779094+00:00",
+  "previous": "237bf3a17abd8d87b952bd325bf9fcd319f1ef76632ee692e715736f5867f7a5",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8dd59429652bac4004a81503f2f0384bd49b3f8998d977cb16531ce992aa647c"
+}

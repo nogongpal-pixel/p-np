@@ -17,6 +17,11 @@ P ≠ NP가 따라옵니다. 단조 회로나 NOT 게이트가 제한된 회로�
 
 ## 확인한 내용
 
+- [고정된 한 언어와 유한 검사의 동치](research/records/2026-12-31-window-witness.md)는
+  검증기 목록 전체를 하나의 NP 언어에 담아 양방향을 증명합니다.
+  [한 테이프 이차 시간 하한](research/proofs/crossing-matrices.md)을 만족하는 P 언어도 확인했습니다.
+  [부정 수와 증인 지지집합](research/proofs/existential-inversions.md)의 정확한 기준은 총 크기 제한이 없는 경우입니다.
+
 - [유한 범위 검사의 분리 조건](research/records/2026-12-31-finite-windows.md)에서 검증기 자원과 증인 길이 함수를
   고정한 채 모든 판정기 자원 한계에 대해 유한한 반례를 얻으면 P ≠ NP가 따라옴을 보였습니다.
   [검사식](research/proofs/finite-windows.md)의 양화 순서가 중요합니다.

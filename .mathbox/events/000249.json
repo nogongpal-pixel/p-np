@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "UNIFORM_LIFT",
+    "statement": "Any NP language embeds in one increasing NP target with input-length certificates and both comparison matrices, preserving decision and circuit upper bounds in the reverse direction.",
+    "hypotheses": [],
+    "regime": "One fixed decider per language. Triple encoding with polynomial size.",
+    "level": "Transfer.transfer, restricted and target_witness",
+    "dependencies": [
+      "TRIANGLE",
+      "PREPARE"
+    ]
+  },
+  "event_id": "E000249",
+  "created_at": "2026-12-31T00:47:16.779116+00:00",
+  "previous": "8dd59429652bac4004a81503f2f0384bd49b3f8998d977cb16531ce992aa647c",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "2679fe73e36b93c267eb54ead8856f3a055bc21cfcbdf9a3b7989308a4cf3438"
+}

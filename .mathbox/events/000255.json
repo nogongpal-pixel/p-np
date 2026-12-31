@@ -1,0 +1,65 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "PROJECTION_EXACT",
+    "kind": "proof",
+    "requires": [
+      "E000209",
+      "E000210",
+      "E000211"
+    ],
+    "summary": "Iterate positive and negative upward closures, group by reverse labels, bisect the ordered levels. A linear-time language realizes worst budgets.",
+    "artifacts": [
+      {
+        "path": "PNP/PureProjectionCones.lean",
+        "sha256": "e7bbc5b5f73b8ad08d8eeb3e75c3cf6ced97454f038168ceb129e831a5e6f8a4"
+      },
+      {
+        "path": "PNP/PureProjectionChain.lean",
+        "sha256": "26272589e2282cec396423745a4b937155ef9b83c4d0fe784e2c557266869940"
+      },
+      {
+        "path": "PNP/PureProjectionGroup.lean",
+        "sha256": "e120d849f85fdf38ed4e6959e6fdb21d11649769b308d352e78d58c4104d5f8f"
+      },
+      {
+        "path": "PNP/PureProjection.lean",
+        "sha256": "c367ea9aaad14b84c2a348d987c0db88c68f8bd938083982908c651c041a90fb"
+      },
+      {
+        "path": "research/proofs/existential-inversions.md",
+        "sha256": "90a513b70e333e51ff937d09910debb087655045c882c98f621aefde3edd32d9"
+      },
+      {
+        "path": "verification/phase10.json",
+        "sha256": "94f9de9a5fa13b018968297b107e04a3f53209e5876679ec79fb3b7e6b439fb2"
+      },
+      {
+        "path": "verification/phase10-report.json",
+        "sha256": "9cc3690e3e015175e8b2e4a6d69e3ac267bd7a1924485851790db89dddd02344"
+      },
+      {
+        "path": "verification/phase10-all.json",
+        "sha256": "aadb0109e1c3607ec6cee82249d482b585a363fad2fe6132f66b636f23625b22"
+      }
+    ],
+    "snapshot": {
+      "BLOCK_DROPS": 1,
+      "CUT": 1,
+      "MACHINE_SIM": 1,
+      "PIN_WIDTH": 1,
+      "PROFILE_LIMIT": 1,
+      "PROGRAM_LIFT": 1,
+      "PROJECTION_EXACT": 1,
+      "RANK_OR_PAIR": 1,
+      "TEST_MODEL": 1,
+      "WIDTH_DROP": 1
+    }
+  },
+  "event_id": "E000255",
+  "created_at": "2026-12-31T00:47:16.863629+00:00",
+  "previous": "f41939f3a4e63d01c84c1c913e73c8adfd51599db5fbbd172553698651f164f3",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "4d2182be6fb347ce06dc81bd20548595da17c4f44e1976810ce61675cfb6496e"
+}

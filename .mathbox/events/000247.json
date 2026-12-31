@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "SUBQUADRATIC",
+    "statement": "A fixed increasing NP language with certificates of width n defeats each fixed opponent of time o(n^2) on every sufficiently late window. Subquadratic verification time in terms of the unextended length is excluded too.",
+    "hypotheses": [],
+    "regime": "One-tape machines, fixed caps for the asymptotic statement.",
+    "level": "Bounds.partial_gap and verifier_tail",
+    "dependencies": [
+      "CROSS_TIME",
+      "WINDOW_BITS"
+    ]
+  },
+  "event_id": "E000247",
+  "created_at": "2026-12-31T00:47:16.779069+00:00",
+  "previous": "e3e4b51213feeeb2d203b8ddeda06409fa6659e0a454c1cc91ba1bcbdb7a13a2",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "237bf3a17abd8d87b952bd325bf9fcd319f1ef76632ee692e715736f5867f7a5"
+}

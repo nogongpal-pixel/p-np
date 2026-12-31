@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000266",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked the exact quantifier order and retention of the internal negations. The argument gives no witness of the open gap.",
+    "artifact": {
+      "path": "research/records/2026-12-31-window-witness.md",
+      "sha256": "077f95301dfdd9643a6d442d4124b8e53bd089e3251e19cbd6ab40ec69397d6f"
+    }
+  },
+  "event_id": "E000278",
+  "created_at": "2026-12-31T00:47:25.387752+00:00",
+  "previous": "7f70d0fa4626a0149f0a7b997c62cabd13ba33d31cebec3ec022b289b1fea366",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "bc52821710848abb15a101f9db51a245f5ba6ebed6771eecc02da6bd0ba1b2ed"
+}

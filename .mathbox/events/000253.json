@@ -1,0 +1,22 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "ONE_LANGUAGE",
+    "statement": "For each verifier frame and polynomial width, one increasing NP language with width n supplies a common deterministic frame for every locally valid row if that language belongs to P.",
+    "hypotheses": [],
+    "regime": "Entire verifier roster. Each entry is observed even on invalid clocks.",
+    "level": "Transfer.merge, pool and test_language",
+    "dependencies": [
+      "TAGGED",
+      "UNIFORM_LIFT",
+      "CLOCK_TOTAL",
+      "WINDOW_BITS"
+    ]
+  },
+  "event_id": "E000253",
+  "created_at": "2026-12-31T00:47:16.779202+00:00",
+  "previous": "b76e4cdd5db92c1c4730e320e53f87dc97e4201a85cab43d4c00d5a65da277e0",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "611915203affedb8d65478f1c32a5bf9ee762588fad3485237f3f3a95dd8af61"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000261",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked the width sequence, the uniform reverse direction and the separate size implication.",
+    "artifact": {
+      "path": "research/records/2026-12-31-window-witness.md",
+      "sha256": "077f95301dfdd9643a6d442d4124b8e53bd089e3251e19cbd6ab40ec69397d6f"
+    }
+  },
+  "event_id": "E000273",
+  "created_at": "2026-12-31T00:47:25.337355+00:00",
+  "previous": "eff6d51bbf9b8dc130e7e2fcd0a9b5cfc6a2efe72b0be9eb5fbb9de9a1b0fc31",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "d4d8e5a3329e9fc75a9420fda3d24b283c546b0e5bcbe8d456d1ce0b56eccf8e"
+}

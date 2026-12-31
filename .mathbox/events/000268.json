@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000256",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked the input dimensions and the same verifier on both strict and weak matrices at all lengths.",
+    "artifact": {
+      "path": "research/records/2026-12-31-window-witness.md",
+      "sha256": "077f95301dfdd9643a6d442d4124b8e53bd089e3251e19cbd6ab40ec69397d6f"
+    }
+  },
+  "event_id": "E000268",
+  "created_at": "2026-12-31T00:47:25.253551+00:00",
+  "previous": "986243b0ace173c81b79036d3c759983e587df53b5662c276f8f21bd02e9c7f8",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "320058b045e80d7b5734bc8ea34b904bf036656ea7bad5fc653d65b3a4755267"
+}

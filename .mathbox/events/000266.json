@@ -1,0 +1,75 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "GAP_WITNESS",
+    "kind": "proof",
+    "requires": [
+      "E000265",
+      "E000218"
+    ],
+    "summary": "Extract one language from any failure of domination. In the other direction normalize the width of a separating language before using the fixed-language criterion.",
+    "artifacts": [
+      {
+        "path": "PNP/PureClockClosure.lean",
+        "sha256": "47f440692f2797a2a411b44eeafb4d4797d85b1e4e77a858a89c775505b91947"
+      },
+      {
+        "path": "PNP/PureGapWitness.lean",
+        "sha256": "16b8d9a89a229cd3dac9e6c58c038827f3eb7144d98a205e9346a4d70efb8120"
+      },
+      {
+        "path": "PNP/PurePadClosure.lean",
+        "sha256": "9a87d539f175d66ccbb618cb7a5c24cca1091eaea0b280f011548ec8e899e87d"
+      },
+      {
+        "path": "PNP/PureWindowBudget.lean",
+        "sha256": "1d72e32b6da2cda537691a6a803e9b5ee6f199be05c9bc1f8c93e1102c0c7ef4"
+      },
+      {
+        "path": "PNP/PureWindowSpan.lean",
+        "sha256": "56df4546de334b4b5ba13108dafbc036ed6dca361d3528e5c52ca701a0d79b23"
+      },
+      {
+        "path": "research/proofs/window-witness.md",
+        "sha256": "b8a8b6baf8e3f6908d771f2ed5d39e072bc59e023a089d809758d4a94c814b9b"
+      },
+      {
+        "path": "verification/phase10.json",
+        "sha256": "94f9de9a5fa13b018968297b107e04a3f53209e5876679ec79fb3b7e6b439fb2"
+      },
+      {
+        "path": "verification/phase10-report.json",
+        "sha256": "9cc3690e3e015175e8b2e4a6d69e3ac267bd7a1924485851790db89dddd02344"
+      },
+      {
+        "path": "verification/phase10-all.json",
+        "sha256": "aadb0109e1c3607ec6cee82249d482b585a363fad2fe6132f66b636f23625b22"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_TOTAL": 1,
+      "CUT": 1,
+      "GAP_WITNESS": 1,
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "ONE_LANGUAGE": 1,
+      "PREPARE": 1,
+      "PROGRAM_LIFT": 1,
+      "ROWS": 1,
+      "TAGGED": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1,
+      "UNIFORM_LIFT": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1,
+      "WINDOW_TAILS": 1
+    }
+  },
+  "event_id": "E000266",
+  "created_at": "2026-12-31T00:47:17.091101+00:00",
+  "previous": "b027967a415358e66062c46cdcd7e587fb05c6300bdf9d9bd110190de5b0093d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "43e32aa72623de751a767354cf3015c7699f391f52906963edd5259b49afdfba"
+}

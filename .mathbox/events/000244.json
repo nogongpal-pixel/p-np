@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "TRIANGLE",
+    "statement": "Every NP language embeds in an increasing NP language with width n and strict and weak comparison matrices on N=108(k+1) bits. Small circuits transfer to the source.",
+    "hypotheses": [],
+    "regime": "Three applications of the monotone lift. Source certificate length polynomial p gives coded size 108(n+p(n)).",
+    "level": "Triangle.fixed_target, Bounds.exact_width",
+    "dependencies": [
+      "LIFT_MACHINE",
+      "PROGRAM_LIFT"
+    ]
+  },
+  "event_id": "E000244",
+  "created_at": "2026-12-31T00:47:16.778974+00:00",
+  "previous": "903a85984086ef16f030475907a7858da47d6beb498d66e6363d0473c71fbd15",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "aced5683bf4df339720c2ce60ad88587c8dc6d08fc48172147e578a8fc4e305a"
+}

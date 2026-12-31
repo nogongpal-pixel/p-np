@@ -1,0 +1,59 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "CROSS_PASTE",
+    "kind": "proof",
+    "requires": [
+      "E000080"
+    ],
+    "summary": "Follow alternate sides and combine actual pieces of paths, ignoring elapsed-time differences.",
+    "artifacts": [
+      {
+        "path": "PNP/PureCrossPath.lean",
+        "sha256": "dc781057d82d6b721bb2bb697b703f65cd48827c84b8bd0839525aaa0e3a82c0"
+      },
+      {
+        "path": "PNP/PureCrossPiece.lean",
+        "sha256": "5b99c3113ab8a106e3c21e75aaaff334d66848145cd2d8d45c79538fff80fa21"
+      },
+      {
+        "path": "PNP/PureCrossJoin.lean",
+        "sha256": "dc133b96e1676cfdae7b9c67201e70cfb169027971a6621e9db6418c609ae70b"
+      },
+      {
+        "path": "PNP/PureCrossSplice.lean",
+        "sha256": "c9342348bf4b833040fc19f8e9f40cdd09f441df5b14761af28e9a883d9b3db4"
+      },
+      {
+        "path": "PNP/PureCross.lean",
+        "sha256": "b5a12432650f76c17f265f0681d51851ee1497065540a90e07da172366c38da6"
+      },
+      {
+        "path": "research/proofs/crossing-matrices.md",
+        "sha256": "8346d2687ae4bce7d1fe8f03db864244801af020886ebfd63542375fa4c36dd6"
+      },
+      {
+        "path": "verification/phase10.json",
+        "sha256": "94f9de9a5fa13b018968297b107e04a3f53209e5876679ec79fb3b7e6b439fb2"
+      },
+      {
+        "path": "verification/phase10-report.json",
+        "sha256": "9cc3690e3e015175e8b2e4a6d69e3ac267bd7a1924485851790db89dddd02344"
+      },
+      {
+        "path": "verification/phase10-all.json",
+        "sha256": "aadb0109e1c3607ec6cee82249d482b585a363fad2fe6132f66b636f23625b22"
+      }
+    ],
+    "snapshot": {
+      "CROSS_PASTE": 1,
+      "MACHINE_SIM": 1
+    }
+  },
+  "event_id": "E000257",
+  "created_at": "2026-12-31T00:47:16.897042+00:00",
+  "previous": "f31b3593d2da21225ce2b0d4b7f45755575dfef2e27372a81bea2141df8628f2",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "743661a58ea3031ee65014275757fe9eff308ed3836baff94b8144cf155a5ff1"
+}

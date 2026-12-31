@@ -1,0 +1,79 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "PREPARE",
+    "kind": "proof",
+    "requires": [
+      "E000080"
+    ],
+    "summary": "Build the prefix by polynomial evaluation with finite coefficients. Rewind and simulate with preserved cells.",
+    "artifacts": [
+      {
+        "path": "PNP/PurePad.lean",
+        "sha256": "3bf07af262da4f77cb55e0e62e2de4c32cd576956fb2e587527ad58bc7c3fe15"
+      },
+      {
+        "path": "PNP/PurePadStep.lean",
+        "sha256": "580eb9f2c72ce9454b8737ad4ebf5baab83691b9ffa57bc9650e0737289eb9c4"
+      },
+      {
+        "path": "PNP/PurePadSeed.lean",
+        "sha256": "2adbb879e3dd96b50d535e82f461ca0e33ce70fbce16b4daa34725646437a32d"
+      },
+      {
+        "path": "PNP/PurePadWalk.lean",
+        "sha256": "746ab11f8257b0963fc9a3959428c2d4250d0afb4843fedb0ed5bf1393aa0f65"
+      },
+      {
+        "path": "PNP/PurePadTable.lean",
+        "sha256": "795f91124d1a06dcff7a91d76438290c3a1007e2959f8b73cc1401436a43bfa8"
+      },
+      {
+        "path": "PNP/PurePadTape.lean",
+        "sha256": "86ff4c7068f3a5ffe07dfe340939140480731d1384bfeccd01ac0b44e706226c"
+      },
+      {
+        "path": "PNP/PurePadVisit.lean",
+        "sha256": "1d1816a8cc4ae30c33e4402e6f93e3b5bf409d74b290066e0f70aba034359420"
+      },
+      {
+        "path": "PNP/PurePadRounds.lean",
+        "sha256": "8f612fdc27fbf70350df3d03b89208698cd8f520de7ece426557a90b3d8660de"
+      },
+      {
+        "path": "PNP/PurePadPolynomial.lean",
+        "sha256": "3c892dbe2b8330e0cb46049718ec3966bf15acfcd47f548fbc324738cc2f1593"
+      },
+      {
+        "path": "PNP/PurePadPullback.lean",
+        "sha256": "ffa2cf0bee1c256ac81f4615c8b402398e9e5465026a1134afb05118b3b9611f"
+      },
+      {
+        "path": "research/proofs/window-witness.md",
+        "sha256": "b8a8b6baf8e3f6908d771f2ed5d39e072bc59e023a089d809758d4a94c814b9b"
+      },
+      {
+        "path": "verification/phase10.json",
+        "sha256": "94f9de9a5fa13b018968297b107e04a3f53209e5876679ec79fb3b7e6b439fb2"
+      },
+      {
+        "path": "verification/phase10-report.json",
+        "sha256": "9cc3690e3e015175e8b2e4a6d69e3ac267bd7a1924485851790db89dddd02344"
+      },
+      {
+        "path": "verification/phase10-all.json",
+        "sha256": "aadb0109e1c3607ec6cee82249d482b585a363fad2fe6132f66b636f23625b22"
+      }
+    ],
+    "snapshot": {
+      "MACHINE_SIM": 1,
+      "PREPARE": 1
+    }
+  },
+  "event_id": "E000260",
+  "created_at": "2026-12-31T00:47:16.984642+00:00",
+  "previous": "3110d94c96c5446c820feccdab2c2bbcd2ae19fcc87a0de2bc118cebfebc491d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ee8b9eb7bbf22e38da858f93a4557611102a68af5825daccd26c6d1a1fad4713"
+}

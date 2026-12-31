@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "CLOCK_TOTAL",
+    "statement": "The acceptance bit of any machine after a polynomial number of transitions defines a P language, even when the original machine does not halt. Every fixed entry therefore yields a total width-q verification relation.",
+    "hypotheses": [],
+    "regime": "Any natural polynomial clock. To conclude NP require polynomial q.",
+    "level": "Pad.total, Transfer.clocked and shown_np",
+    "dependencies": [
+      "PREPARE",
+      "ROWS"
+    ]
+  },
+  "event_id": "E000252",
+  "created_at": "2026-12-31T00:47:16.779181+00:00",
+  "previous": "fe17f89cff79bb98a4e5847696242e1bddf4665910feb58718ce10c9f8124ba9",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "b76e4cdd5db92c1c4730e320e53f87dc97e4201a85cab43d4c00d5a65da277e0"
+}

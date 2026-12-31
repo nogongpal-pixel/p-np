@@ -1,0 +1,72 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "TRIANGLE",
+    "kind": "proof",
+    "requires": [
+      "E000133",
+      "E000135"
+    ],
+    "summary": "Use two more applications with the current length as width. Force opposite comparisons in the left and right input portions independently of the initial verifier.",
+    "artifacts": [
+      {
+        "path": "PNP/PureTriangleLift.lean",
+        "sha256": "4d773b5cac45b7638e2919dc7942e620c9b5edf2d1e63ad4bc84faedd42d13e9"
+      },
+      {
+        "path": "PNP/PureTriangleData.lean",
+        "sha256": "36221538a771c31c15a7120e8b71fcd9f3ed752759bc1fca319923fa02d53692"
+      },
+      {
+        "path": "PNP/PureTriangleRead.lean",
+        "sha256": "7c6dcb80c190eba8ed6ecae8bbcd2427b1d0bb175f89cf4f32ee62b33f01d615"
+      },
+      {
+        "path": "PNP/PureTriangleLex.lean",
+        "sha256": "a64fb6834cdc605a7640a979da8aff55acaebd19212d09684936a9003dcae9b4"
+      },
+      {
+        "path": "PNP/PureTrianglePins.lean",
+        "sha256": "1090255d563a7ec5e77b70ac9fbce4e8928cd58a671fc641977e78217f846a4f"
+      },
+      {
+        "path": "PNP/PureTriangle.lean",
+        "sha256": "80635e81e262d096814fb958b167584b841056603c090051f11a5c49140fee66"
+      },
+      {
+        "path": "PNP/PureCrossResistant.lean",
+        "sha256": "de33db9c1aa8e9714d5f68ad77dd106cd70120a40930da27d5e4cf165dff4554"
+      },
+      {
+        "path": "research/proofs/crossing-matrices.md",
+        "sha256": "8346d2687ae4bce7d1fe8f03db864244801af020886ebfd63542375fa4c36dd6"
+      },
+      {
+        "path": "verification/phase10.json",
+        "sha256": "94f9de9a5fa13b018968297b107e04a3f53209e5876679ec79fb3b7e6b439fb2"
+      },
+      {
+        "path": "verification/phase10-report.json",
+        "sha256": "9cc3690e3e015175e8b2e4a6d69e3ac267bd7a1924485851790db89dddd02344"
+      },
+      {
+        "path": "verification/phase10-all.json",
+        "sha256": "aadb0109e1c3607ec6cee82249d482b585a363fad2fe6132f66b636f23625b22"
+      }
+    ],
+    "snapshot": {
+      "CUT": 1,
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "PROGRAM_LIFT": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1
+    }
+  },
+  "event_id": "E000256",
+  "created_at": "2026-12-31T00:47:16.887784+00:00",
+  "previous": "4d2182be6fb347ce06dc81bd20548595da17c4f44e1976810ce61675cfb6496e",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "f31b3593d2da21225ce2b0d4b7f45755575dfef2e27372a81bea2141df8628f2"
+}

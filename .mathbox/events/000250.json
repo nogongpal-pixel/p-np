@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "CROSS_LIMIT",
+    "statement": "A single increasing P language realizes both comparison matrices, resistance and partial gaps for widths zero and n under one common budget. A uniform upgrade to all opponents fails at width zero.",
+    "hypotheses": [],
+    "regime": "Budget domination of itself is proved at zero width.",
+    "level": "Limit.simultaneous and no_upgrade",
+    "dependencies": [
+      "SUBQUADRATIC",
+      "PREPARE",
+      "TRIANGLE"
+    ]
+  },
+  "event_id": "E000250",
+  "created_at": "2026-12-31T00:47:16.779138+00:00",
+  "previous": "2679fe73e36b93c267eb54ead8856f3a055bc21cfcbdf9a3b7989308a4cf3438",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ac5b9b341e0e9988bc4bcb70050f1c05e2bdd5ee48e8a56a273e84b3b9bc7226"
+}
