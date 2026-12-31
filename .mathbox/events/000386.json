@@ -1,0 +1,21 @@
+{
+  "type": "route",
+  "actor": "codex",
+  "payload": {
+    "id": "LENGTH",
+    "claim": "P_NE_NP",
+    "mechanism": "Use the total length to identify the description, width and padding when projecting onto an unchanged prefix.",
+    "question": "Can a single verifier express every NP language with only the witness polynomial changing?",
+    "discriminator": "Include a control for the order of polynomial and running-time choices.",
+    "success": "Prove the universal characterization, including overhead and constant-width limits.",
+    "failure": "Find conflicting uses of an indistinguishable split or unbounded resource on malformed input.",
+    "prerequisites": [],
+    "gain": 4,
+    "cost": 4
+  },
+  "event_id": "E000386",
+  "created_at": "2026-12-31T02:38:44.326625+00:00",
+  "previous": "5f9305c3bee4d0d20f47c416d8e01996e0d5498b69fedd26f04ad5baf7844163",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8823e044acca905d2b2721080f0c3ec13037ec705b0e0ed728f37dde82d82e93"
+}

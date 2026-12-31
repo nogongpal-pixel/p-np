@@ -1,0 +1,23 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "ANTI_01",
+    "program": "UNIFORM_04",
+    "route": "ANTI",
+    "base_event": "E000383",
+    "base_revision": "git:1ad8721c5959d7d539032de1afd43be262d7129c",
+    "executor": "codex",
+    "work_scope": [
+      "Fixed NP language",
+      "Obstruction on self-inputs",
+      "Implementation changes",
+      "Cover condition"
+    ]
+  },
+  "event_id": "E000391",
+  "created_at": "2026-12-31T02:38:44.327007+00:00",
+  "previous": "88f44206bad149443cf1b040e5f8d927ee1b35c24c5ba85ae6a6528923b1a259",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3f206cf5599c74c771594d66a004f09d29ea6d89e66de87e599900a99806845a"
+}

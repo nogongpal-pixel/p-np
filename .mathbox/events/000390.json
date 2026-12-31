@@ -1,0 +1,21 @@
+{
+  "type": "route",
+  "actor": "codex",
+  "payload": {
+    "id": "ANTI",
+    "claim": "P_NE_NP",
+    "mechanism": "Use a fixed linear horizon and inductive overapproximations that rule out accepting heads on rejecting inputs.",
+    "question": "Can one NP projection universally exclude short local proofs on some inputs while some P implementations also fail?",
+    "discriminator": "Vary the behavior of unreachable states while holding actual trajectories fixed.",
+    "success": "Prove the restricted lower bound for every decider of a fixed language and test invariance under implementation changes.",
+    "failure": "Locate a gap between the invariant condition and actual computation.",
+    "prerequisites": [],
+    "gain": 5,
+    "cost": 5
+  },
+  "event_id": "E000390",
+  "created_at": "2026-12-31T02:38:44.326961+00:00",
+  "previous": "670e648401e3eed56dfe0a704dd98a829cc009b367bbb835bc0f55fd8a9987e0",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "88f44206bad149443cf1b040e5f8d927ee1b35c24c5ba85ae6a6528923b1a259"
+}

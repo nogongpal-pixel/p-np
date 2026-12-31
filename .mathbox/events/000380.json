@@ -1,0 +1,42 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "WIDTH_01",
+    "outcome": "succeeded",
+    "reason": "The threshold over polynomial widths is exact, including a single pruned complete language at all roomy lengths and a unique shift forcing the extension property.",
+    "next_question": "Can the input be left unchanged when representing every NP language using one verifier and varying the width polynomial?",
+    "result_revision": "git:1ad8721c5959d7d539032de1afd43be262d7129c",
+    "artifacts": [
+      {
+        "path": "research/proofs/width-threshold.md",
+        "sha256": "ba684104eeed5081177b98dab0fc7552af203b8d229c51cedb00cad37d905e4c"
+      },
+      {
+        "path": "research/records/2026-12-31-certificate-width.md",
+        "sha256": "ce725f6badb397a4bd6ece72f636326a9b618f8d01c5d5c2a3cf1640ff608c0f"
+      },
+      {
+        "path": "verification/phase12-report.json",
+        "sha256": "7e45f80b60a818f404c428ddabef980b42f4296a2492029262687ecd1b5057f8"
+      },
+      {
+        "path": "verification/phase12-all.json",
+        "sha256": "e96c0d5a7d3a12b2ca369dfb5f7decec1b2843fe92494c7c63bd056bcba92672"
+      }
+    ],
+    "evidence": [
+      "E000357",
+      "E000358",
+      "E000359",
+      "E000360",
+      "E000361",
+      "E000362"
+    ]
+  },
+  "event_id": "E000380",
+  "created_at": "2026-12-31T02:37:01.175381+00:00",
+  "previous": "8313272f3a45c78cd5caaa5e7958ab001854be25ad14556bef761dcfc77c2d7b",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "9a5d19d64a8ae0e7108a135d05f4fcb277c8eb4870757a9159ff7622ba17ade1"
+}

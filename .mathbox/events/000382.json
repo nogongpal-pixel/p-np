@@ -1,0 +1,38 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "SCHEMA_01",
+    "outcome": "succeeded",
+    "reason": "The extra address condition preserves completeness and packet acceptance. The languages differ already on a three-bit main word.",
+    "next_question": "What circuit lower bound on addressable run records would follow from the equality of P and NP?",
+    "result_revision": "git:1ad8721c5959d7d539032de1afd43be262d7129c",
+    "artifacts": [
+      {
+        "path": "research/proofs/strict-addresses.md",
+        "sha256": "1b3cecb57aa2b807149b5901ee6e0587d6b1c62f4ad109550c3643aa66256b8f"
+      },
+      {
+        "path": "research/records/2026-12-31-certificate-width.md",
+        "sha256": "ce725f6badb397a4bd6ece72f636326a9b618f8d01c5d5c2a3cf1640ff608c0f"
+      },
+      {
+        "path": "verification/phase12-report.json",
+        "sha256": "7e45f80b60a818f404c428ddabef980b42f4296a2492029262687ecd1b5057f8"
+      },
+      {
+        "path": "verification/phase12-all.json",
+        "sha256": "e96c0d5a7d3a12b2ca369dfb5f7decec1b2843fe92494c7c63bd056bcba92672"
+      }
+    ],
+    "evidence": [
+      "E000363",
+      "E000364"
+    ]
+  },
+  "event_id": "E000382",
+  "created_at": "2026-12-31T02:37:11.831591+00:00",
+  "previous": "3ffb9d4de4f5e36d8fad2b2552e55a6a0345646543e5587ef63c4a44b83b0828",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "27e012e7d3b6aa919ff43b4782f37ff6f8a965a36eaec194760c6a561886814e"
+}

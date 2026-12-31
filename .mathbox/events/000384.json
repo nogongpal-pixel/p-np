@@ -1,0 +1,21 @@
+{
+  "type": "route",
+  "actor": "codex",
+  "payload": {
+    "id": "TRACE",
+    "claim": "P_NE_NP",
+    "mechanism": "Bound descriptions of circuits for positive records and put local violations in an opposing block. Transfer a diagonal failure back to the bit graph of a real exponential-time run.",
+    "question": "Does equality force a language in E with exponential general circuit lower bounds?",
+    "discriminator": "Make the tested condition and padding rate explicit and distinguish genuine traces from arbitrary positive labels.",
+    "success": "Prove the implication on a fixed Boolean basis and give the exact remaining premise for separation.",
+    "failure": "Identify any missing uniformity or size implication in the passage to a single language.",
+    "prerequisites": [],
+    "gain": 5,
+    "cost": 5
+  },
+  "event_id": "E000384",
+  "created_at": "2026-12-31T02:38:44.326333+00:00",
+  "previous": "d41d7f1e001d60483fdfec49f4386d25c6833613baf4fe0310e4b0ac7545f5e1",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "46be25ddc392ceccad675f0c38b377f772603205e3809bb57cae653755ea4d64"
+}

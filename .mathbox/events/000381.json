@@ -1,0 +1,22 @@
+{
+  "type": "route-reconcile",
+  "actor": "codex",
+  "payload": {
+    "route": "WIDTH",
+    "results": [
+      "E000380"
+    ],
+    "base_event": "E000332",
+    "base_revision": "git:ce66245cc0b020db62a38581a7a35f480863057f",
+    "current_revision": "git:1ad8721c5959d7d539032de1afd43be262d7129c",
+    "decision": "succeeded",
+    "reason": "The threshold over polynomial widths is exact, including a single pruned complete language at all roomy lengths and a unique shift forcing the extension property.",
+    "next_question": "Can the input be left unchanged when representing every NP language using one verifier and varying the width polynomial?",
+    "conflicts": []
+  },
+  "event_id": "E000381",
+  "created_at": "2026-12-31T02:37:01.175620+00:00",
+  "previous": "9a5d19d64a8ae0e7108a135d05f4fcb277c8eb4870757a9159ff7622ba17ade1",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3ffb9d4de4f5e36d8fad2b2552e55a6a0345646543e5587ef63c4a44b83b0828"
+}
