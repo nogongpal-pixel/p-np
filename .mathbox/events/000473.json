@@ -1,0 +1,22 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "PEAK_01",
+    "program": "UNIFORM_04",
+    "route": "PEAK",
+    "base_event": "E000471",
+    "base_revision": "git:83729222976b6fd0614d413e8e4807f2ba9237f1",
+    "executor": "codex",
+    "work_scope": [
+      "Finite extrema and uniqueness",
+      "Block predicates and realisability",
+      "Exact maxima at every arity"
+    ]
+  },
+  "event_id": "E000473",
+  "created_at": "2026-12-31T03:50:36.031760+00:00",
+  "previous": "e121361f46ee964de16f7362db8aeb20691e8b7d11514469709fc5824e9f1cd6",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "490f00be13d901906b2014c64e11bf68ff088646b83320d9d349cf480aa65aa7"
+}

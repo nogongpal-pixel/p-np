@@ -1,0 +1,38 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "LENGTH_01",
+    "outcome": "succeeded",
+    "reason": "One P verifier suffices for every NP language with unchanged input. Budget-first counterexamples survive and fail in the other quantifier order.",
+    "next_question": "Can an analogous single verifier generate a full range of sparse languages with large circuit cost?",
+    "result_revision": "git:83729222976b6fd0614d413e8e4807f2ba9237f1",
+    "artifacts": [
+      {
+        "path": "research/proofs/witness-length-code.md",
+        "sha256": "07adc76026a447355863973584bbb5cc0dbc9574500e29fa614f970b263aa4fc"
+      },
+      {
+        "path": "research/records/2026-12-31-trace-hardness.md",
+        "sha256": "90ce3b9dd9156e66a1579ed38089dc7dd241b44779bb44eda2eefaff649fc876"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "evidence": [
+      "E000428",
+      "E000429"
+    ]
+  },
+  "event_id": "E000466",
+  "created_at": "2026-12-31T03:50:07.581288+00:00",
+  "previous": "46a3341f8a439c8ae785c02cf66717d3c590d0ae7a9699d114dcef84916d1d8e",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ef864a3df8e26228453d873dd7c40768e1532be1f14dbeb95236a73f51f79885"
+}

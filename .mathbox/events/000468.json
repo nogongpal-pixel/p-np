@@ -1,0 +1,42 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "SHARP_01",
+    "outcome": "succeeded",
+    "reason": "The exact adapter costs and the residual transfer were checked. A concrete linear scan forces a logarithmic excess and has a common upper circuit matching that order.",
+    "next_question": "What unconditional time can be established for the address reader in the presence of a stronger surplus?",
+    "result_revision": "git:83729222976b6fd0614d413e8e4807f2ba9237f1",
+    "artifacts": [
+      {
+        "path": "research/proofs/record-costs.md",
+        "sha256": "84e851d2b7e0c095589f752054a1ceb6d7d50d6691ce729a5096942a4d433b18"
+      },
+      {
+        "path": "research/records/2026-12-31-trace-hardness.md",
+        "sha256": "90ce3b9dd9156e66a1579ed38089dc7dd241b44779bb44eda2eefaff649fc876"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "evidence": [
+      "E000430",
+      "E000431",
+      "E000432",
+      "E000433",
+      "E000434",
+      "E000435"
+    ]
+  },
+  "event_id": "E000468",
+  "created_at": "2026-12-31T03:50:07.585416+00:00",
+  "previous": "ec4574ab4f3c7f839c9bedb9e71fc41af4a4a28b4b2e04ccb2a7f32f3702fe3e",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "c5cf55dd108ce021d039026fdf3cc049429890e3b65e0f64fdfdaace979652e3"
+}

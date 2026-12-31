@@ -1,0 +1,22 @@
+{
+  "type": "route-reconcile",
+  "actor": "codex",
+  "payload": {
+    "route": "LENGTH",
+    "results": [
+      "E000466"
+    ],
+    "base_event": "E000383",
+    "base_revision": "git:1ad8721c5959d7d539032de1afd43be262d7129c",
+    "current_revision": "git:83729222976b6fd0614d413e8e4807f2ba9237f1",
+    "decision": "succeeded",
+    "reason": "One P verifier suffices for every NP language with unchanged input. Budget-first counterexamples survive and fail in the other quantifier order.",
+    "next_question": "Can an analogous single verifier generate a full range of sparse languages with large circuit cost?",
+    "conflicts": []
+  },
+  "event_id": "E000467",
+  "created_at": "2026-12-31T03:50:07.581453+00:00",
+  "previous": "ef864a3df8e26228453d873dd7c40768e1532be1f14dbeb95236a73f51f79885",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "ec4574ab4f3c7f839c9bedb9e71fc41af4a4a28b4b2e04ccb2a7f32f3702fe3e"
+}

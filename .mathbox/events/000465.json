@@ -1,0 +1,22 @@
+{
+  "type": "route-reconcile",
+  "actor": "codex",
+  "payload": {
+    "route": "TRACE",
+    "results": [
+      "E000464"
+    ],
+    "base_event": "E000383",
+    "base_revision": "git:1ad8721c5959d7d539032de1afd43be262d7129c",
+    "current_revision": "git:83729222976b6fd0614d413e8e4807f2ba9237f1",
+    "decision": "succeeded",
+    "reason": "Equality yields a two-block report test and one language in deterministic E with exponential circuit lower bounds at every sufficiently large length. This does not show the failure of the premise or an NP lower bound.",
+    "next_question": "Does equality force the exact maximum at every length, including the shortest ones?",
+    "conflicts": []
+  },
+  "event_id": "E000465",
+  "created_at": "2026-12-31T03:50:07.577294+00:00",
+  "previous": "24b37215d3ecf5878650894f72aca16046a0863556ca50bd5c18faa58841842b",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "46a3341f8a439c8ae785c02cf66717d3c590d0ae7a9699d114dcef84916d1d8e"
+}

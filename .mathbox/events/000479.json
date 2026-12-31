@@ -1,0 +1,22 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "SPARSECOST_01",
+    "program": "UNIFORM_04",
+    "route": "SPARSECOST",
+    "base_event": "E000471",
+    "base_revision": "git:83729222976b6fd0614d413e8e4807f2ba9237f1",
+    "executor": "codex",
+    "work_scope": [
+      "Arity and thin words",
+      "Support count",
+      "Matched slices and their limits"
+    ]
+  },
+  "event_id": "E000479",
+  "created_at": "2026-12-31T03:50:36.032209+00:00",
+  "previous": "ea1dddb68ee440a6f6db289d748dd32514d33fb77ed99e71466046d7768b1318",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "4abd5d1a230d473ad5563bda9c1c6eb7de51c392680b5055b3867f300e303f24"
+}

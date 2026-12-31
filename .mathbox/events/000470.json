@@ -1,0 +1,40 @@
+{
+  "type": "run-result",
+  "actor": "codex",
+  "payload": {
+    "run": "ANTI_01",
+    "outcome": "succeeded",
+    "reason": "A fixed NP family excludes every cover implementation. Different implementations of a P family can have different behavior even when the real runs agree.",
+    "next_question": "Can all NP languages be represented by the same fixed family and how much can the input layout be restricted?",
+    "result_revision": "git:83729222976b6fd0614d413e8e4807f2ba9237f1",
+    "artifacts": [
+      {
+        "path": "research/proofs/local-invariants.md",
+        "sha256": "a814ff76ca40bb6e87659ef6c276c2943d2be66c0891cc26e38daec7e3e00353"
+      },
+      {
+        "path": "research/records/2026-12-31-trace-hardness.md",
+        "sha256": "90ce3b9dd9156e66a1579ed38089dc7dd241b44779bb44eda2eefaff649fc876"
+      },
+      {
+        "path": "verification/phase13-report.json",
+        "sha256": "d5521a1e31c8a11fcc3fae5d41339784d3294f40588be736237b9063eb1ca1cb"
+      },
+      {
+        "path": "verification/phase13-all.json",
+        "sha256": "326d0607f3392c810c77752e4a18913be788c267952cae6efb391fb78a491972"
+      }
+    ],
+    "evidence": [
+      "E000436",
+      "E000437",
+      "E000438",
+      "E000439"
+    ]
+  },
+  "event_id": "E000470",
+  "created_at": "2026-12-31T03:50:07.589552+00:00",
+  "previous": "4096b1b1f1828904350af6e9c8d1a4a0f316fb4308c0e75312a8208e6e99fe60",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "d7cb7ad8f0bb99106779e19c904be8e8bde11031a49e4ab2a6c3a8429ca83d97"
+}

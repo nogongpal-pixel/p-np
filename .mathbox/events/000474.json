@@ -1,0 +1,21 @@
+{
+  "type": "route",
+  "actor": "codex",
+  "payload": {
+    "id": "COUNTING",
+    "claim": "P_NE_NP",
+    "mechanism": "Serialize the output cone of a Boolean program using markers and references to completed gates.",
+    "question": "Which all-length lower bound follows from the number of short descriptions?",
+    "discriminator": "Allow arbitrary sharing and ignore unreachable instructions.",
+    "success": "Prove an explicit numerical inequality for each maximum and separate a fixed family from P.",
+    "failure": "Exhibit an ambiguity in decoding or unpaid symbol in the description length.",
+    "prerequisites": [],
+    "gain": 5,
+    "cost": 5
+  },
+  "event_id": "E000474",
+  "created_at": "2026-12-31T03:50:36.031905+00:00",
+  "previous": "490f00be13d901906b2014c64e11bf68ff088646b83320d9d349cf480aa65aa7",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "849f2a38718c94519b7f4389e7207a701e62e1363c3dc282b03abe94ae3bb515"
+}

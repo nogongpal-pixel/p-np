@@ -1,0 +1,22 @@
+{
+  "type": "route-run",
+  "actor": "codex",
+  "payload": {
+    "id": "COUNTING_01",
+    "program": "UNIFORM_04",
+    "route": "COUNTING",
+    "base_event": "E000471",
+    "base_revision": "git:83729222976b6fd0614d413e8e4807f2ba9237f1",
+    "executor": "codex",
+    "work_scope": [
+      "Serialization and decoding",
+      "Number of hard tables",
+      "Asymptotics for the exact maximum"
+    ]
+  },
+  "event_id": "E000475",
+  "created_at": "2026-12-31T03:50:36.031949+00:00",
+  "previous": "849f2a38718c94519b7f4389e7207a701e62e1363c3dc282b03abe94ae3bb515",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "a0e2e01a028b80046ddb97a1884a126e8cf2c126caac88d2fa4b7924731ee03f"
+}
