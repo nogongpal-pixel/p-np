@@ -215,7 +215,6 @@ theorem initial {n : Nat} (x : Word n) (m : Nat) :
 
 end PNP.Pure.Tape.Pad.Clocked
 
-#print axioms PNP.Pure.Tape.Pad.Clocked.machine
 #print axioms PNP.Pure.Tape.Pad.Clocked.paint
 #print axioms PNP.Pure.Tape.Pad.Clocked.stamp
 #print axioms PNP.Pure.Tape.Pad.Clocked.forward
