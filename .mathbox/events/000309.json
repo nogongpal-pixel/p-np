@@ -1,0 +1,82 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "UNIVERSAL_TARGET",
+    "kind": "proof",
+    "requires": [
+      "E000308",
+      "E000261",
+      "E000266",
+      "E000135"
+    ],
+    "summary": "Normalize a source to linear certificate width. Insert the fixed description followed by its padded encoding. Transfer either decision or circuit upper bounds back to the source.",
+    "artifacts": [
+      {
+        "path": "PNP/PurePackWire.lean",
+        "sha256": "0ecdc2d42e8e9f2b9943437c1ba1dc8fe175a0cb58b3d67d144f204232285da4"
+      },
+      {
+        "path": "PNP/PurePackProgram.lean",
+        "sha256": "f5101867feff6021e2a2619ae799c0cf0ad77c17319946491b8d47f26eb89e2b"
+      },
+      {
+        "path": "PNP/PurePack.lean",
+        "sha256": "e0cfb94646d04a8e6eb5032bfae8e467f426c8eb07325f29c40e71fd82ea6267"
+      },
+      {
+        "path": "PNP/PureUniversalCode.lean",
+        "sha256": "91dbde3b4d8a1a748dc48702c56c0a1c3d86fb2d04be9f331aeb8ea31b089167"
+      },
+      {
+        "path": "PNP/PureUniversal.lean",
+        "sha256": "7e953f5b120eb2ce59c49723b3c4fea2bb9a3535094eda5076ba9dfef5aa75d7"
+      },
+      {
+        "path": "research/proofs/universal-language.md",
+        "sha256": "d8a1d400023cf27bab915f39e8a86b5eb45fd1078bfe116c84bd83db51e5eed3"
+      },
+      {
+        "path": "verification/phase11.json",
+        "sha256": "732f464be8333b74b02bfb7e9081564f57bb46cfb475a22c7b2eb835c6ebf774"
+      },
+      {
+        "path": "verification/phase11-report.json",
+        "sha256": "ef7f18ebd57b0234deafd0554c5441c664d19efeaf4b76cc2032313259b8ae11"
+      },
+      {
+        "path": "verification/phase11-all.json",
+        "sha256": "c5da7d631329ae4153a8ea2ec6a7c2ed32ea06ef89e4681d00d23804f5f917d6"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_TOTAL": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "CUT": 1,
+      "GAP_WITNESS": 1,
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "ONE_LANGUAGE": 1,
+      "PREPARE": 1,
+      "PROGRAM_LIFT": 1,
+      "ROWS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TAGGED": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1,
+      "UNIFORM_LIFT": 1,
+      "UNIVERSAL_TARGET": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1,
+      "WINDOW_TAILS": 1
+    }
+  },
+  "event_id": "E000309",
+  "created_at": "2026-12-31T01:39:09.823223+00:00",
+  "previous": "26f7dbe90a78d07e35f18961435283f85090f6123c193f05520f2b068a2d4359",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "6c2e2022fdd1d66625a925fe24fea8db99ff0bac97ae4b8e518504a27514664b"
+}

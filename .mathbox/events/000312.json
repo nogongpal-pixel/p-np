@@ -1,0 +1,61 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "TERMINAL_HIT",
+    "kind": "proof",
+    "requires": [
+      "E000311",
+      "E000212"
+    ],
+    "summary": "Convert a window without an opposite-label collision into a state readout. A witnessed disagreement excludes a readout on all larger windows.",
+    "artifacts": [
+      {
+        "path": "PNP/PureSliceLabels.lean",
+        "sha256": "a6479d0f3ea04a1fa8ecc1cd1b6e4a68dc8f9a6ac603d4d4590ed4eef35144cc"
+      },
+      {
+        "path": "PNP/PureSliceStates.lean",
+        "sha256": "c5f7667644483b064c9f0da78d24ef43d8fddf19b7c61d69111ee0cae1cc0115"
+      },
+      {
+        "path": "PNP/PureSlicePositive.lean",
+        "sha256": "b51a851e5b66729384667687c45c0fb63c328f2548c04f1535b3d89f308e4d23"
+      },
+      {
+        "path": "research/proofs/single-language-tests.md",
+        "sha256": "c2533bc59c11f8b78649cf2ba3e8c683aa4d1be319561aafb95208f3d99f55a5"
+      },
+      {
+        "path": "verification/phase11.json",
+        "sha256": "732f464be8333b74b02bfb7e9081564f57bb46cfb475a22c7b2eb835c6ebf774"
+      },
+      {
+        "path": "verification/phase11-report.json",
+        "sha256": "ef7f18ebd57b0234deafd0554c5441c664d19efeaf4b76cc2032313259b8ae11"
+      },
+      {
+        "path": "verification/phase11-all.json",
+        "sha256": "c5da7d631329ae4153a8ea2ec6a7c2ed32ea06ef89e4681d00d23804f5f917d6"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_TOTAL": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "MACHINE_SIM": 1,
+      "PREPARE": 1,
+      "ROWS": 1,
+      "SINGLE_MISS": 1,
+      "TERMINAL": 1,
+      "TERMINAL_HIT": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000312",
+  "created_at": "2026-12-31T01:39:09.893639+00:00",
+  "previous": "2b5e5fd4624c30009d156698fa9d9a8363e29b1b1b480815ba136f018072e760",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "aa41022e9aa480a309ebfcc4445317649f0ca1d6f531ae9b2899c028f74045f1"
+}

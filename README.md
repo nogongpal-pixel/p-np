@@ -17,6 +17,11 @@ P ≠ NP가 따라옵니다. 단조 회로나 NOT 게이트가 제한된 회로�
 
 ## 확인한 내용
 
+- [한 고정 언어의 판정과 공동 충돌](research/records/2026-12-31-universal-language.md)에서
+  `PeqNP`와 그 언어의 P 소속이 동치임을 증명했습니다.
+  분리에 필요한 조건을 [모든 후보가 함께 구별하지 못하는 두 단어](research/proofs/single-language-tests.md)로
+  나타냈습니다. 그 조건의 성립 여부는 미해결입니다.
+
 - [고정된 한 언어와 유한 검사의 동치](research/records/2026-12-31-window-witness.md)는
   검증기 목록 전체를 하나의 NP 언어에 담아 양방향을 증명합니다.
   [한 테이프 이차 시간 하한](research/proofs/crossing-matrices.md)을 만족하는 P 언어도 확인했습니다.

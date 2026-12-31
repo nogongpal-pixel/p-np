@@ -1,0 +1,115 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "CURSOR_MACHINE",
+    "kind": "proof",
+    "requires": [
+      "E000080"
+    ],
+    "summary": "Assign fixed labels to block exits and commands. On the real machine scan to the selected marker, update only that track and return to zero.",
+    "artifacts": [
+      {
+        "path": "PNP/PureHead.lean",
+        "sha256": "c93f0f9b40c2e2b0bee983ae185abe532c280a9536a0e2cd9b0b3cb56ed66199"
+      },
+      {
+        "path": "PNP/PureCursor.lean",
+        "sha256": "8507f798135a1381a2c576b3d0172791de8f93e19c9df1203911ae22aad85beb"
+      },
+      {
+        "path": "PNP/PureCursorCheck.lean",
+        "sha256": "cf0275ae2b9928d36e87988c3217dcc9a3943ed086a2aa677359c1a55ce21a0d"
+      },
+      {
+        "path": "PNP/PureCursorLogic.lean",
+        "sha256": "db8936d3575e7192a9ec39475636d7166d814b74b6bcfe26eccdb4719733e8a1"
+      },
+      {
+        "path": "PNP/PureCursorReset.lean",
+        "sha256": "2c31d6368e1c386b7242827c04bef541a29583ebbd9dfe9ce12e45a1d2184547"
+      },
+      {
+        "path": "PNP/PureCursorSeek.lean",
+        "sha256": "df0b82a8f8b1a8bec8db88bb78c2bc4ebd6ce4a5c355a6cf57c2140d9f8c2f2b"
+      },
+      {
+        "path": "PNP/PureHeadsFlags.lean",
+        "sha256": "0ce90caa5838bc2b6a91410e74086d080378bc2a835ddc81caee539bc96f4a87"
+      },
+      {
+        "path": "PNP/PureHeadsMachine.lean",
+        "sha256": "427d653a7f9527b8d82bb22964f27dbb501abf9cd3a06224791afd6bfad96e2e"
+      },
+      {
+        "path": "PNP/PureHeadsMarkers.lean",
+        "sha256": "14b0b424ea8b24337600a55b5dda3c340e960f88c64a850b0d9c596e6fa2d8c5"
+      },
+      {
+        "path": "PNP/PureHeadsScan.lean",
+        "sha256": "9f93f78d525d3b6ed263dc8f6b62caac9678338a0ad954ff5372362932f31cbc"
+      },
+      {
+        "path": "PNP/PureHeadsStep.lean",
+        "sha256": "5f467a43625779a010ac8a5397157f253e2baf7256fb050be0f6d3d12c67cde1"
+      },
+      {
+        "path": "PNP/PureHeads.lean",
+        "sha256": "54f5c311efbef4f84caec2cf86228ccb36ec4329d9dc410e4270e2c7d78d47c1"
+      },
+      {
+        "path": "PNP/PureControlBlock.lean",
+        "sha256": "1309369fcb3e9bc95180977d8075de8ea4039e46a323160fb7790792c673fcb8"
+      },
+      {
+        "path": "PNP/PureControlBuild.lean",
+        "sha256": "872f502f4388daff8ea8b980fca20156cc5835ac51d879d4f0c1297e5b9a36ac"
+      },
+      {
+        "path": "PNP/PureControlExec.lean",
+        "sha256": "7fe28deb1393e013edfac5bd45431e202b0584287f0ecc14ef96d975b2e59909"
+      },
+      {
+        "path": "PNP/PureControlMachine.lean",
+        "sha256": "9cc8603599dbc5e6cf6bb133b88824a56a6578c32550da797c07698d0c3549f4"
+      },
+      {
+        "path": "PNP/PureControlRun.lean",
+        "sha256": "59f93b8065fe58433da12d2de85d47264a57286b8f55f1a7f582f0b22f65fd93"
+      },
+      {
+        "path": "PNP/PureControlSize.lean",
+        "sha256": "f1ccc962c84aa819e9ae30309b30b48da536191e7c38a930aec69e87e66740fd"
+      },
+      {
+        "path": "PNP/PureControl.lean",
+        "sha256": "acfec9026e54d8c5a7579592446193e203b11e9f3d1e6d57ff1650873db0f32f"
+      },
+      {
+        "path": "research/proofs/cursor-tests.md",
+        "sha256": "3c2ff4419035642a3df5730bda372952a7806ffef31612e59698c9a6f4266ce2"
+      },
+      {
+        "path": "verification/phase11.json",
+        "sha256": "732f464be8333b74b02bfb7e9081564f57bb46cfb475a22c7b2eb835c6ebf774"
+      },
+      {
+        "path": "verification/phase11-report.json",
+        "sha256": "ef7f18ebd57b0234deafd0554c5441c664d19efeaf4b76cc2032313259b8ae11"
+      },
+      {
+        "path": "verification/phase11-all.json",
+        "sha256": "c5da7d631329ae4153a8ea2ec6a7c2ed32ea06ef89e4681d00d23804f5f917d6"
+      }
+    ],
+    "snapshot": {
+      "CURSOR_MACHINE": 1,
+      "MACHINE_SIM": 1
+    }
+  },
+  "event_id": "E000305",
+  "created_at": "2026-12-31T01:39:09.586333+00:00",
+  "previous": "56d6d16e85577fb5cd5da4e7e5c9fd41d3d4e10b9b1bb6d58bcf6a4b93f65c86",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "36396e8065976176ef97a43ff8146511f7a2cfde6764b2999c872da7c64aa901"
+}

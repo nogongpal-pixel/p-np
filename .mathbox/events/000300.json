@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "TERMINAL_HIT",
+    "statement": "Positive hits for a fixed presentation are equivalent to actual finite failures for every finite trial list, terminal collisions for every settling trial, and exhibited disagreements with every P language.",
+    "hypotheses": [],
+    "regime": "The finite list may use unrelated polynomial clocks. Opposite inputs can differ by trial.",
+    "level": "Slice.Shows.hits_iff_finite, hits_iff_terminal, hits_iff_separated",
+    "dependencies": [
+      "SINGLE_MISS",
+      "TERMINAL"
+    ]
+  },
+  "event_id": "E000300",
+  "created_at": "2026-12-31T01:39:09.494652+00:00",
+  "previous": "35430506e9981112f3a389d0e06ef3840b0194afc8db41f8e690f5c2d6fc9ba3",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "81c166eaac0fd2605964aaac2b2220bf5c707b2ca7d4a28c4a5a7d15871d1767"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000306",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked how bounded terms are tested, including products that exceed the position range. A quantified position and a natural expression have different domains.",
+    "artifact": {
+      "path": "research/records/2026-12-31-universal-language.md",
+      "sha256": "590b49397565fbbc7aa75aa0699895b74cd2ec0b053d4e2fa97896027408db6d"
+    }
+  },
+  "event_id": "E000318",
+  "created_at": "2026-12-31T01:40:17.929935+00:00",
+  "previous": "12a24fc44b4381b456c76c06b6665f7005d209056f337b5785983404ef6a39b2",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3c9bd6db3dabf82fa1a7a7f19461b372c1f05d9fa61aea0813c418004ca7978b"
+}

@@ -1,0 +1,63 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "TABLEAU_TEST",
+    "kind": "proof",
+    "requires": [
+      "E000306",
+      "E000307"
+    ],
+    "summary": "Compile all static address expressions and bounded checks, including input length reconstruction. Use a single verifier and charge the whole certificate.",
+    "artifacts": [
+      {
+        "path": "PNP/PureUniversalPorts.lean",
+        "sha256": "0c6ddee054567d14e6fc6e159b7b2941c3581f95b480c1fc8232c3ed5b59f027"
+      },
+      {
+        "path": "PNP/PureUniversalInitial.lean",
+        "sha256": "6907533c24beef6eeb7af7f2d78b2f3929eeb0a471ab1a02f7a909dde42fad15"
+      },
+      {
+        "path": "PNP/PureUniversalAction.lean",
+        "sha256": "7469a0924c3ac4d44b88a82d6f0cae3b495743b35cee4dbe9e04120e8ab90b91"
+      },
+      {
+        "path": "PNP/PureUniversalCheck.lean",
+        "sha256": "6363fb99066fb76e98b4fe606c8717180f2af592141d82c5e1bad0cd35fa4202"
+      },
+      {
+        "path": "research/proofs/universal-language.md",
+        "sha256": "d8a1d400023cf27bab915f39e8a86b5eb45fd1078bfe116c84bd83db51e5eed3"
+      },
+      {
+        "path": "research/proofs/cursor-tests.md",
+        "sha256": "3c2ff4419035642a3df5730bda372952a7806ffef31612e59698c9a6f4266ce2"
+      },
+      {
+        "path": "verification/phase11.json",
+        "sha256": "732f464be8333b74b02bfb7e9081564f57bb46cfb475a22c7b2eb835c6ebf774"
+      },
+      {
+        "path": "verification/phase11-report.json",
+        "sha256": "ef7f18ebd57b0234deafd0554c5441c664d19efeaf4b76cc2032313259b8ae11"
+      },
+      {
+        "path": "verification/phase11-all.json",
+        "sha256": "c5da7d631329ae4153a8ea2ec6a7c2ed32ea06ef89e4681d00d23804f5f917d6"
+      }
+    ],
+    "snapshot": {
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1
+    }
+  },
+  "event_id": "E000308",
+  "created_at": "2026-12-31T01:39:09.695817+00:00",
+  "previous": "7a4bbdca4f54805b425559746421fc3cedd54efd384b91f2b9b4f89edda36583",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "26f7dbe90a78d07e35f18961435283f85090f6123c193f05520f2b068a2d4359"
+}

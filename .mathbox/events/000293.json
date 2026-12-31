@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "CURSOR_MACHINE",
+    "statement": "Each time-bounded command computation compiles to finite head control with the same bound. Each such control is simulated by a single one-tape machine in time 1+(2N+3)t(N).",
+    "hypotheses": [],
+    "regime": "The command and finite control are fixed before the input. The clock is polynomial when the command bound is polynomial.",
+    "level": "Control.compile_exact, Heads.decides, Heads.clock_poly",
+    "dependencies": [
+      "MACHINE_SIM"
+    ]
+  },
+  "event_id": "E000293",
+  "created_at": "2026-12-31T01:39:09.494473+00:00",
+  "previous": "71f142b8839860980d9455500c06a360ad51a64d5402f8ef799d665ad136c97b",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e3e594f247e7b71534774e7d344fe8a7b8127b86ec9a66323487d21c65c1b2fd"
+}

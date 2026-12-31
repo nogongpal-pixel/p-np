@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000313",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked product simulation, prefix length, halting and state relabeling. The larger budget may depend on both lower bounds and precedes the window.",
+    "artifact": {
+      "path": "research/records/2026-12-31-universal-language.md",
+      "sha256": "590b49397565fbbc7aa75aa0699895b74cd2ec0b053d4e2fa97896027408db6d"
+    }
+  },
+  "event_id": "E000325",
+  "created_at": "2026-12-31T01:40:18.164458+00:00",
+  "previous": "bd541478904471cdb58372b6fbafc61ec5617f12d80c67b857f87551fd4e6b0d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "15a07526a6e47f38654d9d426cbf5c4047f8291f106f96288ebe48f9b5e865f8"
+}

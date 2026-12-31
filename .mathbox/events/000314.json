@@ -1,0 +1,80 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "ONE_TEST",
+    "kind": "proof",
+    "requires": [
+      "E000309",
+      "E000311",
+      "E000313",
+      "E000304"
+    ],
+    "summary": "Encode one budget and one roster entry as a single index and use joint refinement to relate witnessed misses and clashes.",
+    "artifacts": [
+      {
+        "path": "PNP/PureUniversalRows.lean",
+        "sha256": "15992669b4ba650a8f6ac5c934bcd55bb18c7581726f02e84468bba348110f2e"
+      },
+      {
+        "path": "PNP/PureUniversalSlice.lean",
+        "sha256": "8f802b8cdfc1a215a7ef949547fc0851f4d6afb9350d6fcc1a59f7736138f941"
+      },
+      {
+        "path": "research/proofs/single-language-tests.md",
+        "sha256": "c2533bc59c11f8b78649cf2ba3e8c683aa4d1be319561aafb95208f3d99f55a5"
+      },
+      {
+        "path": "research/proofs/universal-language.md",
+        "sha256": "d8a1d400023cf27bab915f39e8a86b5eb45fd1078bfe116c84bd83db51e5eed3"
+      },
+      {
+        "path": "verification/phase11.json",
+        "sha256": "732f464be8333b74b02bfb7e9081564f57bb46cfb475a22c7b2eb835c6ebf774"
+      },
+      {
+        "path": "verification/phase11-report.json",
+        "sha256": "ef7f18ebd57b0234deafd0554c5441c664d19efeaf4b76cc2032313259b8ae11"
+      },
+      {
+        "path": "verification/phase11-all.json",
+        "sha256": "c5da7d631329ae4153a8ea2ec6a7c2ed32ea06ef89e4681d00d23804f5f917d6"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_TOTAL": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "CUT": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "GAP_WITNESS": 1,
+      "JOINT_PAIR": 1,
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "ONE_LANGUAGE": 1,
+      "ONE_TEST": 1,
+      "PREPARE": 1,
+      "PROGRAM_LIFT": 1,
+      "ROWS": 1,
+      "SINGLE_MISS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TAGGED": 1,
+      "TERMINAL": 1,
+      "TERMINAL_HIT": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1,
+      "UNIFORM_LIFT": 1,
+      "UNIVERSAL_TARGET": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1,
+      "WINDOW_TAILS": 1
+    }
+  },
+  "event_id": "E000314",
+  "created_at": "2026-12-31T01:39:09.934536+00:00",
+  "previous": "e1447ba07ed364951865f870e2154ae53a63d556e8d19fe19545275069b150bf",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "f8602bf2f218cdd8fe189843b5740f2125ba6c623b81b405340b5322d49a9d47"
+}

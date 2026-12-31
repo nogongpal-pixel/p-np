@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "FIXED_THRESHOLD",
+    "statement": "There exists c such that at every e ≥ c, failure of a common decider budget for the verifier budget e is equivalent to ¬PeqNP, separately at width 6*(n+1)^5 and n.",
+    "hypotheses": [],
+    "regime": "At width n the target can also be chosen increasing with both comparison matrices. No witness of hardness is inferred.",
+    "level": "Universal.fixed_width, fixed_linear, simultaneous",
+    "dependencies": [
+      "UNIVERSAL_TARGET",
+      "GAP_WITNESS",
+      "SUBQUADRATIC"
+    ]
+  },
+  "event_id": "E000298",
+  "created_at": "2026-12-31T01:39:09.494605+00:00",
+  "previous": "e52802dbf0d0df4f0f3b3a783300638b10257f720852b15f4b69f4399228b8d4",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e7ace8269c57fb54a4de5454f26d22dd1628a8e6243ace585c1e73977a4808e7"
+}

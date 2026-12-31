@@ -1,0 +1,86 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "JOINT_PAIR",
+    "kind": "proof",
+    "requires": [
+      "E000312",
+      "E000264"
+    ],
+    "summary": "A halted product refines every observation and a prefix reader. Without a pair, relabel the product to decide the window.",
+    "artifacts": [
+      {
+        "path": "PNP/PureSliceProduct.lean",
+        "sha256": "24e56c9d57201c38c9af582da22b88989f13b30a061f8bc2edd447cd549efb34"
+      },
+      {
+        "path": "PNP/PureSliceProductRun.lean",
+        "sha256": "0b63036771208493d77e1186dac2b6ef10701770a5a7429a218116f018702106"
+      },
+      {
+        "path": "PNP/PureSliceRefine.lean",
+        "sha256": "98728695405702334f324171573a99f33296d9dfebe3d57efee117fa3c21207d"
+      },
+      {
+        "path": "PNP/PureSliceCommon.lean",
+        "sha256": "6b05bf969d162baaaa2487919df24f51bcc35c6087624889783e1b0af425b0ce"
+      },
+      {
+        "path": "PNP/PureSliceFrames.lean",
+        "sha256": "b016e9ae9d3c2a48657900b1c642d4fcbe168f93429c7cd20d4e12a4e4d3450d"
+      },
+      {
+        "path": "PNP/PureSliceForce.lean",
+        "sha256": "2715b63a860b5af6efdd162b12d61531bf147f0583fd56ac035f9e2174d64a71"
+      },
+      {
+        "path": "PNP/PureSliceTest.lean",
+        "sha256": "74ef481886543fc3393646bb2a0bf76952f89cad83c6e35add5c3498455a505e"
+      },
+      {
+        "path": "PNP/PureSliceClash.lean",
+        "sha256": "2f221c6d07f400632ab5887239a9c4103c18dcecbc7f47f8d709a12e31ae377c"
+      },
+      {
+        "path": "PNP/PureSlice.lean",
+        "sha256": "62f2d8370b8664c62439eece774fd6d8ee77c2620d6910d1461601125fbce15e"
+      },
+      {
+        "path": "research/proofs/single-language-tests.md",
+        "sha256": "c2533bc59c11f8b78649cf2ba3e8c683aa4d1be319561aafb95208f3d99f55a5"
+      },
+      {
+        "path": "verification/phase11.json",
+        "sha256": "732f464be8333b74b02bfb7e9081564f57bb46cfb475a22c7b2eb835c6ebf774"
+      },
+      {
+        "path": "verification/phase11-report.json",
+        "sha256": "ef7f18ebd57b0234deafd0554c5441c664d19efeaf4b76cc2032313259b8ae11"
+      },
+      {
+        "path": "verification/phase11-all.json",
+        "sha256": "c5da7d631329ae4153a8ea2ec6a7c2ed32ea06ef89e4681d00d23804f5f917d6"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_TOTAL": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "JOINT_PAIR": 1,
+      "MACHINE_SIM": 1,
+      "PREPARE": 1,
+      "ROWS": 1,
+      "SINGLE_MISS": 1,
+      "TERMINAL": 1,
+      "TERMINAL_HIT": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000313",
+  "created_at": "2026-12-31T01:39:09.913236+00:00",
+  "previous": "aa41022e9aa480a309ebfcc4445317649f0ca1d6f531ae9b2899c028f74045f1",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e1447ba07ed364951865f870e2154ae53a63d556e8d19fe19545275069b150bf"
+}

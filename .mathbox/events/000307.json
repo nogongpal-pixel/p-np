@@ -1,0 +1,95 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "TABLEAU",
+    "kind": "proof",
+    "requires": [
+      "E000080"
+    ],
+    "summary": "Induct on the actual execution for soundness. Place a record of the exact states, heads and cells at bounded coordinates for completeness.",
+    "artifacts": [
+      {
+        "path": "PNP/PureRadix.lean",
+        "sha256": "eab3b94ca2647357209bdb9bb14d488bca2ea2770123ca7ef458d213cf98a8fe"
+      },
+      {
+        "path": "PNP/PureHeaderTile.lean",
+        "sha256": "f2aa981483cf0a240ad842873e8562e1ced3079ba150e4a1285f6939898de955"
+      },
+      {
+        "path": "PNP/PureHeaderPrefix.lean",
+        "sha256": "62008541e751b7ed2dadab0189248103422750b5b2de8ece4ed5c225dfd47a7f"
+      },
+      {
+        "path": "PNP/PureHeader.lean",
+        "sha256": "ecc6a7b1af3064747dbf25512c24aa6d3f0a4dda23a93d4d41067132478ec824"
+      },
+      {
+        "path": "PNP/PureUniversalData.lean",
+        "sha256": "6fb03d9aa8c1d8ead365ebd3ece5a2f34e931d12ac59c41a285b1268893dfe3b"
+      },
+      {
+        "path": "PNP/PureUniversalTable.lean",
+        "sha256": "d2db7bb47f9eb4ee266a74e269e5687fb859c10060389adb1a11520bc52a20dc"
+      },
+      {
+        "path": "PNP/PureEncodingLengths.lean",
+        "sha256": "da895494791590cd4ecca2bea14e2ec6c3af9ec4377877b8e598cef92fd1d53c"
+      },
+      {
+        "path": "PNP/PureEncoding.lean",
+        "sha256": "a00ceee2e61a74a4b9bb2d223ad4fd4af95e1df80b7f2d164a4616ba30b36c00"
+      },
+      {
+        "path": "PNP/PureTableauProgram.lean",
+        "sha256": "e0a9afafc32252a8634d69b1c0aafdd9506cdbc1679a3f1e96c57bff59caab00"
+      },
+      {
+        "path": "PNP/PureTableauCells.lean",
+        "sha256": "afc2ddbc47d6e2404d1bbccaf58a6d5bad6de7d163260fdde81e7a31f92d3b00"
+      },
+      {
+        "path": "PNP/PureTableauSound.lean",
+        "sha256": "36e8c717240bc37c11a59146bc915cb749668819639e940508ac2e60ce178a83"
+      },
+      {
+        "path": "PNP/PureTableauRecord.lean",
+        "sha256": "9ebf6194c439e87012b79b84e79eeabb0e4a232909c034ad52c19857ee905bba"
+      },
+      {
+        "path": "PNP/PureTableauComplete.lean",
+        "sha256": "fc7e743cad3350f6dc9423f5339f63489445426d9eef411f1ba7df47ab9c2fe8"
+      },
+      {
+        "path": "PNP/PureTableau.lean",
+        "sha256": "f9561bc31f1f0ef00393fe61a5adf61f9126b009d38688d4e6bbdc855fa79a77"
+      },
+      {
+        "path": "research/proofs/universal-language.md",
+        "sha256": "d8a1d400023cf27bab915f39e8a86b5eb45fd1078bfe116c84bd83db51e5eed3"
+      },
+      {
+        "path": "verification/phase11.json",
+        "sha256": "732f464be8333b74b02bfb7e9081564f57bb46cfb475a22c7b2eb835c6ebf774"
+      },
+      {
+        "path": "verification/phase11-report.json",
+        "sha256": "ef7f18ebd57b0234deafd0554c5441c664d19efeaf4b76cc2032313259b8ae11"
+      },
+      {
+        "path": "verification/phase11-all.json",
+        "sha256": "c5da7d631329ae4153a8ea2ec6a7c2ed32ea06ef89e4681d00d23804f5f917d6"
+      }
+    ],
+    "snapshot": {
+      "MACHINE_SIM": 1,
+      "TABLEAU": 1
+    }
+  },
+  "event_id": "E000307",
+  "created_at": "2026-12-31T01:39:09.649190+00:00",
+  "previous": "492c3c8e8a28a44d5285fc16833afeda9788b63fe17a42540e3a72670150ae76",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "7a4bbdca4f54805b425559746421fc3cedd54efd384b91f2b9b4f89edda36583"
+}

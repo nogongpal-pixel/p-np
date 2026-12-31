@@ -1,0 +1,48 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "FINITE_LOGIC",
+    "kind": "proof",
+    "requires": [],
+    "summary": "Compare two losses at a possible unique event, then induct on the candidate list. Singleton and two-element lists give the reverse reductions.",
+    "artifacts": [
+      {
+        "path": "PNP/PureChoiceStreams.lean",
+        "sha256": "40a114f0c5659386f332cd21e327678a60503de0064431803b0c2fb326943478"
+      },
+      {
+        "path": "PNP/PureChoiceFinite.lean",
+        "sha256": "6aebd221fb4b7e5360570102a3487a6bb80ec67c9bf23eefb2403e610d5a4386"
+      },
+      {
+        "path": "PNP/PureChoiceRows.lean",
+        "sha256": "19656df9769539592efeffea9355e8b470f3f2a0ab5e9319493cde22c399fd6c"
+      },
+      {
+        "path": "research/proofs/finite-choice.md",
+        "sha256": "e07455f3a3431c8ecd98b1e2e84bacd54c5c102a1502678a713afb652d3f87c6"
+      },
+      {
+        "path": "verification/phase11.json",
+        "sha256": "732f464be8333b74b02bfb7e9081564f57bb46cfb475a22c7b2eb835c6ebf774"
+      },
+      {
+        "path": "verification/phase11-report.json",
+        "sha256": "ef7f18ebd57b0234deafd0554c5441c664d19efeaf4b76cc2032313259b8ae11"
+      },
+      {
+        "path": "verification/phase11-all.json",
+        "sha256": "c5da7d631329ae4153a8ea2ec6a7c2ed32ea06ef89e4681d00d23804f5f917d6"
+      }
+    ],
+    "snapshot": {
+      "FINITE_LOGIC": 1
+    }
+  },
+  "event_id": "E000303",
+  "created_at": "2026-12-31T01:39:09.501711+00:00",
+  "previous": "bd544f401756f9e066f79164ca1087a1a6c90a9a498618b08f22853392645e28",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "a19cc9ecfc6b066203128c227a703ca7a59f6e951ab77a2bb4e3ddc8c96a300f"
+}

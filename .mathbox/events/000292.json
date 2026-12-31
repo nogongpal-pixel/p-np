@@ -1,0 +1,21 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "FRAME_LOGIC",
+    "statement": "For each frame, it is doubly negated that for all targets coverage at every window supplies one global decider in that frame. For any family, exclusion from P is equivalent to ∀r, ¬∀b, DFit r b F.",
+    "hypotheses": [],
+    "regime": "No decidable labeling premise for the negative assertion. For NP families positive selection follows from LLPO.",
+    "level": "Choice.fixed_double_uniform, not_in_p_iff, cutoff_iff, np_fixed_iff",
+    "dependencies": [
+      "FINITE_LOGIC",
+      "WINDOW_BITS",
+      "ROWS"
+    ]
+  },
+  "event_id": "E000292",
+  "created_at": "2026-12-31T01:39:09.494438+00:00",
+  "previous": "47c47228da0bbe30428b67e3b59dd87df97b2d5deb4c219f8550f68bd3450049",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "71f142b8839860980d9455500c06a360ad51a64d5402f8ef799d665ad136c97b"
+}

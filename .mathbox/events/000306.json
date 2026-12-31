@@ -1,0 +1,92 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "CURSOR_LOGIC",
+    "kind": "proof",
+    "requires": [
+      "E000305"
+    ],
+    "summary": "Debit a bounded target with a persistent overflow flag, keep nested scratch registers separate and handle zero factors before bounding factors.",
+    "artifacts": [
+      {
+        "path": "PNP/PureCounterMove.lean",
+        "sha256": "ffbaaebca4392db1fbbcf24f0adac30478b25fc1067f40095e17044d729bdd4f"
+      },
+      {
+        "path": "PNP/PureCounterLoop.lean",
+        "sha256": "229e3fe88f4f2749e60dd30921d3353ad35c72ed7ccc51aad6424319e19ad70c"
+      },
+      {
+        "path": "PNP/PureCounterCopy.lean",
+        "sha256": "5d502e341c9faae93cd4d125e70c32543c00a5985e54307ee619792c75ade6e9"
+      },
+      {
+        "path": "PNP/PureCounterDebit.lean",
+        "sha256": "c2ab071c64276adf63a9a21d5499d259ae092cbf75b397be73a308aa6c6c9dd5"
+      },
+      {
+        "path": "PNP/PureCounterRepeat.lean",
+        "sha256": "3e6557d5d760b6244c81b9d8904d8c0a7f116ec1b56090fa83b1453231483169"
+      },
+      {
+        "path": "PNP/PureCounterReport.lean",
+        "sha256": "75d2f9a70111e4c717a7352dffa6b364fc9e783420d830f969ad473da98915e0"
+      },
+      {
+        "path": "PNP/PureCounter.lean",
+        "sha256": "6afe4df386d2e90648b85bc63a423d4ad99d4edc69ff15ebe1207fe7be32e9b5"
+      },
+      {
+        "path": "PNP/PureCursorRead.lean",
+        "sha256": "45b5a8d96f99abd05d4e8f30d9ca34cbe8ecb5f50d3c24dd4c7562a76144d84b"
+      },
+      {
+        "path": "PNP/PureTerm.lean",
+        "sha256": "53400db766cbd877db01f70786bb40ac3f0601a2d516142c3d4dd1415447e688"
+      },
+      {
+        "path": "PNP/PureContext.lean",
+        "sha256": "9154fa92089c50968f404d78912248c2d08152ebb6d2dfb460bb6b4f76a30e6b"
+      },
+      {
+        "path": "PNP/PureDigitPlace.lean",
+        "sha256": "5f0da29b422c930b323976da3e9dcb2a3b4038fc5790d03dc68d6601dfe7cdd5"
+      },
+      {
+        "path": "PNP/PureDigit.lean",
+        "sha256": "5d7a8e6b5df0d461c3b405c34b59dd438f435b4e95b835cc701259f23a62e06f"
+      },
+      {
+        "path": "PNP/PureContextVar.lean",
+        "sha256": "2160f51bef3ffbdb54d82c74212141e9b056946ec17a49d20bebcf8ffaa13538"
+      },
+      {
+        "path": "research/proofs/cursor-tests.md",
+        "sha256": "3c2ff4419035642a3df5730bda372952a7806ffef31612e59698c9a6f4266ce2"
+      },
+      {
+        "path": "verification/phase11.json",
+        "sha256": "732f464be8333b74b02bfb7e9081564f57bb46cfb475a22c7b2eb835c6ebf774"
+      },
+      {
+        "path": "verification/phase11-report.json",
+        "sha256": "ef7f18ebd57b0234deafd0554c5441c664d19efeaf4b76cc2032313259b8ae11"
+      },
+      {
+        "path": "verification/phase11-all.json",
+        "sha256": "c5da7d631329ae4153a8ea2ec6a7c2ed32ea06ef89e4681d00d23804f5f917d6"
+      }
+    ],
+    "snapshot": {
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "MACHINE_SIM": 1
+    }
+  },
+  "event_id": "E000306",
+  "created_at": "2026-12-31T01:39:09.630068+00:00",
+  "previous": "36396e8065976176ef97a43ff8146511f7a2cfde6764b2999c872da7c64aa901",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "492c3c8e8a28a44d5285fc16833afeda9788b63fe17a42540e3a72670150ae76"
+}

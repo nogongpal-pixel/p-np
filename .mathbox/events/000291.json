@@ -1,0 +1,17 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "FINITE_LOGIC",
+    "statement": "For arbitrary finite lists of decreasing Boolean tests, permanent selection under coverage, positive failure under nonselection, and dichotomy are equivalent respectively to LLPO, Markov and LPO. Selection of matching Boolean rows for arbitrary propositional labels is equivalent to SingletonChoice.",
+    "hypotheses": [],
+    "regime": "Constructive logic and arbitrary streams. No converse for finite machine descriptions is inferred.",
+    "level": "Choice.select_iff, failure_iff, dichotomy_iff, rows_iff, boolean_iff",
+    "dependencies": []
+  },
+  "event_id": "E000291",
+  "created_at": "2026-12-31T01:39:09.494382+00:00",
+  "previous": "970df82d9a9fb5972853d073b332073ea5a79a1cf03838f58c98a6d70a9aadd7",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "47c47228da0bbe30428b67e3b59dd87df97b2d5deb4c219f8550f68bd3450049"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "ONE_TEST",
+    "statement": "On U and on a fixed increasing complete family with width n, equality iff one coded entry passes all windows. Separation iff every clash row fails to stay false. Positive row losses, misses and clashes are equivalent.",
+    "hypotheses": [],
+    "regime": "The verifier and labels are fixed globally. No unconditional positive losses asserted.",
+    "level": "Universal.single_target, linear_target, arithmetic_rows, clash_criterion",
+    "dependencies": [
+      "UNIVERSAL_TARGET",
+      "SINGLE_MISS",
+      "JOINT_PAIR",
+      "FRAME_LOGIC"
+    ]
+  },
+  "event_id": "E000302",
+  "created_at": "2026-12-31T01:39:09.494702+00:00",
+  "previous": "02b2ae6f329279e773102e092b599818506ac1b93a7cb4e7091ebb8f07c29dcf",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "bd544f401756f9e066f79164ca1087a1a6c90a9a498618b08f22853392645e28"
+}

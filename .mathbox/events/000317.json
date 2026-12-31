@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000305",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked the position of the first head, tape alphabet, initial pass and clock overhead of the finite command simulation.",
+    "artifact": {
+      "path": "research/records/2026-12-31-universal-language.md",
+      "sha256": "590b49397565fbbc7aa75aa0699895b74cd2ec0b053d4e2fa97896027408db6d"
+    }
+  },
+  "event_id": "E000317",
+  "created_at": "2026-12-31T01:40:17.909857+00:00",
+  "previous": "1722bca2e3b8fd7e95d74a1faeeebe683c58d3ccc4235ec4f7c39e5e970c848d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "12a24fc44b4381b456c76c06b6665f7005d209056f337b5785983404ef6a39b2"
+}

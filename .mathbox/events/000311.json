@@ -1,0 +1,57 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "SINGLE_MISS",
+    "kind": "proof",
+    "requires": [
+      "E000304",
+      "E000217",
+      "E000264"
+    ],
+    "summary": "Read the finite table for one verifier and use cofinal budgets.",
+    "artifacts": [
+      {
+        "path": "PNP/PureSliceBit.lean",
+        "sha256": "b03a83221d4b951c9938ece7e9e27e19b250e2d4c2ba97fb0325edd2b677865a"
+      },
+      {
+        "path": "PNP/PureSliceTail.lean",
+        "sha256": "4e20389057ab38b6721cb0b46c6840eba7845c1504c86fe07352c15dac34322e"
+      },
+      {
+        "path": "research/proofs/single-language-tests.md",
+        "sha256": "c2533bc59c11f8b78649cf2ba3e8c683aa4d1be319561aafb95208f3d99f55a5"
+      },
+      {
+        "path": "verification/phase11.json",
+        "sha256": "732f464be8333b74b02bfb7e9081564f57bb46cfb475a22c7b2eb835c6ebf774"
+      },
+      {
+        "path": "verification/phase11-report.json",
+        "sha256": "ef7f18ebd57b0234deafd0554c5441c664d19efeaf4b76cc2032313259b8ae11"
+      },
+      {
+        "path": "verification/phase11-all.json",
+        "sha256": "c5da7d631329ae4153a8ea2ec6a7c2ed32ea06ef89e4681d00d23804f5f917d6"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_TOTAL": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "MACHINE_SIM": 1,
+      "PREPARE": 1,
+      "ROWS": 1,
+      "SINGLE_MISS": 1,
+      "TERMINAL": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000311",
+  "created_at": "2026-12-31T01:39:09.879538+00:00",
+  "previous": "743bbbe419d2fdeb7eb538c186adcc8d152cf3ceabc809c5be36595852cf8f1b",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "2b5e5fd4624c30009d156698fa9d9a8363e29b1b1b480815ba136f018072e760"
+}

@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "TABLEAU_TEST",
+    "statement": "One fixed language U defined by a bounded record verifier has NP membership with certificate width 6*(L+1)^5. Its full-word check is in P on every input.",
+    "hypotheses": [],
+    "regime": "The literal clauses define membership on malformed descriptions as well.",
+    "level": "Universal.check_in_p, language_width, language_np, check_iff",
+    "dependencies": [
+      "CURSOR_LOGIC",
+      "TABLEAU"
+    ]
+  },
+  "event_id": "E000296",
+  "created_at": "2026-12-31T01:39:09.494555+00:00",
+  "previous": "1ac61e146a97bfca1302bee8c1a17c5caed01b89ec143c098e40eda15e364fa4",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "36f9a0ee64622ce8e51d0177ffa87542cd44b178de5456d782b30c48545a3f7d"
+}

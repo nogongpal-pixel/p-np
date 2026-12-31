@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000308",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked parsing on well formed encodings, certificate addressing and the bound on the existential record. Malformed inputs can access certificate bits.",
+    "artifact": {
+      "path": "research/records/2026-12-31-universal-language.md",
+      "sha256": "590b49397565fbbc7aa75aa0699895b74cd2ec0b053d4e2fa97896027408db6d"
+    }
+  },
+  "event_id": "E000320",
+  "created_at": "2026-12-31T01:40:17.963935+00:00",
+  "previous": "997b0b2bfe4ee094449237a3104fdb4467b8a5293a134ac2d228c354639b88fc",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "27090ee8cb49b4827afdd4f7b411b8b158ab0295cd18e29fa0de895758f06d9a"
+}

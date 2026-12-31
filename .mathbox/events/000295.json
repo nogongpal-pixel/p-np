@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "TABLEAU",
+    "statement": "For a correctly addressed machine and source, the positive tableau forces acceptance by the clock with its indicated guesses. Every accepted guess has a representable record satisfying the clauses.",
+    "hypotheses": [],
+    "regime": "ProgramAt and SourceAt, states and symbols bounded by R, 2 ≤ R ≤ L and 2n ≤ L. No functionality requirement on extra marks.",
+    "level": "Universal.tableau_sound, tableau_complete, written_tile",
+    "dependencies": [
+      "MACHINE_SIM"
+    ]
+  },
+  "event_id": "E000295",
+  "created_at": "2026-12-31T01:39:09.494529+00:00",
+  "previous": "32df699456ee820a4f0c805c50761d6f23a01141e505c1f9b0d6be09f5c71254",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "1ac61e146a97bfca1302bee8c1a17c5caed01b89ec143c098e40eda15e364fa4"
+}

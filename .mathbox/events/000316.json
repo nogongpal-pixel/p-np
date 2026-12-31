@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000304",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked double negation on each side of a frame selection statement. Coverage cannot silently pick one member at unboundedly many windows.",
+    "artifact": {
+      "path": "research/records/2026-12-31-universal-language.md",
+      "sha256": "590b49397565fbbc7aa75aa0699895b74cd2ec0b053d4e2fa97896027408db6d"
+    }
+  },
+  "event_id": "E000316",
+  "created_at": "2026-12-31T01:40:17.883089+00:00",
+  "previous": "66f3333e7bf82d6083a1ed8d9892b213657d976cc0b2ecaa5c2bd1fce1266ae2",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "1722bca2e3b8fd7e95d74a1faeeebe683c58d3ccc4235ec4f7c39e5e970c848d"
+}

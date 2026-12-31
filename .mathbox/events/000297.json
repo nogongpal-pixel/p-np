@@ -1,0 +1,22 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "UNIVERSAL_TARGET",
+    "statement": "U is Complete in the project sense. PeqNP iff InP U. Its negation is equivalent to Witness, Obstruction and LinearGap. NP outside Small is equivalent to U outside Small.",
+    "hypotheses": [],
+    "regime": "Program pullbacks for the formal one-tape model and the nonuniform Boolean model. The two hardness assertions are unresolved.",
+    "level": "Universal.universal, equality_iff, witness_iff, obstruction_iff, linear_iff, circuit_iff",
+    "dependencies": [
+      "TABLEAU_TEST",
+      "UNIFORM_LIFT",
+      "GAP_WITNESS",
+      "PROGRAM_LIFT"
+    ]
+  },
+  "event_id": "E000297",
+  "created_at": "2026-12-31T01:39:09.494580+00:00",
+  "previous": "36f9a0ee64622ce8e51d0177ffa87542cd44b178de5456d782b30c48545a3f7d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e52802dbf0d0df4f0f3b3a783300638b10257f720852b15f4b69f4399228b8d4"
+}
