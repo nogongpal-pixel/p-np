@@ -1,0 +1,77 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "CONSTANT_POOL",
+    "kind": "proof",
+    "requires": [
+      "E000357",
+      "E000354",
+      "E000266"
+    ],
+    "summary": "Pool finite verifier projections and bounded choices. Use the constant tail failure for the other order.",
+    "artifacts": [
+      {
+        "path": "PNP/PureWidthProfile.lean",
+        "sha256": "6a891acac9b4ae07cd0882936bc9040e9c7166b9fdaeb70e36a26b931358f90f"
+      },
+      {
+        "path": "PNP/PureWidthFlat.lean",
+        "sha256": "f5655e1fdf5e286af2647df4a8b30dd6dcde01b2838c52ba4371d2f45b8f1569"
+      },
+      {
+        "path": "research/proofs/width-threshold.md",
+        "sha256": "ba684104eeed5081177b98dab0fc7552af203b8d229c51cedb00cad37d905e4c"
+      },
+      {
+        "path": "research/proofs/time-diagonal.md",
+        "sha256": "564c717ae2ed4f3e36ef6e256291a317d84cf17ab71af4e625bf1988e8a01239"
+      },
+      {
+        "path": "verification/phase12.json",
+        "sha256": "5c62dc5204f752797552eb85268e258446efc71a6a1b92e40fd1edd0ede25a68"
+      },
+      {
+        "path": "verification/phase12-report.json",
+        "sha256": "7e45f80b60a818f404c428ddabef980b42f4296a2492029262687ecd1b5057f8"
+      },
+      {
+        "path": "verification/phase12-all.json",
+        "sha256": "e96c0d5a7d3a12b2ca369dfb5f7decec1b2843fe92494c7c63bd056bcba92672"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_CONE": 1,
+      "CLOCK_LAYOUT": 1,
+      "CLOCK_TOTAL": 1,
+      "CONSTANT_POOL": 1,
+      "CONSTANT_SUFFIX": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "CUT": 1,
+      "GAP_WITNESS": 1,
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "ONE_LANGUAGE": 1,
+      "PREPARE": 1,
+      "PROGRAM_LIFT": 1,
+      "ROWS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TAGGED": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1,
+      "UNIFORM_LIFT": 1,
+      "VARIABLE_OBSTRUCTION": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1,
+      "WINDOW_TAILS": 1
+    }
+  },
+  "event_id": "E000358",
+  "created_at": "2026-12-31T02:35:05.644931+00:00",
+  "previous": "8d64ba5bff7a5ba7a5abea97927d591271dc510f2f20eac6eae1305808823bfe",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "0927d00dacfe3f59b97eb06c885593220eae02dac3cde7002401391d16bcef4f"
+}

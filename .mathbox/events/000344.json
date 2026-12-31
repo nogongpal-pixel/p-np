@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "CONSTANT_SUFFIX",
+    "statement": "Adding a fixed number of bits preserves the class at exact width q. Every constant width gives exactly P.",
+    "hypotheses": [],
+    "regime": "The width function q can be arbitrary. The verifier sees a concatenation.",
+    "level": "Constant.at_plus, at_constant",
+    "dependencies": [
+      "LIFT_MACHINE"
+    ]
+  },
+  "event_id": "E000344",
+  "created_at": "2026-12-31T02:35:05.244354+00:00",
+  "previous": "68c4875fc83b17aba98cace1232e03632ea350c029bc675662e16d7906b795ef",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e3f3c6f5df8b45a6171ccc2d2b377e487441c87933e71cc0d30f6e2b07f052aa"
+}

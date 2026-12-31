@@ -1,0 +1,74 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "SAME_ERRORS",
+    "kind": "proof",
+    "requires": [
+      "E000355",
+      "E000306"
+    ],
+    "summary": "Use observed states to identify output flags in the very same input headers. Select one common error per suffix.",
+    "artifacts": [
+      {
+        "path": "PNP/PureSameLimitRead.lean",
+        "sha256": "f2642214d71f8174c3eeb66b6c1e0c0f82c4c35235b32c4eed93b628a3b3113b"
+      },
+      {
+        "path": "PNP/PureSameLimitCode.lean",
+        "sha256": "ce7b9af1dca9dc33fb7086e52a1c893571034eee9a5122bd32fcd603c8245599"
+      },
+      {
+        "path": "PNP/PureSameLimitTogether.lean",
+        "sha256": "7e11213b406225b6e26293532ed1cca5a84b065859c81ec773e177da3c985d34"
+      },
+      {
+        "path": "PNP/PureSameLimit.lean",
+        "sha256": "dbb690cb639f114de005d7a62a7d6ab13b81ddab4137619c7e1232070c4c3cfc"
+      },
+      {
+        "path": "research/proofs/suffix-collisions.md",
+        "sha256": "cd488dce38848950c56ea0988fa45e90d611b20bcaada2415b3fc34878aa2ed1"
+      },
+      {
+        "path": "verification/phase12.json",
+        "sha256": "5c62dc5204f752797552eb85268e258446efc71a6a1b92e40fd1edd0ede25a68"
+      },
+      {
+        "path": "verification/phase12-report.json",
+        "sha256": "7e45f80b60a818f404c428ddabef980b42f4296a2492029262687ecd1b5057f8"
+      },
+      {
+        "path": "verification/phase12-all.json",
+        "sha256": "e96c0d5a7d3a12b2ca369dfb5f7decec1b2843fe92494c7c63bd056bcba92672"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_CONE": 1,
+      "CLOCK_LAYOUT": 1,
+      "CLOCK_TOTAL": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "JOINT_PAIR": 1,
+      "MACHINE_SIM": 1,
+      "PREPARE": 1,
+      "ROWS": 1,
+      "SAME_ERRORS": 1,
+      "SINGLE_MISS": 1,
+      "SUFFIX_PAIRS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TERMINAL": 1,
+      "TERMINAL_HIT": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000356",
+  "created_at": "2026-12-31T02:35:05.520532+00:00",
+  "previous": "2dc35a92c0071067d9c6161b80c9f042bf11470606daf5e11de26236eb81377e",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "67e6f0b83d664e0368568e8bf0553aa2b9fda50c82edabfd8c7c9babc47faf12"
+}

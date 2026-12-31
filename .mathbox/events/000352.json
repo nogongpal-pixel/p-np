@@ -1,0 +1,72 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "CLOCK_LAYOUT",
+    "kind": "proof",
+    "requires": [
+      "E000307",
+      "E000308"
+    ],
+    "summary": "Recover n and L jointly from the combined length. Propagate true marks on the actual run and use that run for the converse.",
+    "artifacts": [
+      {
+        "path": "PNP/PureHierarchyData.lean",
+        "sha256": "0c75eaebc65b9165a9c4ab6aaf69c6b6a2b8fa6e3e1d1e337a9c340bd4359395"
+      },
+      {
+        "path": "PNP/PureHierarchyPorts.lean",
+        "sha256": "924cc55ad6ed66e0f4a0f29fea7d02aeb3854dbb7050846f1e2423446f22e5b8"
+      },
+      {
+        "path": "PNP/PureHierarchyInitial.lean",
+        "sha256": "501a97a263079cf2b5498175157cc1b0f94c4854a796f55fcd6475fbfacfbab0"
+      },
+      {
+        "path": "PNP/PureHierarchyAction.lean",
+        "sha256": "779a4ebfe073e380da98ea9b227e2d1a9448de8d07e7715e848c2255ebd02925"
+      },
+      {
+        "path": "PNP/PureHierarchySound.lean",
+        "sha256": "715e0112cf4fb9e46b00505dd062f1d6a25034d4a094eb91d362e49f15574d43"
+      },
+      {
+        "path": "PNP/PureHierarchyRecord.lean",
+        "sha256": "f8895eccfba18b59b162fb0239087c14431878c923d553cb02f0a33f6ed2aea2"
+      },
+      {
+        "path": "PNP/PureHierarchyProject.lean",
+        "sha256": "6d056475a95c4954ebfcec363f96f507e2306d40a3da2bc22fffad1cdbb75349"
+      },
+      {
+        "path": "research/proofs/time-diagonal.md",
+        "sha256": "564c717ae2ed4f3e36ef6e256291a317d84cf17ab71af4e625bf1988e8a01239"
+      },
+      {
+        "path": "verification/phase12.json",
+        "sha256": "5c62dc5204f752797552eb85268e258446efc71a6a1b92e40fd1edd0ede25a68"
+      },
+      {
+        "path": "verification/phase12-report.json",
+        "sha256": "7e45f80b60a818f404c428ddabef980b42f4296a2492029262687ecd1b5057f8"
+      },
+      {
+        "path": "verification/phase12-all.json",
+        "sha256": "e96c0d5a7d3a12b2ca369dfb5f7decec1b2843fe92494c7c63bd056bcba92672"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_LAYOUT": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1
+    }
+  },
+  "event_id": "E000352",
+  "created_at": "2026-12-31T02:35:05.344014+00:00",
+  "previous": "a9589fc281d27455daae2b6b94e8f1db0a3a0551cb1cb64260958fdb613a47c8",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "d92627e4a795f157074b991e11ac88687c69fc21eb301a288d8e57e05f798002"
+}

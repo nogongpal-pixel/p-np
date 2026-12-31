@@ -1,0 +1,96 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "COMPLETE_TREE",
+    "kind": "proof",
+    "requires": [
+      "E000359",
+      "E000360"
+    ],
+    "summary": "Require the virtual check only after a persistent guard. A zero extension avoids adding a guard, while a present guard bounds all relevant reads.",
+    "artifacts": [
+      {
+        "path": "PNP/PureTreeData.lean",
+        "sha256": "af678e43fbf41ed73a994e17220284d460a8494b1a7f818bddeedcd60f491beb"
+      },
+      {
+        "path": "PNP/PureTreeGate.lean",
+        "sha256": "43450881ba482f06d0024ef117b93248d8527a4cb5643f575232c6cbe404af7a"
+      },
+      {
+        "path": "PNP/PureTreePrefix.lean",
+        "sha256": "fa9f473ec639f99d9ed0353746d2aad9443b4a73d9fd4e7de78869e71878e85f"
+      },
+      {
+        "path": "PNP/PureTreeWidths.lean",
+        "sha256": "302b2ba31720a002166c4e900c4b313355bda102ca890724b065f5f49eef56ac"
+      },
+      {
+        "path": "PNP/PureTree.lean",
+        "sha256": "fec3af35273902d7911bbede38d71bbff740ae56c60215c3dafbba083d43385e"
+      },
+      {
+        "path": "research/proofs/width-threshold.md",
+        "sha256": "ba684104eeed5081177b98dab0fc7552af203b8d229c51cedb00cad37d905e4c"
+      },
+      {
+        "path": "research/proofs/pruned-languages.md",
+        "sha256": "2ca6bfb558104041c7e51804522a5da0ebb3575f4399421b30e6e03c67c98494"
+      },
+      {
+        "path": "verification/phase12.json",
+        "sha256": "5c62dc5204f752797552eb85268e258446efc71a6a1b92e40fd1edd0ede25a68"
+      },
+      {
+        "path": "verification/phase12-report.json",
+        "sha256": "7e45f80b60a818f404c428ddabef980b42f4296a2492029262687ecd1b5057f8"
+      },
+      {
+        "path": "verification/phase12-all.json",
+        "sha256": "e96c0d5a7d3a12b2ca369dfb5f7decec1b2843fe92494c7c63bd056bcba92672"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_CONE": 1,
+      "CLOCK_LAYOUT": 1,
+      "CLOCK_TOTAL": 1,
+      "COMPLETE_TREE": 1,
+      "CONSTANT_POOL": 1,
+      "CONSTANT_SUFFIX": 1,
+      "CROSS_PASTE": 1,
+      "CROSS_TIME": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "CUT": 1,
+      "FIXED_THRESHOLD": 1,
+      "GAP_WITNESS": 1,
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "ONE_LANGUAGE": 1,
+      "PREPARE": 1,
+      "PROGRAM_LIFT": 1,
+      "PRUNING": 1,
+      "ROWS": 1,
+      "SUBQUADRATIC": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TAGGED": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1,
+      "UNIFORM_LIFT": 1,
+      "UNIVERSAL_TARGET": 1,
+      "VARIABLE_OBSTRUCTION": 1,
+      "WIDTH_THRESHOLD": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1,
+      "WINDOW_TAILS": 1
+    }
+  },
+  "event_id": "E000361",
+  "created_at": "2026-12-31T02:35:05.758696+00:00",
+  "previous": "3488c8831cd47529f76dba99fadcf9657edc91f125d13a1d43013c74b531a92a",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "40106ce2944ece436f207b7d837277535b850f1d2adb43b46dbfde59e9e31fa8"
+}

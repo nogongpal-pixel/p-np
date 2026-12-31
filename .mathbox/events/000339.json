@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "CLOCK_LAYOUT",
+    "statement": "A polynomial checker projects at width C(L) to the result bit of M at L on inputs beginning with its header.",
+    "hypotheses": [],
+    "regime": "Legal shape and machine cap. The simulated word includes the header, with no witness supplied to M.",
+    "level": "DiagonalTime.check_in_p, project_iff",
+    "dependencies": [
+      "TABLEAU",
+      "TABLEAU_TEST"
+    ]
+  },
+  "event_id": "E000339",
+  "created_at": "2026-12-31T02:35:05.244099+00:00",
+  "previous": "27f36973c73f130584d3fe287fbf20fe2c9af396d33e79356e4a5759f40a13f2",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "c0659287482525351b527d7a57688bf295a5d279e2a2e5e640c15e0a5e014cf4"
+}

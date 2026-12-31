@@ -1,0 +1,65 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "PRUNING",
+    "kind": "proof",
+    "requires": [
+      "E000357"
+    ],
+    "summary": "Split at equal total lengths. Dispatch odd lengths separately. For even shifts other than two use the multiples of half the shift as accepted lengths.",
+    "artifacts": [
+      {
+        "path": "PNP/PurePruneSplit.lean",
+        "sha256": "b6b967d74a94cf7e3de2d5d67452714f4c91e138e0dc06a72d3bf108cdde4741"
+      },
+      {
+        "path": "PNP/PurePruneParity.lean",
+        "sha256": "85f5798d17adf0470fca5180cfa5cfb313b5728f257efab9d363794335d9cc9e"
+      },
+      {
+        "path": "PNP/PurePruneCore.lean",
+        "sha256": "46b1fc2951eebf5f660a46133fb73b15f79dc8ad4343bc10d0097fde0088e08b"
+      },
+      {
+        "path": "PNP/PurePrunePair.lean",
+        "sha256": "0f8510e891ddc3d3b863083a5a84ee8efa6020bb51fd391fd3e968b0283805f6"
+      },
+      {
+        "path": "PNP/PurePrunePeriod.lean",
+        "sha256": "6ce39814e6739c5c529c0591236d3095a7106e2e8004205d0d84dc09711e75de"
+      },
+      {
+        "path": "PNP/PurePrune.lean",
+        "sha256": "b4f7f6e298eeb9e06f70d7a8613b0271a7e968b6cc0ef6dabfd7856762a8b9d9"
+      },
+      {
+        "path": "research/proofs/pruned-languages.md",
+        "sha256": "2ca6bfb558104041c7e51804522a5da0ebb3575f4399421b30e6e03c67c98494"
+      },
+      {
+        "path": "verification/phase12.json",
+        "sha256": "5c62dc5204f752797552eb85268e258446efc71a6a1b92e40fd1edd0ede25a68"
+      },
+      {
+        "path": "verification/phase12-report.json",
+        "sha256": "7e45f80b60a818f404c428ddabef980b42f4296a2492029262687ecd1b5057f8"
+      },
+      {
+        "path": "verification/phase12-all.json",
+        "sha256": "e96c0d5a7d3a12b2ca369dfb5f7decec1b2843fe92494c7c63bd056bcba92672"
+      }
+    ],
+    "snapshot": {
+      "CONSTANT_SUFFIX": 1,
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "PRUNING": 1
+    }
+  },
+  "event_id": "E000360",
+  "created_at": "2026-12-31T02:35:05.727224+00:00",
+  "previous": "742bbc9ac890830e5ae7053610507d662f5433e9994d9b4cc16964faf40db3fe",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "3488c8831cd47529f76dba99fadcf9657edc91f125d13a1d43013c74b531a92a"
+}

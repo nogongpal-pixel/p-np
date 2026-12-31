@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000352",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Tested uniqueness of both lengths and all load positions. The projected bit at a time is defined even before a halt.",
+    "artifact": {
+      "path": "research/records/2026-12-31-certificate-width.md",
+      "sha256": "ce725f6badb397a4bd6ece72f636326a9b618f8d01c5d5c2a3cf1640ff608c0f"
+    }
+  },
+  "event_id": "E000365",
+  "created_at": "2026-12-31T02:35:15.575472+00:00",
+  "previous": "a9cb1c3db00e4ee4e2db1e75fcf7dbcdc55740a1a4b9b2ebfc0a48cd5c6f5c80",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8b09abebb83a2bfb465e1890559137bbb56666f424618e7fa15f2b4656263f4a"
+}

@@ -1,0 +1,81 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "SUFFIX_PAIRS",
+    "kind": "proof",
+    "requires": [
+      "E000353",
+      "E000313"
+    ],
+    "summary": "Refine the finite family of observations into one trial. Flip the label at the currently observed state until a repeated state supplies opposite labels. Count disjoint endpoints over the suffixes.",
+    "artifacts": [
+      {
+        "path": "PNP/PureSameLabels.lean",
+        "sha256": "badf39b2ff41c5bb63fffdd76f8339d6dc681d224b5e5008bc3e98155b0a8e1a"
+      },
+      {
+        "path": "PNP/PureSameHeaders.lean",
+        "sha256": "8edb3936360a45b2bc879a746e67e712e927236b20d709fadf901e8071ff5c41"
+      },
+      {
+        "path": "PNP/PureSameObservation.lean",
+        "sha256": "109991b2c2c3dfe76e710285cc4869ca7ac5a3abcd9f6a5da0a1b5a523c80367"
+      },
+      {
+        "path": "PNP/PureSameCount.lean",
+        "sha256": "867b14598acc32c469cebd154b09c217afb6108cea651c9de38cf8a3fc6d15ba"
+      },
+      {
+        "path": "PNP/PureSameErrors.lean",
+        "sha256": "c1271886c82527e1d8c45a9022f6b72abf41d20233bb9d2439f2b2c12be3915b"
+      },
+      {
+        "path": "PNP/PureSameClash.lean",
+        "sha256": "fff9602085d145a0dab2bdb095ad2a667d86b444c2fedc118a2b7b4e418116f5"
+      },
+      {
+        "path": "research/proofs/suffix-collisions.md",
+        "sha256": "cd488dce38848950c56ea0988fa45e90d611b20bcaada2415b3fc34878aa2ed1"
+      },
+      {
+        "path": "verification/phase12.json",
+        "sha256": "5c62dc5204f752797552eb85268e258446efc71a6a1b92e40fd1edd0ede25a68"
+      },
+      {
+        "path": "verification/phase12-report.json",
+        "sha256": "7e45f80b60a818f404c428ddabef980b42f4296a2492029262687ecd1b5057f8"
+      },
+      {
+        "path": "verification/phase12-all.json",
+        "sha256": "e96c0d5a7d3a12b2ca369dfb5f7decec1b2843fe92494c7c63bd056bcba92672"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_CONE": 1,
+      "CLOCK_LAYOUT": 1,
+      "CLOCK_TOTAL": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "FINITE_LOGIC": 1,
+      "FRAME_LOGIC": 1,
+      "JOINT_PAIR": 1,
+      "MACHINE_SIM": 1,
+      "PREPARE": 1,
+      "ROWS": 1,
+      "SINGLE_MISS": 1,
+      "SUFFIX_PAIRS": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TERMINAL": 1,
+      "TERMINAL_HIT": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1
+    }
+  },
+  "event_id": "E000355",
+  "created_at": "2026-12-31T02:35:05.498050+00:00",
+  "previous": "6d881457344e6aae481cc7233ffa09418db8c85218da5bdbdf0432885111d9ae",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "2dc35a92c0071067d9c6161b80c9f042bf11470606daf5e11de26236eb81377e"
+}

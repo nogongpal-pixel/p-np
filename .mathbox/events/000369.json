@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000356",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Counted one error per distinct suffix. The P example agrees at both endpoints of each pair and can depend on d.",
+    "artifact": {
+      "path": "research/records/2026-12-31-certificate-width.md",
+      "sha256": "ce725f6badb397a4bd6ece72f636326a9b618f8d01c5d5c2a3cf1640ff608c0f"
+    }
+  },
+  "event_id": "E000369",
+  "created_at": "2026-12-31T02:35:15.720802+00:00",
+  "previous": "95487a2e0be97d2a21f239189841aab15dfd753ac6a8404651b18950a0b210ea",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "9c69f01ccacd3c83946c0d4f007661dac5a34c109784789dbaae646064645090"
+}

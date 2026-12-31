@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "SHORT_SCHEMA",
+    "statement": "The strict universal language is a proper subset. The original accepts 110 and the strict version rejects it.",
+    "hypotheses": [],
+    "regime": "Malformed inputs. The two marked positions are zero-based certificate positions 1460 and 2048.",
+    "level": "Universal.Strict.original_accepts, strict_rejects, proper_subset",
+    "dependencies": [
+      "STRICT_SCHEMA"
+    ]
+  },
+  "event_id": "E000351",
+  "created_at": "2026-12-31T02:35:05.244811+00:00",
+  "previous": "ec2d06e51b7e7f239ee0879d1c26b28a7035842ecc2537e227bfd6f25d03eb0d",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "a9589fc281d27455daae2b6b94e8f1db0a3a0551cb1cb64260958fdb613a47c8"
+}

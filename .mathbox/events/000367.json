@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000354",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked the one length used per budget, cofinal extension in b and the choices of the constant and its code after d.",
+    "artifact": {
+      "path": "research/records/2026-12-31-certificate-width.md",
+      "sha256": "ce725f6badb397a4bd6ece72f636326a9b618f8d01c5d5c2a3cf1640ff608c0f"
+    }
+  },
+  "event_id": "E000367",
+  "created_at": "2026-12-31T02:35:15.629986+00:00",
+  "previous": "a2454662dc8b11c27a1a457aeaf8a584240a5e8515846cef91c8ff291f54a675",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "5cd05948444a80f06a969b7e8778417430af512d87b2c6a9a00176b19b3e14a4"
+}

@@ -1,0 +1,99 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "WIDTH_THRESHOLD",
+    "kind": "proof",
+    "requires": [
+      "E000358",
+      "E000309",
+      "E000310"
+    ],
+    "summary": "Dichotomize the width. Embed the universal verifier with a virtual combined input whose queried certificate bits fit any width at least n.",
+    "artifacts": [
+      {
+        "path": "PNP/PureWideData.lean",
+        "sha256": "50898ee2f7e8af70f8c1e8c12b427de38451df9b3a4c1066efe40c83a6a028dc"
+      },
+      {
+        "path": "PNP/PureWideEmbedding.lean",
+        "sha256": "1a9efe85882f0325a03279f4fe0b95536bc6f0c5a78dbc1433bd0b654340fd09"
+      },
+      {
+        "path": "PNP/PureWideRead.lean",
+        "sha256": "eefecdd4fad8af92c1ee185067780e815bf84599ba00285f6126ee4c7a9e41cb"
+      },
+      {
+        "path": "PNP/PureWidePorts.lean",
+        "sha256": "84414dfa5fcf4641ee1ff42e496377c1b0cc0866cf6eb70ff7066f67532c37ef"
+      },
+      {
+        "path": "PNP/PureWideTableau.lean",
+        "sha256": "d960ba2ae343d35c8dc6a3d9bd94c1f568d1bb3fc512ac2ce7d839dcd233ce55"
+      },
+      {
+        "path": "PNP/PureWide.lean",
+        "sha256": "844512143202f24f7727757b350566836eb9c3d5a398e7a0bb49860ce654e616"
+      },
+      {
+        "path": "PNP/PureWidthDichotomy.lean",
+        "sha256": "7b4fec400538734fb99b4f6940502e3477bb781fbc0285b49634eb0cd24a1310"
+      },
+      {
+        "path": "research/proofs/width-threshold.md",
+        "sha256": "ba684104eeed5081177b98dab0fc7552af203b8d229c51cedb00cad37d905e4c"
+      },
+      {
+        "path": "verification/phase12.json",
+        "sha256": "5c62dc5204f752797552eb85268e258446efc71a6a1b92e40fd1edd0ede25a68"
+      },
+      {
+        "path": "verification/phase12-report.json",
+        "sha256": "7e45f80b60a818f404c428ddabef980b42f4296a2492029262687ecd1b5057f8"
+      },
+      {
+        "path": "verification/phase12-all.json",
+        "sha256": "e96c0d5a7d3a12b2ca369dfb5f7decec1b2843fe92494c7c63bd056bcba92672"
+      }
+    ],
+    "snapshot": {
+      "CLOCK_CONE": 1,
+      "CLOCK_LAYOUT": 1,
+      "CLOCK_TOTAL": 1,
+      "CONSTANT_POOL": 1,
+      "CONSTANT_SUFFIX": 1,
+      "CROSS_PASTE": 1,
+      "CROSS_TIME": 1,
+      "CURSOR_LOGIC": 1,
+      "CURSOR_MACHINE": 1,
+      "CUT": 1,
+      "FIXED_THRESHOLD": 1,
+      "GAP_WITNESS": 1,
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1,
+      "ONE_LANGUAGE": 1,
+      "PREPARE": 1,
+      "PROGRAM_LIFT": 1,
+      "ROWS": 1,
+      "SUBQUADRATIC": 1,
+      "TABLEAU": 1,
+      "TABLEAU_TEST": 1,
+      "TAGGED": 1,
+      "TERMINAL": 1,
+      "TEST_MODEL": 1,
+      "TRIANGLE": 1,
+      "UNIFORM_LIFT": 1,
+      "UNIVERSAL_TARGET": 1,
+      "VARIABLE_OBSTRUCTION": 1,
+      "WIDTH_THRESHOLD": 1,
+      "WINDOW_BITS": 1,
+      "WINDOW_CRITERION": 1,
+      "WINDOW_TAILS": 1
+    }
+  },
+  "event_id": "E000359",
+  "created_at": "2026-12-31T02:35:05.715357+00:00",
+  "previous": "0927d00dacfe3f59b97eb06c885593220eae02dac3cde7002401391d16bcef4f",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "742bbc9ac890830e5ae7053610507d662f5433e9994d9b4cc16964faf40db3fe"
+}

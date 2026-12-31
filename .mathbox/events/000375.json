@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000362",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Compared actual truth bits per window. Agreement gives no quantitative bound on where a clash occurs.",
+    "artifact": {
+      "path": "research/records/2026-12-31-certificate-width.md",
+      "sha256": "ce725f6badb397a4bd6ece72f636326a9b618f8d01c5d5c2a3cf1640ff608c0f"
+    }
+  },
+  "event_id": "E000375",
+  "created_at": "2026-12-31T02:35:15.933463+00:00",
+  "previous": "e638a4c435a49a56ea794d6a3d075e1801d07916ea58c7d3c63a324d012d0e98",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "e81c6518cc40bf58faa21db2d03e880307f9a5a8e0328fcdee5ec041768879eb"
+}

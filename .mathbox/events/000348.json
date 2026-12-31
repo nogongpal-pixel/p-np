@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "COMPLETE_TREE",
+    "statement": "One complete language has the same projection by one P verifier at all q with n at most 3q(n)+2, and also under unrestricted finite witness length.",
+    "hypotheses": [],
+    "regime": "Completeness means NP membership and both project transfer properties. The extra q functions need no computability hypothesis.",
+    "level": "Tree.agree, unrestricted, complete, fixed",
+    "dependencies": [
+      "WIDTH_THRESHOLD",
+      "PRUNING"
+    ]
+  },
+  "event_id": "E000348",
+  "created_at": "2026-12-31T02:35:05.244504+00:00",
+  "previous": "cb60e60e7a4e55d18cddc3fdf32b4573e5c4db0c5426507485c08b3babd9c3f7",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "6b74e8bff1d37d21072d41badbe8888aa0438da2ae0eeada0d3018b15ce2b7a8"
+}

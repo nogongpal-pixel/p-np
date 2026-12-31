@@ -1,0 +1,19 @@
+{
+  "type": "review",
+  "actor": "codex",
+  "payload": {
+    "evidence": "E000355",
+    "outcome": "pass",
+    "independent": false,
+    "summary": "Checked comparability and the order in which prefix, suffix and sample are selected. Only the prefixes of the pairs may depend on the given suffix at fixed d and k.",
+    "artifact": {
+      "path": "research/records/2026-12-31-certificate-width.md",
+      "sha256": "ce725f6badb397a4bd6ece72f636326a9b618f8d01c5d5c2a3cf1640ff608c0f"
+    }
+  },
+  "event_id": "E000368",
+  "created_at": "2026-12-31T02:35:15.710232+00:00",
+  "previous": "5cd05948444a80f06a969b7e8778417430af512d87b2c6a9a00176b19b3e14a4",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "95487a2e0be97d2a21f239189841aab15dfd753ac6a8404651b18950a0b210ea"
+}

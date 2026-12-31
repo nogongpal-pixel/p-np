@@ -1,0 +1,56 @@
+{
+  "type": "evidence",
+  "actor": "codex",
+  "payload": {
+    "claim": "CONSTANT_SUFFIX",
+    "kind": "proof",
+    "requires": [
+      "E000133"
+    ],
+    "summary": "Use a union of two fixed last-bit tests to remove one bit, or discard the last bit to add one. Iterate finitely.",
+    "artifacts": [
+      {
+        "path": "PNP/PureConstantMachine.lean",
+        "sha256": "f17f8a5cc7785346330ef23bf37db9d099cac59cbca332f196f869013965eef3"
+      },
+      {
+        "path": "PNP/PureConstantFirst.lean",
+        "sha256": "478623aa3fb3439c8689f1c41cdb31bd3b8929e1f7a34900af1e1f811a461860"
+      },
+      {
+        "path": "PNP/PureConstantUnion.lean",
+        "sha256": "aa3765d75115ecea923b8ef7e67a539c0ee9d610353d722177ae2b3845ca2129"
+      },
+      {
+        "path": "PNP/PureConstant.lean",
+        "sha256": "f841501d71e91b637caefe3606224bb6cd3a3953ea0cf952de847dde37e7f4a7"
+      },
+      {
+        "path": "research/proofs/width-threshold.md",
+        "sha256": "ba684104eeed5081177b98dab0fc7552af203b8d229c51cedb00cad37d905e4c"
+      },
+      {
+        "path": "verification/phase12.json",
+        "sha256": "5c62dc5204f752797552eb85268e258446efc71a6a1b92e40fd1edd0ede25a68"
+      },
+      {
+        "path": "verification/phase12-report.json",
+        "sha256": "7e45f80b60a818f404c428ddabef980b42f4296a2492029262687ecd1b5057f8"
+      },
+      {
+        "path": "verification/phase12-all.json",
+        "sha256": "e96c0d5a7d3a12b2ca369dfb5f7decec1b2843fe92494c7c63bd056bcba92672"
+      }
+    ],
+    "snapshot": {
+      "CONSTANT_SUFFIX": 1,
+      "LIFT_MACHINE": 1,
+      "MACHINE_SIM": 1
+    }
+  },
+  "event_id": "E000357",
+  "created_at": "2026-12-31T02:35:05.547884+00:00",
+  "previous": "67e6f0b83d664e0368568e8bf0553aa2b9fda50c82edabfd8c7c9babc47faf12",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "8d64ba5bff7a5ba7a5abea97927d591271dc510f2f20eac6eae1305808823bfe"
+}

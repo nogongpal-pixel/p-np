@@ -1,0 +1,20 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "SAME_ERRORS",
+    "statement": "Every relabeling of those observations and the indicated common prefix makes at least 2^m common mistakes on the projection and one P language at length H(k)+m.",
+    "hypotheses": [],
+    "regime": "H and both families may depend on the budget. Agreement is only required at the selected samples.",
+    "level": "DiagonalTime.same_companion",
+    "dependencies": [
+      "SUFFIX_PAIRS",
+      "CURSOR_LOGIC"
+    ]
+  },
+  "event_id": "E000343",
+  "created_at": "2026-12-31T02:35:05.244316+00:00",
+  "previous": "588b555d9ffe2a523dd62fd0b5f1f1dddab1920add9846c11edf19cce14e4574",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "68c4875fc83b17aba98cace1232e03632ea350c029bc675662e16d7906b795ef"
+}

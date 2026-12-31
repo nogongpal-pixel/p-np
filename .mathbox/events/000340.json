@@ -1,0 +1,19 @@
+{
+  "type": "claim",
+  "actor": "codex",
+  "payload": {
+    "id": "CLOCK_CONE",
+    "statement": "One polynomial verifier yields for every polynomial time bound p an NP projection opposing every machine on every extension of a suitable prefix.",
+    "hypotheses": [],
+    "regime": "The witness width depends on p. The prefix may depend on the machine.",
+    "level": "DiagonalTime.all_clocks",
+    "dependencies": [
+      "CLOCK_LAYOUT"
+    ]
+  },
+  "event_id": "E000340",
+  "created_at": "2026-12-31T02:35:05.244177+00:00",
+  "previous": "c0659287482525351b527d7a57688bf295a5d279e2a2e5e640c15e0a5e014cf4",
+  "semantics": "recorded-evidence-v2",
+  "sha256": "4c42c10a64c941a240dacd9a5d611d1da707ff3e883469198b602d188621624e"
+}
